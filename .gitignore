@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# C build intermediates
+*.o
+
+# Native reference binary (built from committed weights via `mingw32-make native`)
+/native/dmgformer.exe
+
+# Game Boy linker metadata (the ROM itself, gb/dmgformer.gb, is committed)
+/gb/dmgformer.map
+/gb/dmgformer.noi

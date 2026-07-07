@@ -1,0 +1,8 @@
+the cat sat on the mat .
+the dog sat on the rug .
+the cat ate the fish .
+the dog ate the bone .
+the bird sat in the tree .
+the fish swam in the pond .
+the cat chased the bird .
+the dog chased the cat .

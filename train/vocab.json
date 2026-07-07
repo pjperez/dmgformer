@@ -1,0 +1,24 @@
+{
+  "tokens": [
+    "<pad>",
+    "<bos>",
+    "<eos>",
+    ".",
+    "ate",
+    "bird",
+    "bone",
+    "cat",
+    "chased",
+    "dog",
+    "fish",
+    "in",
+    "mat",
+    "on",
+    "pond",
+    "rug",
+    "sat",
+    "swam",
+    "the",
+    "tree"
+  ]
+}
