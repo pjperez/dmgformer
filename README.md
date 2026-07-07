@@ -95,6 +95,10 @@ DMGFormer proves that a real transformer forward pass can run on 1989 Game Boy h
 
 One important deviation from the original spec is intentional: the original target was `DIM=8` and `FFN_DIM=16`, but the int8-quantized attention could not reliably route the subject-to-object dependency at that size. The `DIM=8` version produced only 2/4 valid built-in corpus sentences after quantization; the current `DIM=16`, `FFN_DIM=32` model produces 4/4 while still fitting comfortably in Game Boy work RAM.
 
+## How this was built
+
+This project was built as a learning exercise, with the help of the Claude Opus 4.8 model, and it is aimed at other learners. The goal was to understand transformers, int8 quantization, and bit-exact integer inference end to end by making them small enough to run and verify on 1989 hardware. The docs are written to be read and followed, and [`docs/tutorial.md`](docs/tutorial.md) walks through the whole pipeline step by step. If you are learning this material too, the code is meant to be taken apart.
+
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
