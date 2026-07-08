@@ -21,6 +21,16 @@ the bird -> the bird sat in the tree .
 the fish -> the fish swam in the pond .
 ```
 
+## Screenshots
+
+Real inference running on a Game Boy (captured in the BGB emulator):
+
+| Live generation | Attention matrix | Next token |
+| --- | --- | --- |
+| ![DMGFormer generating a token live on the Game Boy](docs/images/screen-main.png) | ![DMGFormer showing the causal attention matrix](docs/images/screen-attention.png) | ![DMGFormer computing the next token](docs/images/screen-generation.png) |
+
+The sentence is drawn token by token (`tok N/6`), the causal attention matrix it just used is revealed with `>` marking the row that chooses the next word, and the top candidate is picked live on the Sharp LR35902.
+
 ## Repository layout
 
 ```text
@@ -66,7 +76,7 @@ mingw32-make gb      # syncs shared C into gb/src, then builds gb/dmgformer.gb
 mingw32-make test    # runs tests/test_quant.py and tests/test_native.py
 ```
 
-The prebuilt ROM `gb/dmgformer.gb` is committed, so you can run it without a toolchain: open it in a Game Boy emulator such as BGB, SameBoy, or Emulicious, or flash it to a real cartridge. In the ROM, START cycles screens, A re-runs generation, and B changes the built-in prompt.
+The prebuilt ROM `gb/dmgformer.gb` is committed, so you can run it without a toolchain: open it in a Game Boy emulator such as BGB, SameBoy, or Emulicious, or flash it to a real cartridge. You can also download the latest `dmgformer.gb` from the [Releases](../../releases) page. In the ROM, START cycles screens, A re-runs generation, and B changes the built-in prompt.
 
 ## Controls and screens
 
