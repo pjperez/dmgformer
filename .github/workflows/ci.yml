@@ -1,12 +1,16 @@
 # DMGFormer CI.
 #
 # Two jobs:
-#   1. `test` runs the full regression suite (bit-exactness, engine, world,
-#      UI, and ROM emulator gates) via `python -m pytest tests/` (see
-#      tests/conftest.py for the mixed pytest/standalone-script runner).
-#   2. `rom` rebuilds gb/dmgformer.gb from sources with GBDK-2020, runs the
-#      bank-0 budget gate, re-runs the two emulator gates against the freshly
-#      built ROM (not the committed blob), and uploads the ROM as an artifact.
+#   1. `test` runs the regression suite via `python -m pytest tests/` (see
+#      tests/conftest.py for the mixed pytest/standalone-script runner).  The
+#      three emulator gates (release session, UI acceptance, LR35902
+#      quantized-ops) need linker symbol files produced by a local ROM build,
+#      so on a fresh checkout they report SKIPPED here and run in `rom`
+#      against the freshly built ROMs.
+#   2. `rom` rebuilds gb/dmgformer.gb and the fixed-point verification ROM
+#      with GBDK-2020, runs the bank-0 budget gate, re-runs all three emulator
+#      gates against the fresh builds (not the committed blobs), and uploads
+#      the playable ROM as an artifact.
 #
 # Requires the repository to contain the Moon Below release artifacts
 # (adventure/, gb/src phase 7b1 sources, benchmarks/).
@@ -62,12 +66,15 @@ jobs:
           /opt/gbdk/gbdk/bin/lcc --version
       - name: Build the ROM from sources
         run: make gb GBDK_HOME=/opt/gbdk/gbdk
+      - name: Build the fixed-point verification ROM
+        run: make gb-quantized-ops-verify GBDK_HOME=/opt/gbdk/gbdk
       - name: Bank 0 budget gate
         run: make bank0-gate GBDK_HOME=/opt/gbdk/gbdk
-      - name: Emulator gates against the built ROM
+      - name: Emulator gates against the built ROMs
         run: |
           python tests/test_release_session.py
           python tests/test_phase6_ui.py
+          python tests/test_quantized_ops_gb.py
       - name: Upload ROM artifact
         uses: actions/upload-artifact@v4
         with:

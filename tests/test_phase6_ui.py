@@ -8,6 +8,11 @@ from phase6_ui_acceptance import run_ui_acceptance
 
 
 def main() -> None:
+    noi = ROOT / "gb/dmgformer.noi"
+    if not noi.exists():
+        print("test_phase6_ui: SKIPPED (no gb/dmgformer.noi; build the ROM "
+              "first: mingw32-make gb)")
+        return
     result = run_ui_acceptance(ROOT / "gb/dmgformer.gb")
     assert result["pass"], result["gates"]
     print("test_phase6_ui: PASSED")

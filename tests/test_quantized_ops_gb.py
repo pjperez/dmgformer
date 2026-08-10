@@ -25,7 +25,12 @@ def signed16(pyboy: PyBoy, address: int) -> int:
 
 def main() -> None:
     rom = ROOT / "gb/dmgformer-quantized-ops-verify.gb"
-    sym = symbols(rom.with_suffix(".noi"))
+    noi = rom.with_suffix(".noi")
+    if not rom.exists() or not noi.exists():
+        print("test_quantized_ops_gb: SKIPPED (no gb/dmgformer-quantized-ops-verify "
+              "ROM/symbols; build it first: mingw32-make gb-quantized-ops-verify)")
+        return
+    sym = symbols(noi)
     pyboy = PyBoy(str(rom), window="null", sound_emulated=False)
     for _ in range(300):
         pyboy.tick()

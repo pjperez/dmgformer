@@ -9,6 +9,11 @@ from release_session import run_release_session
 
 
 def main() -> None:
+    noi = ROOT / "gb/dmgformer.noi"
+    if not noi.exists():
+        print("test_release_session: SKIPPED (no gb/dmgformer.noi; build the ROM "
+              "first: mingw32-make gb)")
+        return
     result = run_release_session(ROOT / "gb/dmgformer.gb")
     assert result["pass"], result["gates"]
     assert result["memory_seed_injection"] is False
