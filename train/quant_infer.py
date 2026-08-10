@@ -53,6 +53,20 @@ class QuantModel:
         self.L = q["layers"][0]
         self.head = q["head"]
         self.att = q["attn"]
+        contract = self.att.get("contract", {})
+        self.attention_score_scale = contract.get("score_delta_scale", {
+            "multiplier": 1,
+            "right_shift": self.att["dshift"],
+            "clamp_min": 0,
+            "clamp_max": self.att["lut_n"] - 1,
+        })
+        self.attention_softmax = {
+            "lut_size": contract.get("lut_size", self.att["lut_n"]),
+            "probability_scale": contract.get("probability_scale", 255),
+            "probability_sum_bits": contract.get("probability_sum_bits", 16),
+            "division": contract.get("division", "truncate_toward_zero"),
+            "zero_sum_denominator": contract.get("zero_sum_denominator", 1),
+        }
 
     # ---- primitive: y = W @ x + b, requantized to the output frac ----
     def linear(self, W, b, shift, x, n_out, n_in):
@@ -82,9 +96,16 @@ class QuantModel:
         q = [self.linear(L["wq"]["w"], L["wq"]["b"], L["wq"]["shift"], x[t], DIM, DIM) for t in range(T)]
         k = [self.linear(L["wk"]["w"], L["wk"]["b"], L["wk"]["shift"], x[t], DIM, DIM) for t in range(T)]
         v = [self.linear(L["wv"]["w"], L["wv"]["b"], L["wv"]["shift"], x[t], DIM, DIM) for t in range(T)]
+        if trace is not None:
+            trace["query"] = [row[:] for row in q]
+            trace["key"] = [row[:] for row in k]
+            trace["value"] = [row[:] for row in v]
 
         # --- attention scores (int32, causal) ---
-        dshift = self.att["dshift"]
+        score_scale = self.attention_score_scale
+        if score_scale["multiplier"] != 1:
+            raise ValueError("portable reference currently supports attention multiplier=1")
+        dshift = score_scale["right_shift"]
         lut = self.att["lut"]
         lut_n = self.att["lut_n"]
         scores = [[0] * T for _ in range(T)]
@@ -105,15 +126,15 @@ class QuantModel:
             for j in range(i + 1):
                 d = rowmax - scores[i][j]  # >= 0
                 idx = rshift_round(d, dshift)
-                if idx < 0:
-                    idx = 0
-                if idx >= lut_n:
-                    idx = lut_n - 1
+                if idx < score_scale["clamp_min"]:
+                    idx = score_scale["clamp_min"]
+                if idx > score_scale["clamp_max"]:
+                    idx = score_scale["clamp_max"]
                 p = lut[idx]
                 probs[i][j] = p
                 psum += p
             if psum == 0:
-                psum = 1
+                psum = self.attention_softmax["zero_sum_denominator"]
             # weighted sum of V, divide by psum
             for dd in range(DIM):
                 acc = 0
@@ -123,23 +144,32 @@ class QuantModel:
         if trace is not None:
             trace["scores"] = scores
             trace["probs"] = probs
+            trace["attention_output"] = [row[:] for row in attn_out]
 
         # --- output projection + residual ---
         for t in range(T):
             o = self.linear(L["wo"]["w"], L["wo"]["b"], L["wo"]["shift"], attn_out[t], DIM, DIM)
             for d in range(DIM):
                 x[t][d] = clamp16(x[t][d] + o[d])
+        if trace is not None:
+            trace["post_attention"] = [row[:] for row in x]
 
         # --- FFN + residual (ReLU) ---
+        ffn_activations = []
+        ffn_outputs = []
         for t in range(T):
             h = self.linear(L["w1"]["w"], L["w1"]["b"], L["w1"]["shift"], x[t], FFN, DIM)
             for j in range(FFN):
                 if h[j] < 0:
                     h[j] = 0
             o = self.linear(L["w2"]["w"], L["w2"]["b"], L["w2"]["shift"], h, DIM, FFN)
+            ffn_activations.append(h[:])
+            ffn_outputs.append(o[:])
             for d in range(DIM):
                 x[t][d] = clamp16(x[t][d] + o[d])
         if trace is not None:
+            trace["ffn_activation"] = ffn_activations
+            trace["ffn_output"] = ffn_outputs
             trace["hidden"] = [row[:] for row in x]
 
         # --- LM head on last position ---

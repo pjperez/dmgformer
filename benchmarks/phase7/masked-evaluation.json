@@ -1,0 +1,77 @@
+{
+  "schema": "dmgformer-phase7-masked-evaluation-v1",
+  "model_fingerprint": "E4757CDAC4FD154C",
+  "validation": {
+    "prompts": 760,
+    "exact_match": 0.725,
+    "semantic_consistency": 0.8289473684210527,
+    "known_contradiction_rate": 0.0,
+    "malformed_output_rate": 0.0,
+    "ending_transition_validity": 0.5483870967741935,
+    "held_out_route_validity": 0.9117647058823529,
+    "macro_outcome_validity": 0.8687918372058206,
+    "unique_responses": 177,
+    "ending_prompts": 31,
+    "route_holdout_prompts": 34,
+    "output_rows_scored": {
+      "unmasked": 232,
+      "mean": 9.416020205664802,
+      "median": 9,
+      "maximum": 23,
+      "head_mac_reduction_percent": 95.94137060100655
+    },
+    "integer_probe": {
+      "prompts": 512,
+      "exact_match": 0.69921875,
+      "semantic_consistency": 0.79296875,
+      "known_contradiction_rate": 0.0,
+      "malformed_output_rate": 0.0,
+      "ending_transition_validity": 0.45161290322580644,
+      "held_out_route_validity": 0.8529411764705882,
+      "macro_outcome_validity": 0.8365473395640276,
+      "unique_responses": 142,
+      "ending_prompts": 31,
+      "route_holdout_prompts": 34,
+      "selection": "all ending/route prompts, then deterministic sample"
+    },
+    "repeated_state_unique_mean": 1.8125,
+    "sampled_semantic_consistency": 0.423828125
+  },
+  "test": {
+    "prompts": 749,
+    "exact_match": 0.7036048064085447,
+    "semantic_consistency": 0.8144192256341789,
+    "known_contradiction_rate": 0.0,
+    "malformed_output_rate": 0.0,
+    "ending_transition_validity": 0.3333333333333333,
+    "held_out_route_validity": 0.8823529411764706,
+    "macro_outcome_validity": 0.8666672309659188,
+    "unique_responses": 177,
+    "ending_prompts": 30,
+    "route_holdout_prompts": 34,
+    "output_rows_scored": {
+      "unmasked": 232,
+      "mean": 9.37518274853801,
+      "median": 9.0,
+      "maximum": 23,
+      "head_mac_reduction_percent": 95.95897295321637
+    },
+    "integer_probe": {
+      "prompts": 512,
+      "exact_match": 0.65234375,
+      "semantic_consistency": 0.771484375,
+      "known_contradiction_rate": 0.0,
+      "malformed_output_rate": 0.0,
+      "ending_transition_validity": 0.36666666666666664,
+      "held_out_route_validity": 0.8823529411764706,
+      "macro_outcome_validity": 0.8597316737239715,
+      "unique_responses": 154,
+      "ending_prompts": 30,
+      "route_holdout_prompts": 34,
+      "selection": "all ending/route prompts, then deterministic sample"
+    },
+    "repeated_state_unique_mean": 1.796875,
+    "sampled_semantic_consistency": 0.404296875
+  },
+  "sentence_table": false
+}

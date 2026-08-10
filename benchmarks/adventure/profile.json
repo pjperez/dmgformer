@@ -1,0 +1,60 @@
+{
+  "schema": "dmgformer-adventure-profile-v1",
+  "tokens": [
+    {
+      "token": 1,
+      "estimated_cycles": 1353272,
+      "streamed_bytes": 4851,
+      "bank_switches": 2,
+      "macs": 4488,
+      "cache_bytes_accessed": 960,
+      "profile_peak_ram_bytes": 2774
+    },
+    {
+      "token": 2,
+      "estimated_cycles": 1379008,
+      "streamed_bytes": 4908,
+      "bank_switches": 2,
+      "macs": 4584,
+      "cache_bytes_accessed": 1056,
+      "profile_peak_ram_bytes": 2774
+    },
+    {
+      "token": 3,
+      "estimated_cycles": 1382520,
+      "streamed_bytes": 4881,
+      "bank_switches": 2,
+      "macs": 4608,
+      "cache_bytes_accessed": 1152,
+      "profile_peak_ram_bytes": 2774
+    },
+    {
+      "token": 4,
+      "estimated_cycles": 1408240,
+      "streamed_bytes": 4938,
+      "bank_switches": 2,
+      "macs": 4704,
+      "cache_bytes_accessed": 1248,
+      "profile_peak_ram_bytes": 2774
+    },
+    {
+      "token": 5,
+      "estimated_cycles": 1418988,
+      "streamed_bytes": 4939,
+      "bank_switches": 2,
+      "macs": 4752,
+      "cache_bytes_accessed": 1344,
+      "profile_peak_ram_bytes": 2774
+    },
+    {
+      "token": 6,
+      "estimated_cycles": 1429832,
+      "streamed_bytes": 4940,
+      "bank_switches": 2,
+      "macs": 4800,
+      "cache_bytes_accessed": 1440,
+      "profile_peak_ram_bytes": 2774
+    }
+  ],
+  "prefix_projected_bytes": 768
+}

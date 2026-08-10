@@ -1,0 +1,9 @@
+# DMGFormer training dependencies (optional; not needed to build or play).
+# torch is only imported by train/*.py and adventure/train_*.py.
+# On a plain dev machine install the CPU wheel to keep the download small:
+#
+#   pip install -r requirements-train.txt
+#
+# Or, for the CPU-only wheel on Windows:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0

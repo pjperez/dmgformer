@@ -1,0 +1,102 @@
+{
+  "schema": "dmgformer-phase7-release-report-v1",
+  "status": "automated release gates pass; blind human playtest remains external",
+  "rom_sha256": "0C9A6314E730161E65953ED5AE17A0A59F701AAA021F151765B5149A5375ABB8",
+  "model_fingerprint": "1050EC7326D18924",
+  "dataset_fingerprint": "0EE2B8B3E24CB702AC2F17255C7F8AAC508E287B59FA25809BE16B6922B698D7",
+  "world_sha256": "2394ACFB7692A8F233C9CF983EECB2B6458B11CE50BAC69C355AF2939CD6A59C",
+  "vocabulary_sha256": "4B7D274B469C90FAFB84635CBD76E16BC54FA43F4BA18358096846FD997C84E6",
+  "automated_gates_pass": true,
+  "blind_human_playtest_complete": false,
+  "quality": {
+    "validation_integer_semantic_consistency": 0.9987046632124352,
+    "test_integer_semantic_consistency": 1.0,
+    "validation_route_validity": 1.0,
+    "test_route_validity": 1.0,
+    "ending_validity": 1.0,
+    "sampled_semantic_consistency": 0.98828125,
+    "known_contradiction_rate": 0.0,
+    "malformed_output_rate": 0.0
+  },
+  "performance": {
+    "generated_tokens": 72,
+    "average_inference_frames": 103.91666666666667,
+    "worst_inference_frames": 112,
+    "average_seconds_per_token": 1.7398462461456896,
+    "worst_seconds_per_token": 1.8751831233518899,
+    "average_ui_and_transition_frames_per_action": 64.1,
+    "average_ui_and_transition_seconds_per_action": 1.073207483989787
+  },
+  "memory": {
+    "bank0": {
+      "schema": "dmgformer-bank0-gate-v1",
+      "map": "gb\\dmgformer.map",
+      "capacity_bytes": 15872,
+      "code_bytes": 11339,
+      "home_bytes": 2797,
+      "used_bytes": 14136,
+      "headroom_bytes": 1736,
+      "minimum_headroom_bytes": 1024,
+      "warning_headroom_bytes": 2048,
+      "pass": true,
+      "warning": true
+    },
+    "switchable_bank_bytes": {
+      "_CODE_5": 15759,
+      "_CODE_4": 8616,
+      "_CODE_1": 4924,
+      "_CODE_2": 16384,
+      "_CODE_3": 6960,
+      "_CODE_6": 8081,
+      "_CODE_7": 10820
+    },
+    "data_area_bytes": 4277,
+    "static_wram_bytes": 4457,
+    "minimum_stack_headroom_bytes": 3735,
+    "wram_limit_bytes": 8192
+  },
+  "coverage": {
+    "world_rooms": 14,
+    "curated_routes": 10,
+    "production_rom_sessions": 10,
+    "ending_coverage": {
+      "FLED_AT_DAWN": 2,
+      "NEW_WARDEN": 1,
+      "OPEN_SKY": 2,
+      "SEALED_MERCY": 2,
+      "STARLESS_MORNING": 1,
+      "TAKEN_BELOW": 2
+    },
+    "valid_dataset_records": 15000,
+    "controlled_contradictions": 3000,
+    "vocabulary_size": 232,
+    "semantic_outcomes": 38,
+    "simulated_episodes": 10000,
+    "nonterminal_softlocks": 0
+  },
+  "masking": {
+    "schema": "dmgformer-phase7-semantic-masks-v1",
+    "vocabulary_size": 232,
+    "bytes_per_mask": 29,
+    "table_bytes": 13398,
+    "dimensions": {
+      "outcome": 36,
+      "room": 14,
+      "item": 9,
+      "local": 28,
+      "action": 10,
+      "threat": 4
+    },
+    "outcome_position_classes": 360,
+    "contextual_tokens": 38,
+    "sentence_table": false
+  },
+  "playtime": {
+    "optimized_route_action_wait_minutes_min": 1.5146568442788777,
+    "optimized_route_action_wait_minutes_max": 12.456015514907987,
+    "successful_long_route_action_wait_minutes_min": 3.6588394513973186,
+    "successful_long_route_action_wait_minutes_max": 12.456015514907987,
+    "target_15_to_30_minutes_blind": "not validated without human decision/reading time"
+  },
+  "report_sha256": "EDB9877A2246597154641B9DC84DABDE8433ED4E1045623AE33E2E701E7893B2"
+}

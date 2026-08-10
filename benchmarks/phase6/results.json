@@ -1,0 +1,955 @@
+{
+  "schema": "dmgformer-phase6-acceptance-v1",
+  "emulator": "PyBoy DMG mode",
+  "frames_per_second": 59.7275,
+  "target_frames": 119.455,
+  "release": {
+    "path": "gb/dmgformer.gb",
+    "sha256": "BB6A097657DC43700913EC86E2F0B8C68608FE58171A1D1B59D62C304075EA1F",
+    "size_bytes": 131072,
+    "static_wram_bytes": 3645,
+    "conservative_peak_wram_bytes": 3726,
+    "bank0_code_bytes": 15750,
+    "bank0_headroom_bytes": 122
+  },
+  "performance": {
+    "pure_inference": {
+      "samples": 48,
+      "average_frames": 101.91666666666667,
+      "worst_frames": 107,
+      "average_seconds": 1.7063608332286915,
+      "worst_seconds": 1.7914695910593947
+    },
+    "dirty_tile_rendering": {
+      "samples": 48,
+      "average_frames": 3.0833333333333335,
+      "worst_frames": 4,
+      "average_seconds": 0.0516233449137053,
+      "worst_seconds": 0.06697082583399606
+    },
+    "sampling": {
+      "samples": 48,
+      "average_frames": 0.10416666666666667,
+      "worst_frames": 1,
+      "average_seconds": 0.0017440319227603144,
+      "worst_seconds": 0.016742706458499016
+    },
+    "attention_capture": {
+      "samples": 48,
+      "average_frames": 0.5,
+      "worst_frames": 1,
+      "average_seconds": 0.008371353229249508,
+      "worst_seconds": 0.016742706458499016
+    }
+  },
+  "ui": {
+    "schema": "dmgformer-phase6-ui-acceptance-v1",
+    "rom": "gb\\dmgformer.gb",
+    "navigation": [
+      {
+        "button": "right",
+        "selected": 1,
+        "expected_selected": 1,
+        "changed_tiles": 2,
+        "reported_writes": 2,
+        "full_redraw_delta": 0
+      },
+      {
+        "button": "left",
+        "selected": 0,
+        "expected_selected": 0,
+        "changed_tiles": 2,
+        "reported_writes": 2,
+        "full_redraw_delta": 0
+      },
+      {
+        "button": "down",
+        "selected": 2,
+        "expected_selected": 2,
+        "changed_tiles": 2,
+        "reported_writes": 2,
+        "full_redraw_delta": 0
+      },
+      {
+        "button": "up",
+        "selected": 0,
+        "expected_selected": 0,
+        "changed_tiles": 2,
+        "reported_writes": 2,
+        "full_redraw_delta": 0
+      }
+    ],
+    "generation": {
+      "begin_changed_tiles": 42,
+      "token_one_changed_tiles": 3,
+      "token_one_reported_writes": 3,
+      "token_one_rows": [
+        3
+      ],
+      "complete_changed_tiles_from_token_one": 34
+    },
+    "action_confirmations": [
+      {
+        "action": 0,
+        "proof_action": 0,
+        "generated_length": 6,
+        "accepted": true
+      },
+      {
+        "action": 1,
+        "proof_action": 1,
+        "generated_length": 6,
+        "accepted": true
+      },
+      {
+        "action": 2,
+        "proof_action": 2,
+        "generated_length": 6,
+        "accepted": true
+      },
+      {
+        "action": 3,
+        "proof_action": 3,
+        "generated_length": 7,
+        "accepted": true
+      },
+      {
+        "action": 4,
+        "proof_action": 4,
+        "generated_length": 7,
+        "accepted": true
+      },
+      {
+        "action": 5,
+        "proof_action": 5,
+        "generated_length": 6,
+        "accepted": true
+      },
+      {
+        "action": 6,
+        "proof_action": 6,
+        "generated_length": 6,
+        "accepted": true
+      },
+      {
+        "action": 7,
+        "proof_action": 7,
+        "generated_length": 5,
+        "accepted": true
+      }
+    ],
+    "scenario": {
+      "inventory_changed": true,
+      "inventory_action_grid_stable": true,
+      "room_changed": true,
+      "room_action_grid_stable": true,
+      "ending_reached": true
+    },
+    "total_tile_writes": 2731,
+    "gates": {
+      "initial_gameplay_single_full_redraw": true,
+      "direct_four_way_navigation": true,
+      "cursor_exactly_two_tile_writes": true,
+      "cursor_no_full_redraw": true,
+      "generation_no_full_redraw": true,
+      "token_incremental": true,
+      "token_only_touches_narration": true,
+      "proof_transition_is_intentional_full_redraw": true,
+      "proof_return_is_intentional_full_redraw": true,
+      "all_actions_confirmed": true,
+      "longest_selected_sentence_covered": true,
+      "inventory_transition": true,
+      "inventory_keeps_action_grid_stable": true,
+      "room_transition": true,
+      "room_keeps_action_grid_stable": true,
+      "ending_transition": true
+    },
+    "pass": true
+  },
+  "model_package": {
+    "schema": "dmgformer-model-package-v1",
+    "graph": {
+      "CTX": 20,
+      "DIM": 24,
+      "N_HEADS": 1,
+      "FFN_DIM": 32,
+      "VOCAB": 150,
+      "N_LAYERS": 1
+    },
+    "quantization": {
+      "weights": "int8",
+      "activations": "int16",
+      "accumulators": "int32",
+      "zero_point": 0
+    },
+    "attention_contract": {
+      "score_delta_scale": {
+        "multiplier": 1,
+        "right_shift": 19,
+        "clamp_min": 0,
+        "clamp_max": 63
+      },
+      "lut_size": 64,
+      "probability_scale": 255,
+      "probability_sum_bits": 16,
+      "division": "truncate_toward_zero",
+      "zero_sum_denominator": 1
+    },
+    "vocabulary": {
+      "path": "adventure/vocab.json",
+      "tokens": 150,
+      "sha256": "8d82276fbe49d589d0e2dd7810191a2f28020d8007bf11be775d76310c3f3889"
+    },
+    "tensors": {
+      "graph_path": "adventure/experiments/phase4-int6/model_quant.json",
+      "graph_sha256": "29f2ec82d09e165bacc537541d9e8f9a9606d85d234e76187cd6a6e61066900f",
+      "layout": [
+        {
+          "name": "embedding.token",
+          "kind": "tensor",
+          "offset": 0,
+          "size": 7200,
+          "allocated": 7200
+        },
+        {
+          "name": "embedding.position",
+          "kind": "tensor",
+          "offset": 7200,
+          "size": 960,
+          "allocated": 960
+        },
+        {
+          "name": "layer0.descriptor",
+          "kind": "metadata",
+          "offset": 8192,
+          "size": 46,
+          "allocated": 46
+        },
+        {
+          "name": "layer0.exp_lut",
+          "kind": "lut",
+          "offset": 8238,
+          "size": 64,
+          "allocated": 64
+        },
+        {
+          "name": "layer0.wq",
+          "kind": "linear",
+          "offset": 8304,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wk",
+          "kind": "linear",
+          "offset": 8976,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wv",
+          "kind": "linear",
+          "offset": 9648,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wo",
+          "kind": "linear",
+          "offset": 10320,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.w1",
+          "kind": "linear",
+          "offset": 10992,
+          "size": 896,
+          "allocated": 896,
+          "rows": 32,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.w2",
+          "kind": "linear",
+          "offset": 11888,
+          "size": 864,
+          "allocated": 864,
+          "rows": 24,
+          "row_bytes": 36
+        },
+        {
+          "name": "head",
+          "kind": "linear",
+          "offset": 12752,
+          "size": 4200,
+          "allocated": 4200,
+          "rows": 150,
+          "row_bytes": 28
+        }
+      ]
+    },
+    "model_fingerprint": "29F2EC82D09E165B",
+    "training_export_version": "phase6-contract-v1",
+    "quality_metrics": {
+      "token_accuracy": 0.8436018957345972,
+      "exact_match": 0.425,
+      "state_consistency": 0.425,
+      "contradiction_rate": 0.575,
+      "unique_responses": 41,
+      "evaluated_transitions": 120,
+      "internal_weight_bits": 6,
+      "head_weight_bits": 8,
+      "epochs": 10,
+      "learning_rate": 0.0003
+    },
+    "expected_memory": {
+      "model_storage_bytes": 16952,
+      "model_rom_banks": 2,
+      "inference_workspace_bytes": 2600,
+      "wram_limit_bytes": 8192,
+      "rom_limit_bytes": 4194304
+    },
+    "range_analysis": {
+      "schema": "dmgformer-range-analysis-v1",
+      "validation_rows": 240,
+      "tensors": {
+        "embed": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -2515,
+          "maximum": 2682,
+          "p001": -2213,
+          "p999": 2126,
+          "absolute_peak": 2682,
+          "saturation_count": 0
+        },
+        "query": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -2109,
+          "maximum": 2046,
+          "p001": -2071,
+          "p999": 1672,
+          "absolute_peak": 2109,
+          "saturation_count": 0
+        },
+        "key": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -2126,
+          "maximum": 2152,
+          "p001": -2062,
+          "p999": 2152,
+          "absolute_peak": 2152,
+          "saturation_count": 0
+        },
+        "value": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -11988,
+          "maximum": 14182,
+          "p001": -11988,
+          "p999": 13467,
+          "absolute_peak": 14182,
+          "saturation_count": 0
+        },
+        "scores": {
+          "format": "int32",
+          "observations": 19440,
+          "minimum": -12110489,
+          "maximum": 7947162,
+          "p001": -9848517,
+          "p999": 7850465,
+          "absolute_peak": 12110489,
+          "saturation_count": 0
+        },
+        "probs": {
+          "format": "uint8_q0.8",
+          "observations": 19440,
+          "minimum": 0,
+          "maximum": 255,
+          "p001": 0,
+          "p999": 255,
+          "absolute_peak": 255,
+          "saturation_count": 0
+        },
+        "attention_output": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -10840,
+          "maximum": 7227,
+          "p001": -9425,
+          "p999": 6444,
+          "absolute_peak": 10840,
+          "saturation_count": 0
+        },
+        "post_attention": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -5487,
+          "maximum": 3560,
+          "p001": -5487,
+          "p999": 3353,
+          "absolute_peak": 5487,
+          "saturation_count": 0
+        },
+        "ffn_activation": {
+          "format": "int16",
+          "observations": 69120,
+          "minimum": 0,
+          "maximum": 9567,
+          "p001": 0,
+          "p999": 8161,
+          "absolute_peak": 9567,
+          "saturation_count": 0
+        },
+        "ffn_output": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -5968,
+          "maximum": 6312,
+          "p001": -4024,
+          "p999": 5085,
+          "absolute_peak": 6312,
+          "saturation_count": 0
+        },
+        "hidden": {
+          "format": "int16",
+          "observations": 51840,
+          "minimum": -8874,
+          "maximum": 8368,
+          "p001": -7129,
+          "p999": 7120,
+          "absolute_peak": 8874,
+          "saturation_count": 0
+        },
+        "logits": {
+          "format": "int16",
+          "observations": 36000,
+          "minimum": -8036,
+          "maximum": 5181,
+          "p001": -6671,
+          "p999": 4517,
+          "absolute_peak": 8036,
+          "saturation_count": 0
+        }
+      },
+      "accumulator_safety": {
+        "qk_runtime_absolute_limit": 8191,
+        "observed_q_peak": 2109,
+        "observed_k_peak": 2152,
+        "observed_qk_dot_bound": 108925632,
+        "synthetic_qk_dot_bound": 1610219544,
+        "weighted_value_accumulator_bound": 167116800,
+        "linear_accumulator_product_bound_before_bias": 133169152,
+        "int32_max": 2147483647,
+        "synthetic_qk_safe": true,
+        "next_power_of_two_qk_unsafe": true,
+        "observed_within_runtime_limit": true,
+        "weighted_value_safe": true,
+        "linear_products_safe": true,
+        "maximum_equal_qk_for_int32": 9459
+      }
+    },
+    "compatible": true
+  },
+  "generated_code_audit": {
+    "bank0_code_bytes": 15750,
+    "bank0_headroom_bytes": 122,
+    "bank1_code_bytes": 8795,
+    "model_bank2_bytes": 16384,
+    "model_bank3_bytes": 568,
+    "bank4_ui_and_compute_bytes": 7721,
+    "fixed_dot24_present": true,
+    "fixed_attention_dot_present": true,
+    "quarter_square_present": true,
+    "workspace_api_present": true,
+    "unused_generic_ranker_removed": true,
+    "banked_call_trampoline_present": true
+  },
+  "range_analysis": {
+    "schema": "dmgformer-range-analysis-v1",
+    "validation_rows": 240,
+    "tensors": {
+      "embed": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -2515,
+        "maximum": 2682,
+        "p001": -2213,
+        "p999": 2126,
+        "absolute_peak": 2682,
+        "saturation_count": 0
+      },
+      "query": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -2109,
+        "maximum": 2046,
+        "p001": -2071,
+        "p999": 1672,
+        "absolute_peak": 2109,
+        "saturation_count": 0
+      },
+      "key": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -2126,
+        "maximum": 2152,
+        "p001": -2062,
+        "p999": 2152,
+        "absolute_peak": 2152,
+        "saturation_count": 0
+      },
+      "value": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -11988,
+        "maximum": 14182,
+        "p001": -11988,
+        "p999": 13467,
+        "absolute_peak": 14182,
+        "saturation_count": 0
+      },
+      "scores": {
+        "format": "int32",
+        "observations": 19440,
+        "minimum": -12110489,
+        "maximum": 7947162,
+        "p001": -9848517,
+        "p999": 7850465,
+        "absolute_peak": 12110489,
+        "saturation_count": 0
+      },
+      "probs": {
+        "format": "uint8_q0.8",
+        "observations": 19440,
+        "minimum": 0,
+        "maximum": 255,
+        "p001": 0,
+        "p999": 255,
+        "absolute_peak": 255,
+        "saturation_count": 0
+      },
+      "attention_output": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -10840,
+        "maximum": 7227,
+        "p001": -9425,
+        "p999": 6444,
+        "absolute_peak": 10840,
+        "saturation_count": 0
+      },
+      "post_attention": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -5487,
+        "maximum": 3560,
+        "p001": -5487,
+        "p999": 3353,
+        "absolute_peak": 5487,
+        "saturation_count": 0
+      },
+      "ffn_activation": {
+        "format": "int16",
+        "observations": 69120,
+        "minimum": 0,
+        "maximum": 9567,
+        "p001": 0,
+        "p999": 8161,
+        "absolute_peak": 9567,
+        "saturation_count": 0
+      },
+      "ffn_output": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -5968,
+        "maximum": 6312,
+        "p001": -4024,
+        "p999": 5085,
+        "absolute_peak": 6312,
+        "saturation_count": 0
+      },
+      "hidden": {
+        "format": "int16",
+        "observations": 51840,
+        "minimum": -8874,
+        "maximum": 8368,
+        "p001": -7129,
+        "p999": 7120,
+        "absolute_peak": 8874,
+        "saturation_count": 0
+      },
+      "logits": {
+        "format": "int16",
+        "observations": 36000,
+        "minimum": -8036,
+        "maximum": 5181,
+        "p001": -6671,
+        "p999": 4517,
+        "absolute_peak": 8036,
+        "saturation_count": 0
+      }
+    },
+    "accumulator_safety": {
+      "qk_runtime_absolute_limit": 8191,
+      "observed_q_peak": 2109,
+      "observed_k_peak": 2152,
+      "observed_qk_dot_bound": 108925632,
+      "synthetic_qk_dot_bound": 1610219544,
+      "weighted_value_accumulator_bound": 167116800,
+      "linear_accumulator_product_bound_before_bias": 133169152,
+      "int32_max": 2147483647,
+      "synthetic_qk_safe": true,
+      "next_power_of_two_qk_unsafe": true,
+      "observed_within_runtime_limit": true,
+      "weighted_value_safe": true,
+      "linear_products_safe": true,
+      "maximum_equal_qk_for_int32": 9459
+    }
+  },
+  "audit": {
+    "schema": "dmgformer-rom-audit-v1",
+    "rom": "gb\\dmgformer.gb",
+    "sha256": "BB6A097657DC43700913EC86E2F0B8C68608FE58171A1D1B59D62C304075EA1F",
+    "size_bytes": 131072,
+    "allocated_banks": 8,
+    "build_identifiers": [
+      "P6-20260713"
+    ],
+    "build_fingerprints": [
+      "P6D24A1"
+    ],
+    "model": {
+      "parameter_count": 11822,
+      "vocabulary_size": 150,
+      "storage_bytes": 16952,
+      "regions": [
+        {
+          "name": "embedding.token",
+          "kind": "tensor",
+          "offset": 0,
+          "size": 7200,
+          "allocated": 7200
+        },
+        {
+          "name": "embedding.position",
+          "kind": "tensor",
+          "offset": 7200,
+          "size": 960,
+          "allocated": 960
+        },
+        {
+          "name": "layer0.descriptor",
+          "kind": "metadata",
+          "offset": 8192,
+          "size": 46,
+          "allocated": 46
+        },
+        {
+          "name": "layer0.exp_lut",
+          "kind": "lut",
+          "offset": 8238,
+          "size": 64,
+          "allocated": 64
+        },
+        {
+          "name": "layer0.wq",
+          "kind": "linear",
+          "offset": 8304,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wk",
+          "kind": "linear",
+          "offset": 8976,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wv",
+          "kind": "linear",
+          "offset": 9648,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wo",
+          "kind": "linear",
+          "offset": 10320,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.w1",
+          "kind": "linear",
+          "offset": 10992,
+          "size": 896,
+          "allocated": 896,
+          "rows": 32,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.w2",
+          "kind": "linear",
+          "offset": 11888,
+          "size": 864,
+          "allocated": 864,
+          "rows": 24,
+          "row_bytes": 36
+        },
+        {
+          "name": "head",
+          "kind": "linear",
+          "offset": 12752,
+          "size": 4200,
+          "allocated": 4200,
+          "rows": 150,
+          "row_bytes": 28
+        }
+      ]
+    },
+    "sampling": {
+      "strategy": "seeded constrained top-k",
+      "k": 4,
+      "temperature": "balanced rank weights 8/4/2/1",
+      "prng": "xorshift16",
+      "greedy_reference_available": true
+    },
+    "attention_display": {
+      "normal_gameplay": false,
+      "inspection_heatmap": false,
+      "inspection_checksum": true,
+      "source": "captured inference attention row; visual strip removed in Phase 5.1"
+    },
+    "strings": {
+      "acceptable_ui": [
+        "<ACTION_GO_NORTH>",
+        "<ACTION_LISTEN>",
+        "<ACTION_LOOK>",
+        "<ACTION_OPEN_DOOR>",
+        "<ACTION_TAKE_KEY>",
+        "<ACTION_TAKE_LAMP>",
+        "<ACTION_TOUCH_RUNE>",
+        "<ACTION_WAKE_OWL>",
+        "<DOOR_OPEN>",
+        "<OUTCOME_DOOR_OPEN>",
+        "<OUTCOME_KEY_TAKEN>",
+        "<OUTCOME_LAMP_TAKEN>",
+        "<OUTCOME_LISTEN_ASLEEP>",
+        "<OUTCOME_LISTEN_AWAKE>",
+        "<OUTCOME_LISTEN_GONE>",
+        "<OUTCOME_LOOK_CELLAR>",
+        "<OUTCOME_LOOK_CRYPT>",
+        "<OUTCOME_LOOK_GARDEN>",
+        "<OUTCOME_LOOK_GATE>",
+        "<OUTCOME_LOOK_HALL>",
+        "<OUTCOME_LOOK_KITCHEN>",
+        "<OUTCOME_LOOK_LIBRARY>",
+        "<OUTCOME_LOOK_TOWER>",
+        "<OUTCOME_OWL_AWAKE>",
+        "<OUTCOME_OWL_WAKES>",
+        "<OWL_AWAKE>",
+        "AACTIONS",
+        "ACTION %s",
+        "ACTIONS",
+        "ATTN CHECK %u",
+        "BUILD %s",
+        "INSPECTION",
+        "LISTEN",
+        "LOOK",
+        "MODEL %s",
+        "OPEN",
+        "OPEN DOOR",
+        "SELECT %s",
+        "SELECT: CHALLENGE %u",
+        "START: BACK",
+        "START: PROOF",
+        "TAKE KEY",
+        "TAKE LAMP",
+        "THE MOON GATE OPENS",
+        "TOUCH",
+        "TOUCH RUNE",
+        "WAKE OWL"
+      ],
+      "vocabulary_entries": [
+        "<ACTION_GO_NORTH>",
+        "<ACTION_LISTEN>",
+        "<ACTION_LOOK>",
+        "<ACTION_OPEN_DOOR>",
+        "<ACTION_TAKE_KEY>",
+        "<ACTION_TAKE_LAMP>",
+        "<ACTION_TOUCH_RUNE>",
+        "<ACTION_WAKE_OWL>",
+        "<DOOR_CLOSED>",
+        "<DOOR_OPEN>",
+        "<ENDING_NONE>",
+        "<HAS_KEY>",
+        "<HAS_LAMP>",
+        "<NO_KEY>",
+        "<NO_LAMP>",
+        "<OUTCOME_DOOR_LOCKED>",
+        "<OUTCOME_DOOR_OPEN>",
+        "<OUTCOME_DOOR_UNLOCKED>",
+        "<OUTCOME_KEY_MISSING>",
+        "<OUTCOME_KEY_OWNED>",
+        "<OUTCOME_KEY_TAKEN>",
+        "<OUTCOME_LAMP_MISSING>",
+        "<OUTCOME_LAMP_OWNED>",
+        "<OUTCOME_LAMP_TAKEN>",
+        "<OUTCOME_LISTEN_ASLEEP>",
+        "<OUTCOME_LISTEN_AWAKE>",
+        "<OUTCOME_LISTEN_GONE>",
+        "<OUTCOME_LOOK_CELLAR>",
+        "<OUTCOME_LOOK_CRYPT>",
+        "<OUTCOME_LOOK_GARDEN>",
+        "<OUTCOME_LOOK_GATE>",
+        "<OUTCOME_LOOK_HALL>",
+        "<OUTCOME_LOOK_KITCHEN>",
+        "<OUTCOME_LOOK_LIBRARY>",
+        "<OUTCOME_LOOK_TOWER>",
+        "<OUTCOME_LOSS>",
+        "<OUTCOME_MOVED>",
+        "<OUTCOME_OWL_AWAKE>",
+        "<OUTCOME_OWL_GONE>",
+        "<OUTCOME_OWL_WAKES>",
+        "<OUTCOME_RUNE_DARK>",
+        "<OUTCOME_RUNE_LIT>",
+        "<OUTCOME_WIN>",
+        "<OWL_ASLEEP>",
+        "<OWL_AWAKE>",
+        "<OWL_GONE>",
+        "<ROOM_CELLAR>",
+        "<ROOM_CRYPT>",
+        "<ROOM_GARDEN>",
+        "<ROOM_GATE>",
+        "<ROOM_HALL>",
+        "<ROOM_KITCHEN>",
+        "<ROOM_LIBRARY>",
+        "<ROOM_TOWER>",
+        "<RUNE_DARK>",
+        "<RUNE_LIT>",
+        "<bos>",
+        "<eos>",
+        "ahead",
+        "already",
+        "answers",
+        "blue",
+        "brass",
+        "breathes",
+        "call",
+        "carry",
+        "cellar",
+        "closed",
+        "closes",
+        "cold",
+        "crypt",
+        "dark",
+        "darkness",
+        "door",
+        "empty",
+        "endless",
+        "eyes",
+        "feathers",
+        "fill",
+        "find",
+        "fire",
+        "follow",
+        "garden",
+        "gate",
+        "golden",
+        "gone",
+        "hall",
+        "here",
+        "into",
+        "iron",
+        "kitchen",
+        "lamp",
+        "library",
+        "lift",
+        "light",
+        "locked",
+        "moon",
+        "move",
+        "nearby",
+        "next",
+        "only",
+        "open",
+        "opens",
+        "pass",
+        "remain",
+        "room",
+        "rune",
+        "seals",
+        "shadows",
+        "shines",
+        "silence",
+        "silent",
+        "silver",
+        "sleep",
+        "sleeping",
+        "sleeps",
+        "small",
+        "soft",
+        "softly",
+        "stays",
+        "step",
+        "stir",
+        "swings",
+        "take",
+        "through",
+        "tower",
+        "waits",
+        "wakes",
+        "waking",
+        "watches",
+        "whispers",
+        "will",
+        "wind",
+        "wings",
+        "without",
+        "yours"
+      ],
+      "complete_reference_narrations_found": [],
+      "complete_demo_sentences_found": []
+    },
+    "sentence_table_symbols": [],
+    "pass": true
+  },
+  "gates": {
+    "release_sampling": true,
+    "ui_interaction_and_dirty_rendering": true,
+    "average_inference_below_2s": true,
+    "worst_inference_below_2s": true,
+    "rendering_measured_separately": true,
+    "wram_headroom": true,
+    "bank0_no_overflow": true,
+    "optimized_generated_code": true,
+    "rom_capacity": true,
+    "model_compatible": true,
+    "accumulators_safe": true,
+    "quality_valid": true,
+    "held_out_valid": true,
+    "rom_audit": true
+  },
+  "pass": true
+}

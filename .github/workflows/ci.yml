@@ -1,0 +1,85 @@
+# DMGFormer CI.
+#
+# Two jobs:
+#   1. `test` runs the regression suite via `python -m pytest tests/` (see
+#      tests/conftest.py for the mixed pytest/standalone-script runner).  The
+#      three emulator gates (release session, UI acceptance, LR35902
+#      quantized-ops) need linker symbol files produced by a local ROM build,
+#      so on a fresh checkout they report SKIPPED here and run in `rom`
+#      against the freshly built ROMs.
+#   2. `rom` rebuilds gb/dmgformer.gb and the fixed-point verification ROM
+#      with GBDK-2020, runs the bank-0 budget gate, re-runs all three emulator
+#      gates against the fresh builds (not the committed blobs), and uploads
+#      the playable ROM as an artifact.
+#
+# Requires the repository to contain the Moon Below release artifacts
+# (adventure/, gb/src phase 7b1 sources, benchmarks/).
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  GBDK_VERSION: 4.5.0
+
+jobs:
+  test:
+    name: Regression suite (pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Run the full test suite
+        run: make test
+      - name: Upload benchmark JSON outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-outputs
+          path: benchmarks/**/*.json
+          if-no-files-found: ignore
+
+  rom:
+    name: Build Game Boy ROM + emulator gates
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Install GBDK-2020
+        run: |
+          curl -sSL -o /tmp/gbdk.tar.gz \
+            "https://github.com/gbdk-2020/gbdk-2020/releases/download/${GBDK_VERSION}/gbdk-linux64.tar.gz"
+          sudo mkdir -p /opt/gbdk
+          sudo tar -xzf /tmp/gbdk.tar.gz -C /opt/gbdk
+          # GBDK's lcc is a driver, not a standard compiler: it has no
+          # --version flag.  Verify the toolchain exists instead.
+          test -x /opt/gbdk/gbdk/bin/lcc && echo "GBDK-2020 ${GBDK_VERSION} installed"
+      - name: Build the ROM from sources
+        run: make gb GBDK_HOME=/opt/gbdk/gbdk
+      - name: Build the fixed-point verification ROM
+        run: make gb-quantized-ops-verify GBDK_HOME=/opt/gbdk/gbdk
+      - name: Bank 0 budget gate
+        run: make bank0-gate GBDK_HOME=/opt/gbdk/gbdk
+      - name: Emulator gates against the built ROMs
+        run: |
+          python tests/test_release_session.py
+          python tests/test_phase6_ui.py
+          python tests/test_quantized_ops_gb.py
+      - name: Upload ROM artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dmgformer.gb
+          path: gb/dmgformer.gb
+          if-no-files-found: error

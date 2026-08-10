@@ -4,10 +4,37 @@ __pycache__/
 
 # C build intermediates
 *.o
+*.obj
 
-# Native reference binary (built from committed weights via `mingw32-make native`)
-/native/dmgformer.exe
+# Windows executables (native reference + test harness binaries)
+*.exe
+
+# Native reference binaries (built from committed weights via `mingw32-make
+# native`) and per-test harness binaries (dmgformer-phase7, dmgformer-kv, ...).
+/native/*.exe
+
+# Stray Intel HEX linker output (e.g. an accidental `lcc -o a.ihx`).
+/a.ihx
 
 # Game Boy linker metadata (the ROM itself, gb/dmgformer.gb, is committed)
+/gb/*.gb
+!/gb/dmgformer.gb
+/gb/*.map
+/gb/*.noi
+/gb/*.asm
+/gb/*.lst
+/gb/*.sym
 /gb/dmgformer.map
 /gb/dmgformer.noi
+/gb/dmgformer-profile.gb
+/gb/dmgformer-profile.map
+/gb/dmgformer-profile.noi
+/gb/a.ihx
+/gb/dmgformer-benchmark.gb
+/gb/dmgformer-benchmark.map
+/gb/dmgformer-benchmark.noi
+/gb/dmgformer-benchmark-*
+/gb/dmgformer-adventure-full.*
+/gb/dmgformer-microbench.*
+/gb/dmgformer-e2e8.*
+/benchmarks/adventure/profile-build/

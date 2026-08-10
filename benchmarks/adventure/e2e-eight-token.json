@@ -1,0 +1,42 @@
+{
+  "schema": "dmgformer-adventure-e2e8-v1",
+  "tokens": 8,
+  "total_frames": 2337,
+  "token_frames": [
+    281,
+    281,
+    284,
+    287,
+    289,
+    292,
+    293,
+    291
+  ],
+  "cycles_per_token": [
+    19732944,
+    19732944,
+    19943616,
+    20154288,
+    20294736,
+    20505408,
+    20575632,
+    20435184
+  ],
+  "first_token_frames": 281,
+  "average_subsequent_frames": 288.14285714285717,
+  "p50_frames": 288.0,
+  "worst_frames": 293,
+  "total_seconds": 39.127704993512204,
+  "text": "the cellar waits in silence room fill .",
+  "token_ids": [
+    136,
+    69,
+    139,
+    91,
+    122,
+    117,
+    81,
+    3
+  ],
+  "notes": "Benchmark build suppresses punctuation until token 8; release ROM stops at natural punctuation."
+}

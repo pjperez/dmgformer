@@ -1,0 +1,21 @@
+{
+  "schema": "dmgformer-phase7-semantic-masks-v1",
+  "vocabulary_size": 232,
+  "bytes_per_mask": 29,
+  "table_bytes": 4796,
+  "dimensions": {
+    "outcome": 40,
+    "room": 14,
+    "item": 9,
+    "local": 28,
+    "action": 10,
+    "threat": 4
+  },
+  "outcome_position_classes": 0,
+  "ordered_output_conditioning": "global grammar position only",
+  "outcome_specific_position_conditioning": false,
+  "ending_stage_classes": 18,
+  "mask_contract": "unordered outcome lexicon, corpus-global grammar position, exact contextual grounding, and punctuation",
+  "contextual_tokens": 41,
+  "sentence_table": false
+}

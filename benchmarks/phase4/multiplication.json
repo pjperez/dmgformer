@@ -1,0 +1,51 @@
+{
+  "schema": "dmgformer-phase4-multiply-v1",
+  "emulator": "PyBoy 2.7.0",
+  "cycles_per_frame": 70224,
+  "frame_uncertainty": 1,
+  "notes": "Composite call loops; dot costs are normalized per MAC.",
+  "results": [
+    {
+      "operation": "c_shift_add_i8_i16",
+      "frames": 302,
+      "operations": 8192,
+      "cycles": 21207648,
+      "cycles_per_operation": 2588.82421875
+    },
+    {
+      "operation": "asm_shift_add_i8_i16",
+      "frames": 140,
+      "operations": 8192,
+      "cycles": 9831360,
+      "cycles_per_operation": 1200.1171875
+    },
+    {
+      "operation": "asm_quarter_square_i8_i16",
+      "frames": 119,
+      "operations": 8192,
+      "cycles": 8356656,
+      "cycles_per_operation": 1020.099609375
+    },
+    {
+      "operation": "asm_quarter_square_u8_i16",
+      "frames": 111,
+      "operations": 8192,
+      "cycles": 7794864,
+      "cycles_per_operation": 951.521484375
+    },
+    {
+      "operation": "asm_fused_dot24_i8_i16",
+      "frames": 213,
+      "operations": 12288,
+      "cycles": 14957712,
+      "cycles_per_operation": 1217.26171875
+    },
+    {
+      "operation": "asm_fused_dot24_i16_i16",
+      "frames": 878,
+      "operations": 12288,
+      "cycles": 61656672,
+      "cycles_per_operation": 5017.6328125
+    }
+  ]
+}

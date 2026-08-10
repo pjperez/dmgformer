@@ -1,0 +1,4856 @@
+{
+  "schema": "dmgformer-phase5-v1",
+  "emulator": "PyBoy 2.7.0",
+  "frames_per_second": 59.7275,
+  "target_frames": 119.455,
+  "release": {
+    "sha256": "ACD2DAE431CFB35057571B7DC3B815FE68DD7A884F6F9FDE2CA2464A85CDB218",
+    "size_bytes": 131072,
+    "static_wram_bytes": 3233,
+    "conservative_peak_wram_bytes": 3314
+  },
+  "repeated_look": [
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 1,
+      "seed": 40,
+      "action_seed": 40,
+      "action": "look",
+      "prng_state_after": 5681,
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        106
+      ],
+      "sampling_frames": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "proof": {
+        "seed": 5681,
+        "attention_checksum": 14354,
+        "action": 0,
+        "selected_token": 69,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 40,
+          "seed_after": 13858,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 1,
+          "seed_before": 13858,
+          "seed_after": 5681,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            60,
+            -23
+          ],
+          "selected_id": 69,
+          "selected": "cellar"
+        },
+        {
+          "position": 2,
+          "seed_before": 5681,
+          "seed_after": 5681,
+          "mask_count": 1,
+          "mask_hash": 8197,
+          "candidate_ids": [
+            139
+          ],
+          "candidates": [
+            "waits"
+          ],
+          "scores": [
+            79
+          ],
+          "selected_id": 139,
+          "selected": "waits"
+        },
+        {
+          "position": 3,
+          "seed_before": 5681,
+          "seed_after": 5681,
+          "mask_count": 1,
+          "mask_hash": 8405,
+          "candidate_ids": [
+            91
+          ],
+          "candidates": [
+            "in"
+          ],
+          "scores": [
+            69
+          ],
+          "selected_id": 91,
+          "selected": "in"
+        },
+        {
+          "position": 4,
+          "seed_before": 5681,
+          "seed_after": 5681,
+          "mask_count": 1,
+          "mask_hash": 8434,
+          "candidate_ids": [
+            122
+          ],
+          "candidates": [
+            "silence"
+          ],
+          "scores": [
+            84
+          ],
+          "selected_id": 122,
+          "selected": "silence"
+        },
+        {
+          "position": 5,
+          "seed_before": 5681,
+          "seed_after": 5681,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            94
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    },
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 2,
+      "seed": 5681,
+      "action_seed": 5681,
+      "action": "look",
+      "prng_state_after": 9415,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        69,
+        3
+      ],
+      "text": "cold shadows fill the cellar .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "sampling_frames": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "render_frames": [
+        3,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "proof": {
+        "seed": 9415,
+        "attention_checksum": 12717,
+        "action": 0,
+        "selected_token": 69,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 5681,
+          "seed_after": 47286,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 72,
+          "selected": "cold"
+        },
+        {
+          "position": 1,
+          "seed_before": 47286,
+          "seed_after": 47286,
+          "mask_count": 1,
+          "mask_hash": 8432,
+          "candidate_ids": [
+            120
+          ],
+          "candidates": [
+            "shadows"
+          ],
+          "scores": [
+            69
+          ],
+          "selected_id": 120,
+          "selected": "shadows"
+        },
+        {
+          "position": 2,
+          "seed_before": 47286,
+          "seed_after": 47286,
+          "mask_count": 1,
+          "mask_hash": 8411,
+          "candidate_ids": [
+            81
+          ],
+          "candidates": [
+            "fill"
+          ],
+          "scores": [
+            58
+          ],
+          "selected_id": 81,
+          "selected": "fill"
+        },
+        {
+          "position": 3,
+          "seed_before": 47286,
+          "seed_after": 47286,
+          "mask_count": 1,
+          "mask_hash": 8192,
+          "candidate_ids": [
+            136
+          ],
+          "candidates": [
+            "the"
+          ],
+          "scores": [
+            60
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 4,
+          "seed_before": 47286,
+          "seed_after": 9415,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            51,
+            -31
+          ],
+          "selected_id": 69,
+          "selected": "cellar"
+        },
+        {
+          "position": 5,
+          "seed_before": 9415,
+          "seed_after": 9415,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            94
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    },
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 3,
+      "seed": 9415,
+      "action_seed": 9415,
+      "action": "look",
+      "prng_state_after": 48428,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        117,
+        3
+      ],
+      "text": "cold shadows fill the room .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "sampling_frames": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "render_frames": [
+        3,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      "proof": {
+        "seed": 48428,
+        "attention_checksum": 15423,
+        "action": 0,
+        "selected_token": 117,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          1,
+          1,
+          3,
+          3,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 9415,
+          "seed_after": 9060,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 72,
+          "selected": "cold"
+        },
+        {
+          "position": 1,
+          "seed_before": 9060,
+          "seed_after": 9060,
+          "mask_count": 1,
+          "mask_hash": 8432,
+          "candidate_ids": [
+            120
+          ],
+          "candidates": [
+            "shadows"
+          ],
+          "scores": [
+            69
+          ],
+          "selected_id": 120,
+          "selected": "shadows"
+        },
+        {
+          "position": 2,
+          "seed_before": 9060,
+          "seed_after": 9060,
+          "mask_count": 1,
+          "mask_hash": 8411,
+          "candidate_ids": [
+            81
+          ],
+          "candidates": [
+            "fill"
+          ],
+          "scores": [
+            58
+          ],
+          "selected_id": 81,
+          "selected": "fill"
+        },
+        {
+          "position": 3,
+          "seed_before": 9060,
+          "seed_after": 9060,
+          "mask_count": 1,
+          "mask_hash": 8192,
+          "candidate_ids": [
+            136
+          ],
+          "candidates": [
+            "the"
+          ],
+          "scores": [
+            60
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 4,
+          "seed_before": 9060,
+          "seed_after": 48428,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            51,
+            -31
+          ],
+          "selected_id": 117,
+          "selected": "room"
+        },
+        {
+          "position": 5,
+          "seed_before": 48428,
+          "seed_after": 48428,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            75
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    },
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 4,
+      "seed": 48428,
+      "action_seed": 48428,
+      "action": "look",
+      "prng_state_after": 45246,
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        106
+      ],
+      "sampling_frames": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "proof": {
+        "seed": 45246,
+        "attention_checksum": 14354,
+        "action": 0,
+        "selected_token": 69,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 48428,
+          "seed_after": 4665,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 1,
+          "seed_before": 4665,
+          "seed_after": 45246,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            60,
+            -23
+          ],
+          "selected_id": 69,
+          "selected": "cellar"
+        },
+        {
+          "position": 2,
+          "seed_before": 45246,
+          "seed_after": 45246,
+          "mask_count": 1,
+          "mask_hash": 8197,
+          "candidate_ids": [
+            139
+          ],
+          "candidates": [
+            "waits"
+          ],
+          "scores": [
+            79
+          ],
+          "selected_id": 139,
+          "selected": "waits"
+        },
+        {
+          "position": 3,
+          "seed_before": 45246,
+          "seed_after": 45246,
+          "mask_count": 1,
+          "mask_hash": 8405,
+          "candidate_ids": [
+            91
+          ],
+          "candidates": [
+            "in"
+          ],
+          "scores": [
+            69
+          ],
+          "selected_id": 91,
+          "selected": "in"
+        },
+        {
+          "position": 4,
+          "seed_before": 45246,
+          "seed_after": 45246,
+          "mask_count": 1,
+          "mask_hash": 8434,
+          "candidate_ids": [
+            122
+          ],
+          "candidates": [
+            "silence"
+          ],
+          "scores": [
+            84
+          ],
+          "selected_id": 122,
+          "selected": "silence"
+        },
+        {
+          "position": 5,
+          "seed_before": 45246,
+          "seed_after": 45246,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            94
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    },
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 5,
+      "seed": 45246,
+      "action_seed": 45246,
+      "action": "look",
+      "prng_state_after": 10856,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        117,
+        3
+      ],
+      "text": "cold shadows fill the room .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "sampling_frames": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "render_frames": [
+        3,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      "proof": {
+        "seed": 10856,
+        "attention_checksum": 15423,
+        "action": 0,
+        "selected_token": 117,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          1,
+          1,
+          3,
+          3,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 45246,
+          "seed_after": 9929,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 72,
+          "selected": "cold"
+        },
+        {
+          "position": 1,
+          "seed_before": 9929,
+          "seed_after": 9929,
+          "mask_count": 1,
+          "mask_hash": 8432,
+          "candidate_ids": [
+            120
+          ],
+          "candidates": [
+            "shadows"
+          ],
+          "scores": [
+            69
+          ],
+          "selected_id": 120,
+          "selected": "shadows"
+        },
+        {
+          "position": 2,
+          "seed_before": 9929,
+          "seed_after": 9929,
+          "mask_count": 1,
+          "mask_hash": 8411,
+          "candidate_ids": [
+            81
+          ],
+          "candidates": [
+            "fill"
+          ],
+          "scores": [
+            58
+          ],
+          "selected_id": 81,
+          "selected": "fill"
+        },
+        {
+          "position": 3,
+          "seed_before": 9929,
+          "seed_after": 9929,
+          "mask_count": 1,
+          "mask_hash": 8192,
+          "candidate_ids": [
+            136
+          ],
+          "candidates": [
+            "the"
+          ],
+          "scores": [
+            60
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 4,
+          "seed_before": 9929,
+          "seed_after": 10856,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            51,
+            -31
+          ],
+          "selected_id": 117,
+          "selected": "room"
+        },
+        {
+          "position": 5,
+          "seed_before": 10856,
+          "seed_after": 10856,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            75
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    },
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 6,
+      "seed": 10856,
+      "action_seed": 10856,
+      "action": "look",
+      "prng_state_after": 18562,
+      "token_ids": [
+        136,
+        117,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the room waits in silence .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        107
+      ],
+      "sampling_frames": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "attention_capture_frames": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "proof": {
+        "seed": 18562,
+        "attention_checksum": 13586,
+        "action": 0,
+        "selected_token": 117,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          3,
+          3,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 10856,
+          "seed_after": 31079,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 1,
+          "seed_before": 31079,
+          "seed_after": 18562,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            60,
+            -23
+          ],
+          "selected_id": 117,
+          "selected": "room"
+        },
+        {
+          "position": 2,
+          "seed_before": 18562,
+          "seed_after": 18562,
+          "mask_count": 1,
+          "mask_hash": 8197,
+          "candidate_ids": [
+            139
+          ],
+          "candidates": [
+            "waits"
+          ],
+          "scores": [
+            80
+          ],
+          "selected_id": 139,
+          "selected": "waits"
+        },
+        {
+          "position": 3,
+          "seed_before": 18562,
+          "seed_after": 18562,
+          "mask_count": 1,
+          "mask_hash": 8405,
+          "candidate_ids": [
+            91
+          ],
+          "candidates": [
+            "in"
+          ],
+          "scores": [
+            67
+          ],
+          "selected_id": 91,
+          "selected": "in"
+        },
+        {
+          "position": 4,
+          "seed_before": 18562,
+          "seed_after": 18562,
+          "mask_count": 1,
+          "mask_hash": 8434,
+          "candidate_ids": [
+            122
+          ],
+          "candidates": [
+            "silence"
+          ],
+          "scores": [
+            87
+          ],
+          "selected_id": 122,
+          "selected": "silence"
+        },
+        {
+          "position": 5,
+          "seed_before": 18562,
+          "seed_after": 18562,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            99
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    },
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 7,
+      "seed": 18562,
+      "action_seed": 18562,
+      "action": "look",
+      "prng_state_after": 60576,
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        106
+      ],
+      "sampling_frames": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "proof": {
+        "seed": 60576,
+        "attention_checksum": 14354,
+        "action": 0,
+        "selected_token": 69,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 18562,
+          "seed_after": 36742,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 1,
+          "seed_before": 36742,
+          "seed_after": 60576,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            60,
+            -23
+          ],
+          "selected_id": 69,
+          "selected": "cellar"
+        },
+        {
+          "position": 2,
+          "seed_before": 60576,
+          "seed_after": 60576,
+          "mask_count": 1,
+          "mask_hash": 8197,
+          "candidate_ids": [
+            139
+          ],
+          "candidates": [
+            "waits"
+          ],
+          "scores": [
+            79
+          ],
+          "selected_id": 139,
+          "selected": "waits"
+        },
+        {
+          "position": 3,
+          "seed_before": 60576,
+          "seed_after": 60576,
+          "mask_count": 1,
+          "mask_hash": 8405,
+          "candidate_ids": [
+            91
+          ],
+          "candidates": [
+            "in"
+          ],
+          "scores": [
+            69
+          ],
+          "selected_id": 91,
+          "selected": "in"
+        },
+        {
+          "position": 4,
+          "seed_before": 60576,
+          "seed_after": 60576,
+          "mask_count": 1,
+          "mask_hash": 8434,
+          "candidate_ids": [
+            122
+          ],
+          "candidates": [
+            "silence"
+          ],
+          "scores": [
+            84
+          ],
+          "selected_id": 122,
+          "selected": "silence"
+        },
+        {
+          "position": 5,
+          "seed_before": 60576,
+          "seed_after": 60576,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            94
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    },
+    {
+      "rom": "dmgformer.gb",
+      "repetition": 8,
+      "seed": 60576,
+      "action_seed": 60576,
+      "action": "look",
+      "prng_state_after": 56800,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        69,
+        3
+      ],
+      "text": "cold shadows fill the cellar .",
+      "stop_position": 6,
+      "state_before": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_after": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        31
+      ],
+      "state_unchanged": true,
+      "valid": true,
+      "visible_frames": 638,
+      "visible_response_frames": 638,
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "sampling_frames": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "render_frames": [
+        3,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "proof": {
+        "seed": 56800,
+        "attention_checksum": 12717,
+        "action": 0,
+        "selected_token": 69,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "decisions": [
+        {
+          "position": 0,
+          "seed_before": 60576,
+          "seed_after": 17150,
+          "mask_count": 2,
+          "mask_hash": 4281,
+          "candidate_ids": [
+            72,
+            136
+          ],
+          "candidates": [
+            "cold",
+            "the"
+          ],
+          "scores": [
+            47,
+            44
+          ],
+          "selected_id": 72,
+          "selected": "cold"
+        },
+        {
+          "position": 1,
+          "seed_before": 17150,
+          "seed_after": 17150,
+          "mask_count": 1,
+          "mask_hash": 8432,
+          "candidate_ids": [
+            120
+          ],
+          "candidates": [
+            "shadows"
+          ],
+          "scores": [
+            69
+          ],
+          "selected_id": 120,
+          "selected": "shadows"
+        },
+        {
+          "position": 2,
+          "seed_before": 17150,
+          "seed_after": 17150,
+          "mask_count": 1,
+          "mask_hash": 8411,
+          "candidate_ids": [
+            81
+          ],
+          "candidates": [
+            "fill"
+          ],
+          "scores": [
+            58
+          ],
+          "selected_id": 81,
+          "selected": "fill"
+        },
+        {
+          "position": 3,
+          "seed_before": 17150,
+          "seed_after": 17150,
+          "mask_count": 1,
+          "mask_hash": 8192,
+          "candidate_ids": [
+            136
+          ],
+          "candidates": [
+            "the"
+          ],
+          "scores": [
+            60
+          ],
+          "selected_id": 136,
+          "selected": "the"
+        },
+        {
+          "position": 4,
+          "seed_before": 17150,
+          "seed_after": 56800,
+          "mask_count": 2,
+          "mask_hash": 4517,
+          "candidate_ids": [
+            69,
+            117
+          ],
+          "candidates": [
+            "cellar",
+            "room"
+          ],
+          "scores": [
+            51,
+            -31
+          ],
+          "selected_id": 69,
+          "selected": "cellar"
+        },
+        {
+          "position": 5,
+          "seed_before": 56800,
+          "seed_after": 56800,
+          "mask_count": 1,
+          "mask_hash": 8333,
+          "candidate_ids": [
+            3
+          ],
+          "candidates": [
+            "."
+          ],
+          "scores": [
+            94
+          ],
+          "selected_id": 3,
+          "selected": "."
+        }
+      ]
+    }
+  ],
+  "production_button_session": {
+    "schema": "dmgformer-phase51-release-session-v1",
+    "rom": "C:\\src\\dmgformer\\gb\\dmgformer.gb",
+    "input": "eight repeated A-button LOOK actions in one boot session",
+    "memory_seed_injection": false,
+    "unique_outputs": 4,
+    "longest_identical_streak": 1,
+    "runs": [
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 1,
+        "seed": 40,
+        "action_seed": 40,
+        "action": "look",
+        "prng_state_after": 5681,
+        "token_ids": [
+          136,
+          69,
+          139,
+          91,
+          122,
+          3
+        ],
+        "text": "the cellar waits in silence .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          97,
+          99,
+          102,
+          104,
+          106
+        ],
+        "sampling_frames": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "attention_capture_frames": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "render_frames": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "proof": {
+          "seed": 5681,
+          "attention_checksum": 14354,
+          "action": 0,
+          "selected_token": 69,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            1,
+            3,
+            3,
+            2,
+            2,
+            1,
+            2
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 40,
+            "seed_after": 13858,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 1,
+            "seed_before": 13858,
+            "seed_after": 5681,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              60,
+              -23
+            ],
+            "selected_id": 69,
+            "selected": "cellar"
+          },
+          {
+            "position": 2,
+            "seed_before": 5681,
+            "seed_after": 5681,
+            "mask_count": 1,
+            "mask_hash": 8197,
+            "candidate_ids": [
+              139
+            ],
+            "candidates": [
+              "waits"
+            ],
+            "scores": [
+              79
+            ],
+            "selected_id": 139,
+            "selected": "waits"
+          },
+          {
+            "position": 3,
+            "seed_before": 5681,
+            "seed_after": 5681,
+            "mask_count": 1,
+            "mask_hash": 8405,
+            "candidate_ids": [
+              91
+            ],
+            "candidates": [
+              "in"
+            ],
+            "scores": [
+              69
+            ],
+            "selected_id": 91,
+            "selected": "in"
+          },
+          {
+            "position": 4,
+            "seed_before": 5681,
+            "seed_after": 5681,
+            "mask_count": 1,
+            "mask_hash": 8434,
+            "candidate_ids": [
+              122
+            ],
+            "candidates": [
+              "silence"
+            ],
+            "scores": [
+              84
+            ],
+            "selected_id": 122,
+            "selected": "silence"
+          },
+          {
+            "position": 5,
+            "seed_before": 5681,
+            "seed_after": 5681,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              94
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      },
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 2,
+        "seed": 5681,
+        "action_seed": 5681,
+        "action": "look",
+        "prng_state_after": 9415,
+        "token_ids": [
+          72,
+          120,
+          81,
+          136,
+          69,
+          3
+        ],
+        "text": "cold shadows fill the cellar .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          96,
+          99,
+          101,
+          104,
+          107
+        ],
+        "sampling_frames": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "attention_capture_frames": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "render_frames": [
+          3,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "proof": {
+          "seed": 9415,
+          "attention_checksum": 12717,
+          "action": 0,
+          "selected_token": 69,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            3,
+            2,
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 5681,
+            "seed_after": 47286,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 72,
+            "selected": "cold"
+          },
+          {
+            "position": 1,
+            "seed_before": 47286,
+            "seed_after": 47286,
+            "mask_count": 1,
+            "mask_hash": 8432,
+            "candidate_ids": [
+              120
+            ],
+            "candidates": [
+              "shadows"
+            ],
+            "scores": [
+              69
+            ],
+            "selected_id": 120,
+            "selected": "shadows"
+          },
+          {
+            "position": 2,
+            "seed_before": 47286,
+            "seed_after": 47286,
+            "mask_count": 1,
+            "mask_hash": 8411,
+            "candidate_ids": [
+              81
+            ],
+            "candidates": [
+              "fill"
+            ],
+            "scores": [
+              58
+            ],
+            "selected_id": 81,
+            "selected": "fill"
+          },
+          {
+            "position": 3,
+            "seed_before": 47286,
+            "seed_after": 47286,
+            "mask_count": 1,
+            "mask_hash": 8192,
+            "candidate_ids": [
+              136
+            ],
+            "candidates": [
+              "the"
+            ],
+            "scores": [
+              60
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 4,
+            "seed_before": 47286,
+            "seed_after": 9415,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              51,
+              -31
+            ],
+            "selected_id": 69,
+            "selected": "cellar"
+          },
+          {
+            "position": 5,
+            "seed_before": 9415,
+            "seed_after": 9415,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              94
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      },
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 3,
+        "seed": 9415,
+        "action_seed": 9415,
+        "action": "look",
+        "prng_state_after": 48428,
+        "token_ids": [
+          72,
+          120,
+          81,
+          136,
+          117,
+          3
+        ],
+        "text": "cold shadows fill the room .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          96,
+          99,
+          101,
+          104,
+          107
+        ],
+        "sampling_frames": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "attention_capture_frames": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "render_frames": [
+          3,
+          2,
+          2,
+          2,
+          3,
+          2
+        ],
+        "proof": {
+          "seed": 48428,
+          "attention_checksum": 15423,
+          "action": 0,
+          "selected_token": 117,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            1,
+            1,
+            3,
+            3,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 9415,
+            "seed_after": 9060,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 72,
+            "selected": "cold"
+          },
+          {
+            "position": 1,
+            "seed_before": 9060,
+            "seed_after": 9060,
+            "mask_count": 1,
+            "mask_hash": 8432,
+            "candidate_ids": [
+              120
+            ],
+            "candidates": [
+              "shadows"
+            ],
+            "scores": [
+              69
+            ],
+            "selected_id": 120,
+            "selected": "shadows"
+          },
+          {
+            "position": 2,
+            "seed_before": 9060,
+            "seed_after": 9060,
+            "mask_count": 1,
+            "mask_hash": 8411,
+            "candidate_ids": [
+              81
+            ],
+            "candidates": [
+              "fill"
+            ],
+            "scores": [
+              58
+            ],
+            "selected_id": 81,
+            "selected": "fill"
+          },
+          {
+            "position": 3,
+            "seed_before": 9060,
+            "seed_after": 9060,
+            "mask_count": 1,
+            "mask_hash": 8192,
+            "candidate_ids": [
+              136
+            ],
+            "candidates": [
+              "the"
+            ],
+            "scores": [
+              60
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 4,
+            "seed_before": 9060,
+            "seed_after": 48428,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              51,
+              -31
+            ],
+            "selected_id": 117,
+            "selected": "room"
+          },
+          {
+            "position": 5,
+            "seed_before": 48428,
+            "seed_after": 48428,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              75
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      },
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 4,
+        "seed": 48428,
+        "action_seed": 48428,
+        "action": "look",
+        "prng_state_after": 45246,
+        "token_ids": [
+          136,
+          69,
+          139,
+          91,
+          122,
+          3
+        ],
+        "text": "the cellar waits in silence .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          97,
+          99,
+          102,
+          104,
+          106
+        ],
+        "sampling_frames": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "attention_capture_frames": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "render_frames": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "proof": {
+          "seed": 45246,
+          "attention_checksum": 14354,
+          "action": 0,
+          "selected_token": 69,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            1,
+            3,
+            3,
+            2,
+            2,
+            1,
+            2
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 48428,
+            "seed_after": 4665,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 1,
+            "seed_before": 4665,
+            "seed_after": 45246,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              60,
+              -23
+            ],
+            "selected_id": 69,
+            "selected": "cellar"
+          },
+          {
+            "position": 2,
+            "seed_before": 45246,
+            "seed_after": 45246,
+            "mask_count": 1,
+            "mask_hash": 8197,
+            "candidate_ids": [
+              139
+            ],
+            "candidates": [
+              "waits"
+            ],
+            "scores": [
+              79
+            ],
+            "selected_id": 139,
+            "selected": "waits"
+          },
+          {
+            "position": 3,
+            "seed_before": 45246,
+            "seed_after": 45246,
+            "mask_count": 1,
+            "mask_hash": 8405,
+            "candidate_ids": [
+              91
+            ],
+            "candidates": [
+              "in"
+            ],
+            "scores": [
+              69
+            ],
+            "selected_id": 91,
+            "selected": "in"
+          },
+          {
+            "position": 4,
+            "seed_before": 45246,
+            "seed_after": 45246,
+            "mask_count": 1,
+            "mask_hash": 8434,
+            "candidate_ids": [
+              122
+            ],
+            "candidates": [
+              "silence"
+            ],
+            "scores": [
+              84
+            ],
+            "selected_id": 122,
+            "selected": "silence"
+          },
+          {
+            "position": 5,
+            "seed_before": 45246,
+            "seed_after": 45246,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              94
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      },
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 5,
+        "seed": 45246,
+        "action_seed": 45246,
+        "action": "look",
+        "prng_state_after": 10856,
+        "token_ids": [
+          72,
+          120,
+          81,
+          136,
+          117,
+          3
+        ],
+        "text": "cold shadows fill the room .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          96,
+          99,
+          101,
+          104,
+          107
+        ],
+        "sampling_frames": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "attention_capture_frames": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "render_frames": [
+          3,
+          2,
+          2,
+          2,
+          3,
+          2
+        ],
+        "proof": {
+          "seed": 10856,
+          "attention_checksum": 15423,
+          "action": 0,
+          "selected_token": 117,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            1,
+            1,
+            3,
+            3,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 45246,
+            "seed_after": 9929,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 72,
+            "selected": "cold"
+          },
+          {
+            "position": 1,
+            "seed_before": 9929,
+            "seed_after": 9929,
+            "mask_count": 1,
+            "mask_hash": 8432,
+            "candidate_ids": [
+              120
+            ],
+            "candidates": [
+              "shadows"
+            ],
+            "scores": [
+              69
+            ],
+            "selected_id": 120,
+            "selected": "shadows"
+          },
+          {
+            "position": 2,
+            "seed_before": 9929,
+            "seed_after": 9929,
+            "mask_count": 1,
+            "mask_hash": 8411,
+            "candidate_ids": [
+              81
+            ],
+            "candidates": [
+              "fill"
+            ],
+            "scores": [
+              58
+            ],
+            "selected_id": 81,
+            "selected": "fill"
+          },
+          {
+            "position": 3,
+            "seed_before": 9929,
+            "seed_after": 9929,
+            "mask_count": 1,
+            "mask_hash": 8192,
+            "candidate_ids": [
+              136
+            ],
+            "candidates": [
+              "the"
+            ],
+            "scores": [
+              60
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 4,
+            "seed_before": 9929,
+            "seed_after": 10856,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              51,
+              -31
+            ],
+            "selected_id": 117,
+            "selected": "room"
+          },
+          {
+            "position": 5,
+            "seed_before": 10856,
+            "seed_after": 10856,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              75
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      },
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 6,
+        "seed": 10856,
+        "action_seed": 10856,
+        "action": "look",
+        "prng_state_after": 18562,
+        "token_ids": [
+          136,
+          117,
+          139,
+          91,
+          122,
+          3
+        ],
+        "text": "the room waits in silence .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          97,
+          99,
+          102,
+          104,
+          107
+        ],
+        "sampling_frames": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "attention_capture_frames": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "render_frames": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "proof": {
+          "seed": 18562,
+          "attention_checksum": 13586,
+          "action": 0,
+          "selected_token": 117,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            1,
+            3,
+            3,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 10856,
+            "seed_after": 31079,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 1,
+            "seed_before": 31079,
+            "seed_after": 18562,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              60,
+              -23
+            ],
+            "selected_id": 117,
+            "selected": "room"
+          },
+          {
+            "position": 2,
+            "seed_before": 18562,
+            "seed_after": 18562,
+            "mask_count": 1,
+            "mask_hash": 8197,
+            "candidate_ids": [
+              139
+            ],
+            "candidates": [
+              "waits"
+            ],
+            "scores": [
+              80
+            ],
+            "selected_id": 139,
+            "selected": "waits"
+          },
+          {
+            "position": 3,
+            "seed_before": 18562,
+            "seed_after": 18562,
+            "mask_count": 1,
+            "mask_hash": 8405,
+            "candidate_ids": [
+              91
+            ],
+            "candidates": [
+              "in"
+            ],
+            "scores": [
+              67
+            ],
+            "selected_id": 91,
+            "selected": "in"
+          },
+          {
+            "position": 4,
+            "seed_before": 18562,
+            "seed_after": 18562,
+            "mask_count": 1,
+            "mask_hash": 8434,
+            "candidate_ids": [
+              122
+            ],
+            "candidates": [
+              "silence"
+            ],
+            "scores": [
+              87
+            ],
+            "selected_id": 122,
+            "selected": "silence"
+          },
+          {
+            "position": 5,
+            "seed_before": 18562,
+            "seed_after": 18562,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              99
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      },
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 7,
+        "seed": 18562,
+        "action_seed": 18562,
+        "action": "look",
+        "prng_state_after": 60576,
+        "token_ids": [
+          136,
+          69,
+          139,
+          91,
+          122,
+          3
+        ],
+        "text": "the cellar waits in silence .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          97,
+          99,
+          102,
+          104,
+          106
+        ],
+        "sampling_frames": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "attention_capture_frames": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "render_frames": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "proof": {
+          "seed": 60576,
+          "attention_checksum": 14354,
+          "action": 0,
+          "selected_token": 69,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            2,
+            2,
+            3,
+            2,
+            3,
+            2,
+            1,
+            3,
+            3,
+            2,
+            2,
+            1,
+            2
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 18562,
+            "seed_after": 36742,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 1,
+            "seed_before": 36742,
+            "seed_after": 60576,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              60,
+              -23
+            ],
+            "selected_id": 69,
+            "selected": "cellar"
+          },
+          {
+            "position": 2,
+            "seed_before": 60576,
+            "seed_after": 60576,
+            "mask_count": 1,
+            "mask_hash": 8197,
+            "candidate_ids": [
+              139
+            ],
+            "candidates": [
+              "waits"
+            ],
+            "scores": [
+              79
+            ],
+            "selected_id": 139,
+            "selected": "waits"
+          },
+          {
+            "position": 3,
+            "seed_before": 60576,
+            "seed_after": 60576,
+            "mask_count": 1,
+            "mask_hash": 8405,
+            "candidate_ids": [
+              91
+            ],
+            "candidates": [
+              "in"
+            ],
+            "scores": [
+              69
+            ],
+            "selected_id": 91,
+            "selected": "in"
+          },
+          {
+            "position": 4,
+            "seed_before": 60576,
+            "seed_after": 60576,
+            "mask_count": 1,
+            "mask_hash": 8434,
+            "candidate_ids": [
+              122
+            ],
+            "candidates": [
+              "silence"
+            ],
+            "scores": [
+              84
+            ],
+            "selected_id": 122,
+            "selected": "silence"
+          },
+          {
+            "position": 5,
+            "seed_before": 60576,
+            "seed_after": 60576,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              94
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      },
+      {
+        "rom": "dmgformer.gb",
+        "repetition": 8,
+        "seed": 60576,
+        "action_seed": 60576,
+        "action": "look",
+        "prng_state_after": 56800,
+        "token_ids": [
+          72,
+          120,
+          81,
+          136,
+          69,
+          3
+        ],
+        "text": "cold shadows fill the cellar .",
+        "stop_position": 6,
+        "state_before": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_after": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          31
+        ],
+        "state_unchanged": true,
+        "valid": true,
+        "visible_frames": 638,
+        "visible_response_frames": 638,
+        "inference_frames": [
+          100,
+          96,
+          99,
+          101,
+          104,
+          107
+        ],
+        "sampling_frames": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "attention_capture_frames": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "render_frames": [
+          3,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "proof": {
+          "seed": 56800,
+          "attention_checksum": 12717,
+          "action": 0,
+          "selected_token": 69,
+          "candidate_count": 2,
+          "candidate_tokens": [
+            69,
+            117
+          ],
+          "attention_length": 14,
+          "attention_buckets": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            3,
+            2,
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        "decisions": [
+          {
+            "position": 0,
+            "seed_before": 60576,
+            "seed_after": 17150,
+            "mask_count": 2,
+            "mask_hash": 4281,
+            "candidate_ids": [
+              72,
+              136
+            ],
+            "candidates": [
+              "cold",
+              "the"
+            ],
+            "scores": [
+              47,
+              44
+            ],
+            "selected_id": 72,
+            "selected": "cold"
+          },
+          {
+            "position": 1,
+            "seed_before": 17150,
+            "seed_after": 17150,
+            "mask_count": 1,
+            "mask_hash": 8432,
+            "candidate_ids": [
+              120
+            ],
+            "candidates": [
+              "shadows"
+            ],
+            "scores": [
+              69
+            ],
+            "selected_id": 120,
+            "selected": "shadows"
+          },
+          {
+            "position": 2,
+            "seed_before": 17150,
+            "seed_after": 17150,
+            "mask_count": 1,
+            "mask_hash": 8411,
+            "candidate_ids": [
+              81
+            ],
+            "candidates": [
+              "fill"
+            ],
+            "scores": [
+              58
+            ],
+            "selected_id": 81,
+            "selected": "fill"
+          },
+          {
+            "position": 3,
+            "seed_before": 17150,
+            "seed_after": 17150,
+            "mask_count": 1,
+            "mask_hash": 8192,
+            "candidate_ids": [
+              136
+            ],
+            "candidates": [
+              "the"
+            ],
+            "scores": [
+              60
+            ],
+            "selected_id": 136,
+            "selected": "the"
+          },
+          {
+            "position": 4,
+            "seed_before": 17150,
+            "seed_after": 56800,
+            "mask_count": 2,
+            "mask_hash": 4517,
+            "candidate_ids": [
+              69,
+              117
+            ],
+            "candidates": [
+              "cellar",
+              "room"
+            ],
+            "scores": [
+              51,
+              -31
+            ],
+            "selected_id": 69,
+            "selected": "cellar"
+          },
+          {
+            "position": 5,
+            "seed_before": 56800,
+            "seed_after": 56800,
+            "mask_count": 1,
+            "mask_hash": 8333,
+            "candidate_ids": [
+              3
+            ],
+            "candidates": [
+              "."
+            ],
+            "scores": [
+              94
+            ],
+            "selected_id": 3,
+            "selected": "."
+          }
+        ]
+      }
+    ],
+    "gates": {
+      "eight_real_button_presses": true,
+      "four_distinct_rendered_outputs": true,
+      "all_outputs_valid": true,
+      "state_unchanged": true,
+      "boot_seed_initialized_once": true,
+      "prng_state_carried_between_actions": true,
+      "persistent_seed_changes": true,
+      "no_long_identical_streak": true,
+      "all_decisions_traced": true
+    },
+    "pass": true
+  },
+  "initial_action_sweep": [
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "look",
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        106
+      ],
+      "sampling_frames": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "visible_response_frames": 640,
+      "proof": {
+        "seed": 5681,
+        "attention_checksum": 14354,
+        "action": 0,
+        "selected_token": 69,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          69,
+          117
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          1,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "listen",
+      "token_ids": [
+        72,
+        126,
+        114,
+        143,
+        123,
+        3
+      ],
+      "text": "cold sleeping owl whispers silent .",
+      "inference_frames": [
+        104,
+        111,
+        113,
+        116,
+        117,
+        119
+      ],
+      "sampling_frames": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "render_frames": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "visible_response_frames": 713,
+      "proof": {
+        "seed": 13858,
+        "attention_checksum": 19906,
+        "action": 1,
+        "selected_token": 72,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          60,
+          72
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "take_lamp",
+      "token_ids": [
+        148,
+        62,
+        68,
+        136,
+        65,
+        3
+      ],
+      "text": "you already carry the brass .",
+      "inference_frames": [
+        104,
+        106,
+        107,
+        111,
+        113,
+        115
+      ],
+      "sampling_frames": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "visible_response_frames": 690,
+      "proof": {
+        "seed": 13858,
+        "attention_checksum": 5549,
+        "action": 2,
+        "selected_token": 148,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          136,
+          148
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "take_key",
+      "token_ids": [
+        136,
+        124,
+        95,
+        94,
+        62,
+        149,
+        3
+      ],
+      "text": "the silver key is already yours .",
+      "inference_frames": [
+        104,
+        106,
+        108,
+        111,
+        113,
+        115,
+        117
+      ],
+      "sampling_frames": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "visible_response_frames": 814,
+      "proof": {
+        "seed": 13858,
+        "attention_checksum": 10576,
+        "action": 3,
+        "selected_token": 136,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          148,
+          136
+        ],
+        "attention_length": 15,
+        "attention_buckets": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "open_door",
+      "token_ids": [
+        72,
+        70,
+        76,
+        144,
+        108,
+        104,
+        3
+      ],
+      "text": "cold closed door will not move .",
+      "inference_frames": [
+        104,
+        109,
+        110,
+        113,
+        115,
+        117,
+        119
+      ],
+      "sampling_frames": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "render_frames": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        2
+      ],
+      "visible_response_frames": 823,
+      "proof": {
+        "seed": 13858,
+        "attention_checksum": 12444,
+        "action": 4,
+        "selected_token": 72,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          136,
+          72
+        ],
+        "attention_length": 15,
+        "attention_buckets": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          3,
+          3,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "go_north",
+      "token_ids": [
+        111,
+        60,
+        94,
+        62,
+        136,
+        3
+      ],
+      "text": "only a is already the .",
+      "inference_frames": [
+        104,
+        106,
+        108,
+        111,
+        113,
+        114
+      ],
+      "sampling_frames": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        2,
+        3,
+        2,
+        3,
+        3
+      ],
+      "visible_response_frames": 689,
+      "proof": {
+        "seed": 13858,
+        "attention_checksum": 14231,
+        "action": 5,
+        "selected_token": 111,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          136,
+          111
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3,
+          3,
+          2,
+          1,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "touch_rune",
+      "token_ids": [
+        147,
+        100,
+        136,
+        118,
+        127,
+        3
+      ],
+      "text": "without light the rune sleeps .",
+      "inference_frames": [
+        104,
+        103,
+        105,
+        108,
+        111,
+        113
+      ],
+      "sampling_frames": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "attention_capture_frames": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "render_frames": [
+        2,
+        2,
+        3,
+        2,
+        3,
+        2
+      ],
+      "visible_response_frames": 676,
+      "proof": {
+        "seed": 13858,
+        "attention_checksum": 12594,
+        "action": 6,
+        "selected_token": 147,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          136,
+          147
+        ],
+        "attention_length": 14,
+        "attention_buckets": [
+          1,
+          1,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          3,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "rom": "dmgformer.gb",
+      "seed": 40,
+      "action": "wake_owl",
+      "token_ids": [
+        87,
+        79,
+        84,
+        148,
+        3
+      ],
+      "text": "golden eyes follow you .",
+      "inference_frames": [
+        104,
+        105,
+        107,
+        109,
+        111
+      ],
+      "sampling_frames": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "attention_capture_frames": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "render_frames": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "visible_response_frames": 564,
+      "proof": {
+        "seed": 13858,
+        "attention_checksum": 10713,
+        "action": 7,
+        "selected_token": 87,
+        "candidate_count": 2,
+        "candidate_tokens": [
+          136,
+          87
+        ],
+        "attention_length": 13,
+        "attention_buckets": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          3,
+          2,
+          1,
+          2,
+          2
+        ]
+      }
+    }
+  ],
+  "greedy_reference": {
+    "rom": "dmgformer-greedy.gb",
+    "seed": 40,
+    "action": "look",
+    "token_ids": [
+      72,
+      120,
+      81,
+      136,
+      69,
+      3
+    ],
+    "text": "cold shadows fill the cellar .",
+    "inference_frames": [
+      100,
+      97,
+      99,
+      101,
+      105,
+      106
+    ],
+    "sampling_frames": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "attention_capture_frames": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "render_frames": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "visible_response_frames": 642,
+    "proof": {
+      "seed": 5681,
+      "attention_checksum": 12717,
+      "action": 0,
+      "selected_token": 69,
+      "candidate_count": 2,
+      "candidate_tokens": [
+        69,
+        117
+      ],
+      "attention_length": 14,
+      "attention_buckets": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        3,
+        2,
+        1,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "attention_capture_build": {
+    "rom": "dmgformer-attention.gb",
+    "seed": 40,
+    "action": "look",
+    "token_ids": [
+      136,
+      69,
+      139,
+      91,
+      122,
+      3
+    ],
+    "text": "the cellar waits in silence .",
+    "inference_frames": [
+      100,
+      97,
+      99,
+      102,
+      104,
+      106
+    ],
+    "sampling_frames": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "attention_capture_frames": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "render_frames": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "visible_response_frames": 640,
+    "proof": {
+      "seed": 5681,
+      "attention_checksum": 14354,
+      "action": 0,
+      "selected_token": 69,
+      "candidate_count": 2,
+      "candidate_tokens": [
+        69,
+        117
+      ],
+      "attention_length": 14,
+      "attention_buckets": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        2,
+        1,
+        3,
+        3,
+        2,
+        2,
+        1,
+        2
+      ]
+    }
+  },
+  "rendering_disabled": {
+    "rom": "dmgformer-no-render.gb",
+    "seed": 40,
+    "action": "look",
+    "token_ids": [
+      136,
+      69,
+      139,
+      91,
+      122,
+      3
+    ],
+    "text": "the cellar waits in silence .",
+    "inference_frames": [
+      100,
+      97,
+      99,
+      101,
+      104,
+      107
+    ],
+    "sampling_frames": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "attention_capture_frames": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "render_frames": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_response_frames": 620,
+    "proof": {
+      "seed": 5681,
+      "attention_checksum": 14354,
+      "action": 0,
+      "selected_token": 69,
+      "candidate_count": 2,
+      "candidate_tokens": [
+        69,
+        117
+      ],
+      "attention_length": 14,
+      "attention_buckets": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        2,
+        1,
+        3,
+        3,
+        2,
+        2,
+        1,
+        2
+      ]
+    }
+  },
+  "performance": {
+    "pure_inference": {
+      "average_frames": 105.17525773195877,
+      "median_frames": 104,
+      "worst_frames": 119,
+      "average_seconds": 1.7609184669031646,
+      "worst_seconds": 1.992382068561383,
+      "samples": 97
+    },
+    "sampling": {
+      "average_frames": 0.5833333333333334,
+      "median_frames": 1.0,
+      "worst_frames": 1,
+      "average_seconds": 0.00976657876745776,
+      "worst_seconds": 0.016742706458499016,
+      "samples": 48
+    },
+    "attention_capture": {
+      "average_frames": 0.20833333333333334,
+      "median_frames": 0.0,
+      "worst_frames": 1,
+      "average_seconds": 0.003488063845520629,
+      "worst_seconds": 0.016742706458499016,
+      "samples": 48
+    },
+    "rendering": {
+      "average_frames": 2.375,
+      "median_frames": 2.0,
+      "worst_frames": 3,
+      "average_seconds": 0.03976392783893516,
+      "worst_seconds": 0.05022811937549705,
+      "samples": 48
+    },
+    "visible_average_frames_per_token": 106.33333333333333,
+    "visible_worst_frames_per_token": 106.33333333333333
+  },
+  "sampling_evaluation": {
+    "strategy": "top-k4-t1",
+    "seeds": [
+      1,
+      2,
+      4,
+      7,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31,
+      34,
+      37,
+      40,
+      43
+    ],
+    "outputs": [
+      "the room waits in silence .",
+      "cold shadows fill the room .",
+      "the cellar waits in silence .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the room .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the cellar .",
+      "cold shadows fill the room .",
+      "the cellar waits in silence .",
+      "the cellar waits in silence .",
+      "cold shadows fill the room ."
+    ],
+    "unique_responses": 4,
+    "valid_responses": 16,
+    "malformed_rate": 0.0,
+    "known_reference_matches": 11,
+    "average_length": 6,
+    "first_token_diversity": 2,
+    "beyond_first_diversity": 4,
+    "reproducible": true
+  },
+  "held_out_challenges": [
+    {
+      "state_id": "tower|False|False|False|asleep|False|none",
+      "split": "validation-held-out",
+      "outputs": [
+        "the room waits in silence .",
+        "cold shadows fill the room .",
+        "the tower waits in silence .",
+        "cold shadows fill the tower ."
+      ],
+      "valid": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "state_id": "crypt|False|False|False|asleep|False|none",
+      "split": "validation-held-out",
+      "outputs": [
+        "the room waits in silence .",
+        "cold shadows fill the room .",
+        "the crypt waits in silence .",
+        "cold shadows fill the crypt ."
+      ],
+      "valid": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "state_id": "tower|True|True|False|asleep|False|none",
+      "split": "validation-held-out",
+      "outputs": [
+        "the room waits in silence .",
+        "cold shadows fill the room .",
+        "the tower waits in silence .",
+        "cold shadows fill the tower ."
+      ],
+      "valid": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "attention_reference": {
+    "probabilities": [
+      73,
+      64,
+      73,
+      199,
+      120,
+      199,
+      94,
+      57,
+      199,
+      255,
+      94,
+      94,
+      44,
+      106
+    ],
+    "buckets": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      3,
+      2,
+      1,
+      3,
+      3,
+      2,
+      2,
+      1,
+      2
+    ],
+    "checksum": 14354
+  },
+  "audit": {
+    "schema": "dmgformer-rom-audit-v1",
+    "rom": "C:\\src\\dmgformer\\gb\\dmgformer.gb",
+    "sha256": "ACD2DAE431CFB35057571B7DC3B815FE68DD7A884F6F9FDE2CA2464A85CDB218",
+    "size_bytes": 131072,
+    "allocated_banks": 8,
+    "build_identifiers": [
+      "P5-1-20260712"
+    ],
+    "build_fingerprints": [
+      "P51D24A1"
+    ],
+    "model": {
+      "parameter_count": 11822,
+      "vocabulary_size": 150,
+      "storage_bytes": 16952,
+      "regions": [
+        {
+          "name": "embedding.token",
+          "kind": "tensor",
+          "offset": 0,
+          "size": 7200,
+          "allocated": 7200
+        },
+        {
+          "name": "embedding.position",
+          "kind": "tensor",
+          "offset": 7200,
+          "size": 960,
+          "allocated": 960
+        },
+        {
+          "name": "layer0.descriptor",
+          "kind": "metadata",
+          "offset": 8192,
+          "size": 46,
+          "allocated": 46
+        },
+        {
+          "name": "layer0.exp_lut",
+          "kind": "lut",
+          "offset": 8238,
+          "size": 64,
+          "allocated": 64
+        },
+        {
+          "name": "layer0.wq",
+          "kind": "linear",
+          "offset": 8304,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wk",
+          "kind": "linear",
+          "offset": 8976,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wv",
+          "kind": "linear",
+          "offset": 9648,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.wo",
+          "kind": "linear",
+          "offset": 10320,
+          "size": 672,
+          "allocated": 672,
+          "rows": 24,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.w1",
+          "kind": "linear",
+          "offset": 10992,
+          "size": 896,
+          "allocated": 896,
+          "rows": 32,
+          "row_bytes": 28
+        },
+        {
+          "name": "layer0.w2",
+          "kind": "linear",
+          "offset": 11888,
+          "size": 864,
+          "allocated": 864,
+          "rows": 24,
+          "row_bytes": 36
+        },
+        {
+          "name": "head",
+          "kind": "linear",
+          "offset": 12752,
+          "size": 4200,
+          "allocated": 4200,
+          "rows": 150,
+          "row_bytes": 28
+        }
+      ]
+    },
+    "sampling": {
+      "strategy": "seeded constrained top-k",
+      "k": 4,
+      "temperature": "balanced rank weights 8/4/2/1",
+      "prng": "xorshift16",
+      "greedy_reference_available": true
+    },
+    "attention_display": {
+      "normal_gameplay": false,
+      "inspection_heatmap": false,
+      "inspection_checksum": true,
+      "source": "captured inference attention row; visual strip removed in Phase 5.1"
+    },
+    "strings": {
+      "acceptable_ui": [
+        "<ACTION_GO_NORTH>",
+        "<ACTION_LISTEN>",
+        "<ACTION_LOOK>",
+        "<ACTION_OPEN_DOOR>",
+        "<ACTION_TAKE_KEY>",
+        "<ACTION_TAKE_LAMP>",
+        "<ACTION_TOUCH_RUNE>",
+        "<ACTION_WAKE_OWL>",
+        "<DOOR_OPEN>",
+        "<OUTCOME_DOOR_OPEN>",
+        "<OUTCOME_KEY_TAKEN>",
+        "<OUTCOME_LAMP_TAKEN>",
+        "<OUTCOME_LISTEN_ASLEEP>",
+        "<OUTCOME_LISTEN_AWAKE>",
+        "<OUTCOME_LISTEN_GONE>",
+        "<OUTCOME_LOOK_CELLAR>",
+        "<OUTCOME_LOOK_CRYPT>",
+        "<OUTCOME_LOOK_GARDEN>",
+        "<OUTCOME_LOOK_GATE>",
+        "<OUTCOME_LOOK_HALL>",
+        "<OUTCOME_LOOK_KITCHEN>",
+        "<OUTCOME_LOOK_LIBRARY>",
+        "<OUTCOME_LOOK_TOWER>",
+        "<OUTCOME_OWL_AWAKE>",
+        "<OUTCOME_OWL_WAKES>",
+        "<OWL_AWAKE>",
+        "ACTION %s",
+        "ACTION %u OF %u",
+        "ATTN CHECK %u",
+        "BUILD %s",
+        "INSPECTION",
+        "LISTEN",
+        "LOOK",
+        "MODEL %s",
+        "OPEN DOOR",
+        "SELECT %s",
+        "SELECT: CHALLENGE %u",
+        "START: BACK",
+        "START: INSPECT",
+        "TAKE KEY",
+        "TAKE LAMP",
+        "THE MOON GATE OPENS",
+        "TOUCH RUNE",
+        "WAKE OWL"
+      ],
+      "vocabulary_entries": [
+        "<ACTION_GO_NORTH>",
+        "<ACTION_LISTEN>",
+        "<ACTION_LOOK>",
+        "<ACTION_OPEN_DOOR>",
+        "<ACTION_TAKE_KEY>",
+        "<ACTION_TAKE_LAMP>",
+        "<ACTION_TOUCH_RUNE>",
+        "<ACTION_WAKE_OWL>",
+        "<DOOR_CLOSED>",
+        "<DOOR_OPEN>",
+        "<ENDING_NONE>",
+        "<HAS_KEY>",
+        "<HAS_LAMP>",
+        "<NO_KEY>",
+        "<NO_LAMP>",
+        "<OUTCOME_DOOR_LOCKED>",
+        "<OUTCOME_DOOR_OPEN>",
+        "<OUTCOME_DOOR_UNLOCKED>",
+        "<OUTCOME_KEY_MISSING>",
+        "<OUTCOME_KEY_OWNED>",
+        "<OUTCOME_KEY_TAKEN>",
+        "<OUTCOME_LAMP_MISSING>",
+        "<OUTCOME_LAMP_OWNED>",
+        "<OUTCOME_LAMP_TAKEN>",
+        "<OUTCOME_LISTEN_ASLEEP>",
+        "<OUTCOME_LISTEN_AWAKE>",
+        "<OUTCOME_LISTEN_GONE>",
+        "<OUTCOME_LOOK_CELLAR>",
+        "<OUTCOME_LOOK_CRYPT>",
+        "<OUTCOME_LOOK_GARDEN>",
+        "<OUTCOME_LOOK_GATE>",
+        "<OUTCOME_LOOK_HALL>",
+        "<OUTCOME_LOOK_KITCHEN>",
+        "<OUTCOME_LOOK_LIBRARY>",
+        "<OUTCOME_LOOK_TOWER>",
+        "<OUTCOME_LOSS>",
+        "<OUTCOME_MOVED>",
+        "<OUTCOME_OWL_AWAKE>",
+        "<OUTCOME_OWL_GONE>",
+        "<OUTCOME_OWL_WAKES>",
+        "<OUTCOME_RUNE_DARK>",
+        "<OUTCOME_RUNE_LIT>",
+        "<OUTCOME_WIN>",
+        "<OWL_ASLEEP>",
+        "<OWL_AWAKE>",
+        "<OWL_GONE>",
+        "<ROOM_CELLAR>",
+        "<ROOM_CRYPT>",
+        "<ROOM_GARDEN>",
+        "<ROOM_GATE>",
+        "<ROOM_HALL>",
+        "<ROOM_KITCHEN>",
+        "<ROOM_LIBRARY>",
+        "<ROOM_TOWER>",
+        "<RUNE_DARK>",
+        "<RUNE_LIT>",
+        "<bos>",
+        "<eos>",
+        "ahead",
+        "already",
+        "answers",
+        "blue",
+        "brass",
+        "breathes",
+        "call",
+        "carry",
+        "cellar",
+        "closed",
+        "closes",
+        "cold",
+        "crypt",
+        "dark",
+        "darkness",
+        "door",
+        "empty",
+        "endless",
+        "eyes",
+        "feathers",
+        "fill",
+        "find",
+        "fire",
+        "follow",
+        "garden",
+        "gate",
+        "golden",
+        "gone",
+        "hall",
+        "here",
+        "into",
+        "iron",
+        "kitchen",
+        "lamp",
+        "library",
+        "lift",
+        "light",
+        "locked",
+        "moon",
+        "move",
+        "nearby",
+        "next",
+        "only",
+        "open",
+        "opens",
+        "pass",
+        "remain",
+        "room",
+        "rune",
+        "seals",
+        "shadows",
+        "shines",
+        "silence",
+        "silent",
+        "silver",
+        "sleep",
+        "sleeping",
+        "sleeps",
+        "small",
+        "soft",
+        "softly",
+        "stays",
+        "step",
+        "stir",
+        "swings",
+        "take",
+        "through",
+        "tower",
+        "waits",
+        "wakes",
+        "waking",
+        "watches",
+        "whispers",
+        "will",
+        "wind",
+        "wings",
+        "without",
+        "yours"
+      ],
+      "complete_reference_narrations_found": [],
+      "complete_demo_sentences_found": []
+    },
+    "sentence_table_symbols": [],
+    "pass": true
+  },
+  "gates": {
+    "four_unique_responses": true,
+    "production_button_session": true,
+    "all_selected_outputs_valid": true,
+    "deterministic_seed": true,
+    "greedy_reference": true,
+    "rendering_parity": true,
+    "attention_build_parity": true,
+    "attention_bucket_parity": true,
+    "attention_checksum_parity": true,
+    "average_inference_below_2s": true,
+    "worst_inference_below_2s": true,
+    "visible_close_to_phase4": true,
+    "wram_headroom": true,
+    "rom_audit": true,
+    "held_out_challenges": true
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "title": {
+    "state": 1,
+    "no_inference": true
+  },
+  "intro": [
+    {
+      "token_ids": [
+        186,
+        184,
+        199,
+        123,
+        216,
+        155,
+        121
+      ],
+      "tokens": [
+        "old",
+        "observatory",
+        "rises",
+        "above",
+        "the",
+        "eclipse",
+        "."
+      ],
+      "text": "old observatory rises above the eclipse .",
+      "prompt_ids": [
+        108,
+        26,
+        120,
+        13,
+        23,
+        40,
+        7,
+        79,
+        57
+      ]
+    },
+    {
+      "token_ids": [
+        221,
+        216,
+        184,
+        230,
+        223,
+        121
+      ],
+      "tokens": [
+        "under",
+        "the",
+        "observatory",
+        "you",
+        "wake",
+        "."
+      ],
+      "text": "under the observatory you wake .",
+      "prompt_ids": [
+        104,
+        27,
+        120,
+        13,
+        21,
+        56,
+        7,
+        81,
+        62
+      ]
+    },
+    {
+      "token_ids": [
+        216,
+        225,
+        160,
+        231,
+        209,
+        121
+      ],
+      "tokens": [
+        "the",
+        "warden",
+        "follows",
+        "your",
+        "sound",
+        "."
+      ],
+      "text": "the warden follows your sound .",
+      "prompt_ids": [
+        107,
+        27,
+        119,
+        13,
+        23,
+        54,
+        6,
+        80,
+        58
+      ]
+    },
+    {
+      "token_ids": [
+        130,
+        180,
+        188,
+        190,
+        134,
+        179,
+        162,
+        121
+      ],
+      "tokens": [
+        "before",
+        "morning",
+        "open",
+        "or",
+        "bind",
+        "moon",
+        "gate",
+        "."
+      ],
+      "text": "before morning open or bind moon gate .",
+      "prompt_ids": [
+        106,
+        26,
+        120,
+        13,
+        20,
+        37,
+        10,
+        78,
+        60
+      ]
+    }
+  ],
+  "proof": {
+    "same_state_outputs": [
+      {
+        "token_ids": [
+          208,
+          209,
+          197,
+          221,
+          216,
+          141,
+          121
+        ],
+        "tokens": [
+          "soft",
+          "sound",
+          "remains",
+          "under",
+          "the",
+          "cellar",
+          "."
+        ],
+        "text": "soft sound remains under the cellar ."
+      },
+      {
+        "token_ids": [
+          169,
+          216,
+          141,
+          231,
+          140,
+          126,
+          226,
+          121
+        ],
+        "tokens": [
+          "in",
+          "the",
+          "cellar",
+          "your",
+          "breath",
+          "answers",
+          "water",
+          "."
+        ],
+        "text": "in the cellar your breath answers water ."
+      }
+    ],
+    "same_state_varies": true,
+    "changed_state_output": {
+      "token_ids": [
+        171,
+        213,
+        125,
+        169,
+        216,
+        141,
+        121
+      ],
+      "tokens": [
+        "iron",
+        "steps",
+        "answer",
+        "in",
+        "the",
+        "cellar",
+        "."
+      ],
+      "text": "iron steps answer in the cellar ."
+    },
+    "changed_state_differs": true,
+    "technical_prompt_ids": [
+      104,
+      27,
+      119,
+      13,
+      21,
+      56,
+      6,
+      89,
+      58
+    ]
+  },
+  "route": [
+    {
+      "action": "TAKE_LAMP",
+      "narration": {
+        "token_ids": [
+          216,
+          173,
+          197,
+          169,
+          231,
+          166,
+          121
+        ],
+        "tokens": [
+          "the",
+          "lamp",
+          "remains",
+          "in",
+          "your",
+          "hand",
+          "."
+        ],
+        "text": "the lamp remains in your hand ."
+      },
+      "token_frames": [
+        105,
+        103,
+        108,
+        110,
+        111,
+        113,
+        111
+      ],
+      "render_frames": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "action": "TOGGLE_LAMP",
+      "narration": {
+        "token_ids": [
+          192,
+          159,
+          224,
+          169,
+          216,
+          173,
+          121
+        ],
+        "tokens": [
+          "pale",
+          "flame",
+          "wakes",
+          "in",
+          "the",
+          "lamp",
+          "."
+        ],
+        "text": "pale flame wakes in the lamp ."
+      },
+      "token_frames": [
+        103,
+        100,
+        103,
+        105,
+        106,
+        109,
+        111
+      ],
+      "render_frames": [
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "action": "ENTER_PUMP",
+      "narration": {
+        "token_ids": [
+          208,
+          209,
+          181,
+          170,
+          216,
+          194,
+          121
+        ],
+        "tokens": [
+          "soft",
+          "sound",
+          "moves",
+          "into",
+          "the",
+          "pump",
+          "."
+        ],
+        "text": "soft sound moves into the pump ."
+      },
+      "token_frames": [
+        105,
+        103,
+        104,
+        106,
+        109,
+        111,
+        113
+      ],
+      "render_frames": [
+        3,
+        5,
+        4,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "action": "ENTER_STAIR",
+      "narration": {
+        "token_ids": [
+          231,
+          203,
+          181,
+          170,
+          216,
+          211,
+          121
+        ],
+        "tokens": [
+          "your",
+          "shadow",
+          "moves",
+          "into",
+          "the",
+          "stair",
+          "."
+        ],
+        "text": "your shadow moves into the stair ."
+      },
+      "token_frames": [
+        105,
+        104,
+        104,
+        105,
+        109,
+        110,
+        112
+      ],
+      "render_frames": [
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "action": "ENTER_HALL",
+      "narration": {
+        "token_ids": [
+          231,
+          203,
+          181,
+          170,
+          216,
+          165,
+          121
+        ],
+        "tokens": [
+          "your",
+          "shadow",
+          "moves",
+          "into",
+          "the",
+          "hall",
+          "."
+        ],
+        "text": "your shadow moves into the hall ."
+      },
+      "token_frames": [
+        105,
+        104,
+        104,
+        105,
+        109,
+        110,
+        112
+      ],
+      "render_frames": [
+        4,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "action": "ENTER_COURT",
+      "narration": {
+        "token_ids": [
+          208,
+          209,
+          181,
+          170,
+          216,
+          148,
+          121
+        ],
+        "tokens": [
+          "soft",
+          "sound",
+          "moves",
+          "into",
+          "the",
+          "court",
+          "."
+        ],
+        "text": "soft sound moves into the court ."
+      },
+      "token_frames": [
+        105,
+        103,
+        105,
+        107,
+        109,
+        111,
+        113
+      ],
+      "render_frames": [
+        3,
+        5,
+        4,
+        3,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "action": "ENTER_ROOST",
+      "narration": {
+        "token_ids": [
+          231,
+          192,
+          159,
+          133,
+          216,
+          191,
+          121
+        ],
+        "tokens": [
+          "your",
+          "pale",
+          "flame",
+          "beyond",
+          "the",
+          "owl",
+          "."
+        ],
+        "text": "your pale flame beyond the owl ."
+      },
+      "token_frames": [
+        102,
+        101,
+        103,
+        104,
+        106,
+        109,
+        110
+      ],
+      "render_frames": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "action": "ENTER_DOME",
+      "narration": {
+        "token_ids": [
+          150,
+          203,
+          181,
+          170,
+          216,
+          152,
+          121
+        ],
+        "tokens": [
+          "dark",
+          "shadow",
+          "moves",
+          "into",
+          "the",
+          "dome",
+          "."
+        ],
+        "text": "dark shadow moves into the dome ."
+      },
+      "token_frames": [
+        105,
+        104,
+        105,
+        105,
+        109,
+        111,
+        112
+      ],
+      "render_frames": [
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "action": "FORCE_ORRERY",
+      "narration": {
+        "token_ids": [
+          171,
+          139,
+          129,
+          216,
+          204,
+          189,
+          121
+        ],
+        "tokens": [
+          "iron",
+          "breaks",
+          "as",
+          "the",
+          "shaft",
+          "opens",
+          "."
+        ],
+        "text": "iron breaks as the shaft opens ."
+      },
+      "token_frames": [
+        103,
+        100,
+        103,
+        103,
+        107,
+        109,
+        113
+      ],
+      "render_frames": [
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "action": "LEAVE_DAWN",
+      "narration": {
+        "token_ids": [
+          230,
+          174,
+          216,
+          225,
+          132,
+          216,
+          162,
+          121
+        ],
+        "tokens": [
+          "you",
+          "leave",
+          "the",
+          "warden",
+          "below",
+          "the",
+          "gate",
+          "."
+        ],
+        "text": "you leave the warden below the gate ."
+      },
+      "token_frames": [
+        102,
+        100,
+        100,
+        103,
+        106,
+        108,
+        111,
+        111
+      ],
+      "render_frames": [
+        3,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4
+      ]
+    }
+  ],
+  "ending": [
+    {
+      "token_ids": [
+        230,
+        174,
+        216,
+        225,
+        132,
+        216,
+        162,
+        121
+      ],
+      "tokens": [
+        "you",
+        "leave",
+        "the",
+        "warden",
+        "below",
+        "the",
+        "gate",
+        "."
+      ],
+      "text": "you leave the warden below the gate ."
+    },
+    {
+      "token_ids": [
+        216,
+        225,
+        197,
+        229,
+        216,
+        186,
+        171,
+        121
+      ],
+      "tokens": [
+        "the",
+        "warden",
+        "remains",
+        "with",
+        "the",
+        "old",
+        "iron",
+        "."
+      ],
+      "text": "the warden remains with the old iron ."
+    },
+    {
+      "token_ids": [
+        216,
+        155,
+        157,
+        129,
+        180,
+        199,
+        121
+      ],
+      "tokens": [
+        "the",
+        "eclipse",
+        "falls",
+        "as",
+        "morning",
+        "rises",
+        "."
+      ],
+      "text": "the eclipse falls as morning rises ."
+    }
+  ],
+  "cursor": {
+    "tile_writes": 2,
+    "full_redraw_delta": 0
+  },
+  "status": {
+    "state": 8
+  },
+  "timing": {
+    "tokens": 71,
+    "average_inference_frames": 106.54929577464789,
+    "worst_inference_frames": 113,
+    "average_render_frames": 3.8732394366197185
+  },
+  "schema": "dmgformer-phase7b1-rom-acceptance-v1",
+  "rom": "gb\\dmgformer.gb",
+  "rom_sha256": "CE856151EC9A9F9A8C9EB2F82871FB6FA445DBCFABB07531A050DE41E44CED46",
+  "rom_bytes": 131072,
+  "bank0": {
+    "schema": "dmgformer-bank0-gate-v1",
+    "map": "gb\\dmgformer.map",
+    "capacity_bytes": 15872,
+    "code_bytes": 11404,
+    "home_bytes": 2797,
+    "used_bytes": 14201,
+    "headroom_bytes": 1671,
+    "minimum_headroom_bytes": 1024,
+    "warning_headroom_bytes": 2048,
+    "pass": true,
+    "warning": true
+  },
+  "banks": {
+    "_CODE_5": 8680,
+    "_CODE_4": 11313,
+    "_CODE_1": 4986,
+    "_CODE_2": 16384,
+    "_CODE_3": 6960,
+    "_CODE_6": 8332,
+    "_CODE_7": 11212
+  },
+  "static_wram_bytes": 4487,
+  "screenshot_audit": {
+    "black_pixels": {
+      "title.png": 2255,
+      "intro-1.png": 1992,
+      "intro-2.png": 1873,
+      "intro-3.png": 1843,
+      "intro-4.png": 2139,
+      "gameplay.png": 2570,
+      "status.png": 1422,
+      "proof-same-state-a.png": 3841,
+      "proof-same-state-b.png": 3921,
+      "proof-changed-state.png": 3824,
+      "proof-token-data.png": 3379,
+      "ending-1.png": 1697,
+      "ending-2.png": 1776,
+      "ending-3.png": 1803
+    },
+    "all_nonblank": true,
+    "proof_fixed_chrome_stable": true,
+    "proof_narration_visibly_varies": true,
+    "pass": true
+  },
+  "gates": {
+    "title": true,
+    "four_generated_intro_segments": true,
+    "status_screen": true,
+    "cursor_dirty_only": true,
+    "proof_same_state_variation": true,
+    "proof_changed_state": true,
+    "three_generated_ending_segments": true,
+    "screenshot_integrity": true,
+    "bank0": true,
+    "static_wram": true
+  },
+  "pass": true
+}

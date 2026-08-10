@@ -1,0 +1,12 @@
+{
+  "token_accuracy": 0.6030805687203792,
+  "exact_match": 0.016666666666666666,
+  "state_consistency": 0.016666666666666666,
+  "contradiction_rate": 0.9833333333333333,
+  "unique_responses": 49,
+  "evaluated_transitions": 120,
+  "internal_weight_bits": 5,
+  "head_weight_bits": 8,
+  "epochs": 20,
+  "learning_rate": 0.0005
+}

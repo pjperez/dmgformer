@@ -1,0 +1,53 @@
+{
+  "shapes": [
+    {
+      "token_accuracy": 0.7511848341232228,
+      "exact_match": 0.325,
+      "state_consistency": 0.325,
+      "contradiction_rate": 0.675,
+      "unique_responses": 28,
+      "evaluated_transitions": 120,
+      "dim": 16,
+      "ffn_dim": 24,
+      "parameters": 7166,
+      "context": 20
+    },
+    {
+      "token_accuracy": 0.5390995260663507,
+      "exact_match": 0.0,
+      "state_consistency": 0.0,
+      "contradiction_rate": 1.0,
+      "unique_responses": 47,
+      "evaluated_transitions": 120,
+      "dim": 20,
+      "ffn_dim": 32,
+      "parameters": 9562,
+      "context": 20
+    },
+    {
+      "token_accuracy": 0.8258293838862559,
+      "exact_match": 0.425,
+      "state_consistency": 0.425,
+      "contradiction_rate": 0.575,
+      "unique_responses": 40,
+      "evaluated_transitions": 120,
+      "dim": 24,
+      "ffn_dim": 32,
+      "parameters": 11822,
+      "context": 20
+    }
+  ],
+  "selection": {
+    "token_accuracy": 0.8258293838862559,
+    "exact_match": 0.425,
+    "state_consistency": 0.425,
+    "contradiction_rate": 0.575,
+    "unique_responses": 40,
+    "evaluated_transitions": 120,
+    "dim": 24,
+    "ffn_dim": 32,
+    "parameters": 11822,
+    "context": 20
+  },
+  "selection_rule": "best validation token accuracy within 1 point, then smallest >=8K"
+}

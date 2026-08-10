@@ -1,0 +1,142 @@
+{
+  "schema": "dmgformer-range-analysis-v1",
+  "validation_rows": 240,
+  "tensors": {
+    "embed": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -2515,
+      "maximum": 2682,
+      "p001": -2213,
+      "p999": 2126,
+      "absolute_peak": 2682,
+      "saturation_count": 0
+    },
+    "query": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -2109,
+      "maximum": 2046,
+      "p001": -2071,
+      "p999": 1672,
+      "absolute_peak": 2109,
+      "saturation_count": 0
+    },
+    "key": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -2126,
+      "maximum": 2152,
+      "p001": -2062,
+      "p999": 2152,
+      "absolute_peak": 2152,
+      "saturation_count": 0
+    },
+    "value": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -11988,
+      "maximum": 14182,
+      "p001": -11988,
+      "p999": 13467,
+      "absolute_peak": 14182,
+      "saturation_count": 0
+    },
+    "scores": {
+      "format": "int32",
+      "observations": 19440,
+      "minimum": -12110489,
+      "maximum": 7947162,
+      "p001": -9848517,
+      "p999": 7850465,
+      "absolute_peak": 12110489,
+      "saturation_count": 0
+    },
+    "probs": {
+      "format": "uint8_q0.8",
+      "observations": 19440,
+      "minimum": 0,
+      "maximum": 255,
+      "p001": 0,
+      "p999": 255,
+      "absolute_peak": 255,
+      "saturation_count": 0
+    },
+    "attention_output": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -10840,
+      "maximum": 7227,
+      "p001": -9425,
+      "p999": 6444,
+      "absolute_peak": 10840,
+      "saturation_count": 0
+    },
+    "post_attention": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -5487,
+      "maximum": 3560,
+      "p001": -5487,
+      "p999": 3353,
+      "absolute_peak": 5487,
+      "saturation_count": 0
+    },
+    "ffn_activation": {
+      "format": "int16",
+      "observations": 69120,
+      "minimum": 0,
+      "maximum": 9567,
+      "p001": 0,
+      "p999": 8161,
+      "absolute_peak": 9567,
+      "saturation_count": 0
+    },
+    "ffn_output": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -5968,
+      "maximum": 6312,
+      "p001": -4024,
+      "p999": 5085,
+      "absolute_peak": 6312,
+      "saturation_count": 0
+    },
+    "hidden": {
+      "format": "int16",
+      "observations": 51840,
+      "minimum": -8874,
+      "maximum": 8368,
+      "p001": -7129,
+      "p999": 7120,
+      "absolute_peak": 8874,
+      "saturation_count": 0
+    },
+    "logits": {
+      "format": "int16",
+      "observations": 36000,
+      "minimum": -8036,
+      "maximum": 5181,
+      "p001": -6671,
+      "p999": 4517,
+      "absolute_peak": 8036,
+      "saturation_count": 0
+    }
+  },
+  "accumulator_safety": {
+    "qk_runtime_absolute_limit": 8191,
+    "observed_q_peak": 2109,
+    "observed_k_peak": 2152,
+    "observed_qk_dot_bound": 108925632,
+    "synthetic_qk_dot_bound": 1610219544,
+    "weighted_value_accumulator_bound": 167116800,
+    "linear_accumulator_product_bound_before_bias": 133169152,
+    "int32_max": 2147483647,
+    "synthetic_qk_safe": true,
+    "next_power_of_two_qk_unsafe": true,
+    "observed_within_runtime_limit": true,
+    "weighted_value_safe": true,
+    "linear_products_safe": true,
+    "maximum_equal_qk_for_int32": 9459
+  }
+}

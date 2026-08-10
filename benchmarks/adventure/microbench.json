@@ -1,0 +1,20 @@
+{
+  "schema": "dmgformer-lr35902-microbench-v1",
+  "platform": "DMG LR35902",
+  "toolchain": "GBDK-2020 4.5.0",
+  "emulator": "PyBoy 2.7.0",
+  "cycles_per_frame": 70224,
+  "frame_uncertainty": 1,
+  "notes": "Uninstrumented ROM. Counts are composite loop costs and are not additive exclusive buckets.",
+  "results": [
+    {"operation":"signed_i8xi16_multiply","frames":302,"operations":8192,"cycles":21207648,"cycles_per_operation":2588.824},
+    {"operation":"multiply_accumulate","frames":330,"operations":8192,"cycles":23173920,"cycles_per_operation":2828.848},
+    {"operation":"accumulator_widening","frames":535,"operations":8192,"cycles":37569840,"cycles_per_operation":4586.162},
+    {"operation":"random_rom_byte","frames":319,"operations":4096,"cycles":22401456,"cycles_per_operation":5469.105},
+    {"operation":"sequential_cursor_byte","frames":275,"operations":8192,"cycles":19311600,"cycles_per_operation":2357.373},
+    {"operation":"bank_switch_read","frames":85,"operations":1024,"cycles":5969040,"cycles_per_operation":5829.141},
+    {"operation":"span_setup","frames":445,"operations":8192,"cycles":31249680,"cycles_per_operation":3814.658},
+    {"operation":"cache_read_write_byte","frames":316,"operations":65536,"cycles":22190784,"cycles_per_operation":338.604},
+    {"operation":"output_head_150x24","frames":830,"operations":4,"cycles":58285920,"cycles_per_operation":14571480.0}
+  ]
+}

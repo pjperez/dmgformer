@@ -1,0 +1,692 @@
+{
+  "schema": "dmgformer-phase4-v1",
+  "emulator": "PyBoy 2.7.0",
+  "timing": {
+    "frames_per_second": 59.7275,
+    "target_frames": 119.455,
+    "frame_uncertainty": 1
+  },
+  "release": {
+    "rom": "gb/dmgformer.gb",
+    "rom_size_bytes": 131072,
+    "rom_sha256": "DE92BBBFC55407E3C0B6CD7F48A7EFF21F9A31DEB5EC07335C5136B0383B668C",
+    "model_id": "D24F32-I6",
+    "build_id": "P4-20260712",
+    "build_fingerprint": "29F2EC82",
+    "linked_static_wram_bytes": 2943,
+    "conservative_peak_wram_bytes": 3024,
+    "model_storage_bytes": 16952,
+    "model_rom_banks": 2,
+    "rom_banks_allocated": 8
+  },
+  "natural": {
+    "action": "look",
+    "token_ids": [
+      136,
+      69,
+      139,
+      91,
+      122,
+      3
+    ],
+    "text": "the cellar waits in silence .",
+    "visible_response_frames": 675,
+    "token_frames": [
+      105,
+      103,
+      106,
+      109,
+      111,
+      112
+    ],
+    "total_inference_frames": 646,
+    "first_token_frames": 105,
+    "average_token_frames": 107.66666666666667,
+    "average_subsequent_frames": 108.2,
+    "median_frames": 107.5,
+    "worst_frames": 112,
+    "average_token_seconds": 1.8026313953650608,
+    "worst_token_seconds": 1.8751831233518899
+  },
+  "initial_action_scenarios": [
+    {
+      "action": "look",
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "visible_response_frames": 675,
+      "token_frames": [
+        105,
+        103,
+        106,
+        109,
+        111,
+        112
+      ],
+      "total_inference_frames": 646,
+      "first_token_frames": 105,
+      "average_token_frames": 107.66666666666667,
+      "average_subsequent_frames": 108.2,
+      "median_frames": 107.5,
+      "worst_frames": 112,
+      "average_token_seconds": 1.8026313953650608,
+      "worst_token_seconds": 1.8751831233518899
+    },
+    {
+      "action": "listen",
+      "token_ids": [
+        72,
+        126,
+        114,
+        143,
+        123,
+        3
+      ],
+      "text": "cold sleeping owl whispers silent .",
+      "visible_response_frames": 713,
+      "token_frames": [
+        105,
+        111,
+        113,
+        115,
+        118,
+        119
+      ],
+      "total_inference_frames": 681,
+      "first_token_frames": 105,
+      "average_token_frames": 113.5,
+      "average_subsequent_frames": 115.2,
+      "median_frames": 114.0,
+      "worst_frames": 119,
+      "average_token_seconds": 1.9002971830396385,
+      "worst_token_seconds": 1.992382068561383
+    },
+    {
+      "action": "take_lamp",
+      "token_ids": [
+        148,
+        62,
+        68,
+        136,
+        65,
+        3
+      ],
+      "text": "you already carry the brass .",
+      "visible_response_frames": 690,
+      "token_frames": [
+        105,
+        106,
+        108,
+        112,
+        113,
+        116
+      ],
+      "total_inference_frames": 660,
+      "first_token_frames": 105,
+      "average_token_frames": 110.0,
+      "average_subsequent_frames": 111.0,
+      "median_frames": 110.0,
+      "worst_frames": 116,
+      "average_token_seconds": 1.8416977104348917,
+      "worst_token_seconds": 1.942153949185886
+    },
+    {
+      "action": "take_key",
+      "token_ids": [
+        136,
+        124,
+        95,
+        94,
+        62,
+        149,
+        3
+      ],
+      "text": "the silver key is already yours .",
+      "visible_response_frames": 815,
+      "token_frames": [
+        105,
+        106,
+        109,
+        112,
+        113,
+        116,
+        117
+      ],
+      "total_inference_frames": 778,
+      "first_token_frames": 105,
+      "average_token_frames": 111.14285714285714,
+      "average_subsequent_frames": 112.16666666666667,
+      "median_frames": 112,
+      "worst_frames": 117,
+      "average_token_seconds": 1.8608322321017479,
+      "worst_token_seconds": 1.958896655644385
+    },
+    {
+      "action": "open_door",
+      "token_ids": [
+        72,
+        70,
+        76,
+        144,
+        108,
+        104,
+        3
+      ],
+      "text": "cold closed door will not move .",
+      "visible_response_frames": 824,
+      "token_frames": [
+        105,
+        108,
+        110,
+        113,
+        115,
+        117,
+        119
+      ],
+      "total_inference_frames": 787,
+      "first_token_frames": 105,
+      "average_token_frames": 112.42857142857143,
+      "average_subsequent_frames": 113.66666666666667,
+      "median_frames": 113,
+      "worst_frames": 119,
+      "average_token_seconds": 1.8823585689769609,
+      "worst_token_seconds": 1.992382068561383
+    },
+    {
+      "action": "go_north",
+      "token_ids": [
+        111,
+        60,
+        94,
+        62,
+        136,
+        3
+      ],
+      "text": "only a is already the .",
+      "visible_response_frames": 689,
+      "token_frames": [
+        105,
+        106,
+        108,
+        111,
+        113,
+        115
+      ],
+      "total_inference_frames": 658,
+      "first_token_frames": 105,
+      "average_token_frames": 109.66666666666667,
+      "average_subsequent_frames": 110.6,
+      "median_frames": 109.5,
+      "worst_frames": 115,
+      "average_token_seconds": 1.836116808282059,
+      "worst_token_seconds": 1.9254112427273868
+    },
+    {
+      "action": "touch_rune",
+      "token_ids": [
+        147,
+        100,
+        136,
+        118,
+        127,
+        3
+      ],
+      "text": "without light the rune sleeps .",
+      "visible_response_frames": 677,
+      "token_frames": [
+        105,
+        103,
+        105,
+        109,
+        111,
+        112
+      ],
+      "total_inference_frames": 645,
+      "first_token_frames": 105,
+      "average_token_frames": 107.5,
+      "average_subsequent_frames": 108.0,
+      "median_frames": 107.0,
+      "worst_frames": 112,
+      "average_token_seconds": 1.7998409442886443,
+      "worst_token_seconds": 1.8751831233518899
+    },
+    {
+      "action": "wake_owl",
+      "token_ids": [
+        87,
+        79,
+        84,
+        148,
+        3
+      ],
+      "text": "golden eyes follow you .",
+      "visible_response_frames": 564,
+      "token_frames": [
+        105,
+        105,
+        107,
+        109,
+        112
+      ],
+      "total_inference_frames": 538,
+      "first_token_frames": 105,
+      "average_token_frames": 107.6,
+      "average_subsequent_frames": 108.25,
+      "median_frames": 107,
+      "worst_frames": 112,
+      "average_token_seconds": 1.8015152149344942,
+      "worst_token_seconds": 1.8751831233518899
+    }
+  ],
+  "scenario_aggregate": {
+    "token_frames": [
+      105,
+      103,
+      106,
+      109,
+      111,
+      112,
+      105,
+      111,
+      113,
+      115,
+      118,
+      119,
+      105,
+      106,
+      108,
+      112,
+      113,
+      116,
+      105,
+      106,
+      109,
+      112,
+      113,
+      116,
+      117,
+      105,
+      108,
+      110,
+      113,
+      115,
+      117,
+      119,
+      105,
+      106,
+      108,
+      111,
+      113,
+      115,
+      105,
+      103,
+      105,
+      109,
+      111,
+      112,
+      105,
+      105,
+      107,
+      109,
+      112
+    ],
+    "total_inference_frames": 5393,
+    "first_token_frames": 105,
+    "average_token_frames": 110.06122448979592,
+    "average_subsequent_frames": 110.16666666666667,
+    "median_frames": 110,
+    "worst_frames": 119,
+    "average_token_seconds": 1.8427227740956162,
+    "worst_token_seconds": 1.992382068561383
+  },
+  "fixed_eight_token": {
+    "action": "look",
+    "token_ids": [
+      136,
+      69,
+      139,
+      91,
+      122,
+      117,
+      81,
+      3
+    ],
+    "text": "the cellar waits in silence room fill .",
+    "visible_response_frames": 906,
+    "token_frames": [
+      105,
+      103,
+      106,
+      107,
+      109,
+      110,
+      113,
+      112
+    ],
+    "total_inference_frames": 865,
+    "first_token_frames": 105,
+    "average_token_frames": 108.125,
+    "average_subsequent_frames": 108.57142857142857,
+    "median_frames": 108.0,
+    "worst_frames": 113,
+    "average_token_seconds": 1.8103051358252062,
+    "worst_token_seconds": 1.891925829810389
+  },
+  "stage_profile": {
+    "action": "look",
+    "token_ids": [
+      136,
+      69,
+      139,
+      91,
+      122,
+      3
+    ],
+    "text": "the cellar waits in silence .",
+    "visible_response_frames": 677,
+    "token_frames": [
+      106,
+      103,
+      106,
+      109,
+      111,
+      113
+    ],
+    "total_inference_frames": 648,
+    "first_token_frames": 106,
+    "average_token_frames": 108.0,
+    "average_subsequent_frames": 108.4,
+    "median_frames": 107.5,
+    "worst_frames": 113,
+    "average_token_seconds": 1.8082122975178938,
+    "worst_token_seconds": 1.891925829810389,
+    "stage_frames": [
+      {
+        "stage": "embedding",
+        "frames": 32,
+        "percent": 4.726735598227474
+      },
+      {
+        "stage": "metadata",
+        "frames": 10,
+        "percent": 1.4771048744460857
+      },
+      {
+        "stage": "q_projection",
+        "frames": 51,
+        "percent": 7.533234859675037
+      },
+      {
+        "stage": "k_projection",
+        "frames": 54,
+        "percent": 7.976366322008863
+      },
+      {
+        "stage": "v_projection",
+        "frames": 50,
+        "percent": 7.385524372230428
+      },
+      {
+        "stage": "kv_write",
+        "frames": 1,
+        "percent": 0.14771048744460857
+      },
+      {
+        "stage": "attention_scores",
+        "frames": 123,
+        "percent": 18.168389955686855
+      },
+      {
+        "stage": "attention_normalization",
+        "frames": 10,
+        "percent": 1.4771048744460857
+      },
+      {
+        "stage": "weighted_value",
+        "frames": 79,
+        "percent": 11.669128508124077
+      },
+      {
+        "stage": "output_projection",
+        "frames": 53,
+        "percent": 7.828655834564254
+      },
+      {
+        "stage": "attention_residual",
+        "frames": 1,
+        "percent": 0.14771048744460857
+      },
+      {
+        "stage": "ffn_first",
+        "frames": 62,
+        "percent": 9.15805022156573
+      },
+      {
+        "stage": "ffn_second",
+        "frames": 67,
+        "percent": 9.896602658788774
+      },
+      {
+        "stage": "ffn_residual",
+        "frames": 3,
+        "percent": 0.4431314623338257
+      },
+      {
+        "stage": "output_head",
+        "frames": 45,
+        "percent": 6.646971935007386
+      },
+      {
+        "stage": "semantic_mask",
+        "frames": 7,
+        "percent": 1.03397341211226
+      },
+      {
+        "stage": "selection",
+        "frames": 2,
+        "percent": 0.29542097488921715
+      },
+      {
+        "stage": "rendering",
+        "frames": 25,
+        "percent": 3.692762186115214
+      }
+    ]
+  },
+  "operation_profile": {
+    "natural_output_rows_scored": [
+      9,
+      10,
+      10,
+      11,
+      10,
+      9
+    ],
+    "tokens": [
+      {
+        "token": 1,
+        "estimated_cycles": 1353272,
+        "streamed_bytes": 4851,
+        "bank_switches": 2,
+        "macs": 4488,
+        "cache_bytes_accessed": 960,
+        "profile_peak_ram_bytes": 2774
+      },
+      {
+        "token": 2,
+        "estimated_cycles": 1379008,
+        "streamed_bytes": 4908,
+        "bank_switches": 2,
+        "macs": 4584,
+        "cache_bytes_accessed": 1056,
+        "profile_peak_ram_bytes": 2774
+      },
+      {
+        "token": 3,
+        "estimated_cycles": 1382520,
+        "streamed_bytes": 4881,
+        "bank_switches": 2,
+        "macs": 4608,
+        "cache_bytes_accessed": 1152,
+        "profile_peak_ram_bytes": 2774
+      },
+      {
+        "token": 4,
+        "estimated_cycles": 1408240,
+        "streamed_bytes": 4938,
+        "bank_switches": 2,
+        "macs": 4704,
+        "cache_bytes_accessed": 1248,
+        "profile_peak_ram_bytes": 2774
+      },
+      {
+        "token": 5,
+        "estimated_cycles": 1418988,
+        "streamed_bytes": 4939,
+        "bank_switches": 2,
+        "macs": 4752,
+        "cache_bytes_accessed": 1344,
+        "profile_peak_ram_bytes": 2774
+      },
+      {
+        "token": 6,
+        "estimated_cycles": 1429832,
+        "streamed_bytes": 4940,
+        "bank_switches": 2,
+        "macs": 4800,
+        "cache_bytes_accessed": 1440,
+        "profile_peak_ram_bytes": 2774
+      }
+    ],
+    "prefix_projected_bytes": 768,
+    "candidate_vocab_rows_scanned_before": 150,
+    "candidate_vocab_rows_scanned_after": 92
+  },
+  "quality": {
+    "token_accuracy": 0.8436018957345972,
+    "exact_match": 0.425,
+    "state_consistency": 0.425,
+    "contradiction_rate": 0.575,
+    "unique_responses": 41,
+    "evaluated_transitions": 120,
+    "internal_weight_bits": 6,
+    "head_weight_bits": 8,
+    "epochs": 10,
+    "learning_rate": 0.0003
+  },
+  "phase3_baseline": {
+    "natural": {
+      "schema": "dmgformer-adventure-e2e-v1",
+      "emulator": "PyBoy 2.7.0",
+      "toolchain": "GBDK 4.5.0",
+      "clock_hz": 4194304,
+      "frames_per_second": 59.7275,
+      "visible_tokens": 6,
+      "total_frames": 1751,
+      "token_frames": [
+        281,
+        281,
+        284,
+        290,
+        292,
+        294
+      ],
+      "cycles_per_token": [
+        19732944,
+        19732944,
+        19943616,
+        20364960,
+        20505408,
+        20645856
+      ],
+      "token_seconds": [
+        4.7047005148382235,
+        4.7047005148382235,
+        4.754928634213721,
+        4.855384872964715,
+        4.888870285881713,
+        4.922355698798711
+      ],
+      "first_token_frames": 281,
+      "average_subsequent_frames": 288.2,
+      "p50_token_frames": 287.0,
+      "worst_token_frames": 294,
+      "average_token_seconds": 4.805156753589218,
+      "average_macs_per_token": 4656,
+      "average_streamed_bytes_per_token": 4910,
+      "bank_switches_per_token": 2,
+      "kv_cache_bytes": 1920,
+      "profile_peak_inference_ram_bytes": 2774,
+      "linked_static_wram_bytes": 2693,
+      "rom_size_bytes": 65536,
+      "text": "the cellar waits in silence .",
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "frame_uncertainty": 1
+    },
+    "fixed_eight_token": {
+      "schema": "dmgformer-adventure-e2e8-v1",
+      "tokens": 8,
+      "total_frames": 2337,
+      "token_frames": [
+        281,
+        281,
+        284,
+        287,
+        289,
+        292,
+        293,
+        291
+      ],
+      "cycles_per_token": [
+        19732944,
+        19732944,
+        19943616,
+        20154288,
+        20294736,
+        20505408,
+        20575632,
+        20435184
+      ],
+      "first_token_frames": 281,
+      "average_subsequent_frames": 288.14285714285717,
+      "p50_frames": 288.0,
+      "worst_frames": 293,
+      "total_seconds": 39.127704993512204,
+      "text": "the cellar waits in silence room fill .",
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        117,
+        81,
+        3
+      ],
+      "notes": "Benchmark build suppresses punctuation until token 8; release ROM stops at natural punctuation."
+    }
+  },
+  "gates": {
+    "average_below_2s": true,
+    "worst_below_2s": true,
+    "natural_text_preserved": true,
+    "fixed_eight_text_preserved": true,
+    "quality_token_accuracy": true,
+    "quality_consistency": true,
+    "quality_diversity": true,
+    "fixed_matrix_scalar_parity": true
+  }
+}

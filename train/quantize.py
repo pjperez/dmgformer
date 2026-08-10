@@ -193,6 +193,13 @@ def main():
     # map the largest spread to about 3/4 of the LUT
     dshift = max(0, int(math.ceil(math.log2(dmax / (0.75 * (LUT_N - 1))))))
     qdict["attn"]["dshift"] = dshift
+    qdict["attn"]["contract"] = {
+        "score_delta_scale": {"multiplier": 1, "right_shift": dshift,
+                              "clamp_min": 0, "clamp_max": LUT_N - 1},
+        "lut_size": LUT_N, "probability_scale": 255,
+        "probability_sum_bits": 16, "division": "truncate_toward_zero",
+        "zero_sum_denominator": 1,
+    }
     print(f"score spread max = {dmax} -> dshift = {dshift}")
 
     # calibrate logit_shift so top display score is a couple hundred-ish
