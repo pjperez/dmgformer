@@ -1,0 +1,20 @@
+# DMGFormer Python dependencies.
+#
+# Two tiers, so a plain `pip install -r requirements.txt` gets the test suite
+# and tooling, while training pulls the (large) torch wheel separately:
+#
+#   pip install -r requirements.txt          # tests + tooling
+#   pip install -r requirements-train.txt    # torch training (optional)
+#
+# Python 3.12 is the development target (see README prerequisites).
+# The integer quantization/inference path (train/quant_infer.py) is pure
+# Python with no third-party imports; torch is only needed to (re)train.
+
+# --- test suite and tooling ---
+pytest>=8.0            # unified test discovery (`python -m pytest tests/`)
+numpy>=1.26            # tools/benchmark.py, adventure/train_adventure.py
+Pillow>=10.0           # ROM screenshot rendering tools
+pyboy>=2.0             # headless Game Boy emulator (ROM acceptance tests)
+
+# --- optional extras ---
+# torch>=2.0            # training: see requirements-train.txt (CPU wheel)

@@ -1,0 +1,13 @@
+{
+  "schema": "dmgformer-bank0-gate-v1",
+  "map": "dmgformer.map",
+  "capacity_bytes": 15872,
+  "code_bytes": 11339,
+  "home_bytes": 2797,
+  "used_bytes": 14136,
+  "headroom_bytes": 1736,
+  "minimum_headroom_bytes": 1024,
+  "warning_headroom_bytes": 2048,
+  "pass": true,
+  "warning": true
+}

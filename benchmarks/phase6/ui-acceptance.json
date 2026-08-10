@@ -1,0 +1,124 @@
+{
+  "schema": "dmgformer-phase6-ui-acceptance-v1",
+  "rom": "gb\\dmgformer.gb",
+  "navigation": [
+    {
+      "button": "right",
+      "selected": 1,
+      "expected_selected": 1,
+      "changed_tiles": 2,
+      "reported_writes": 2,
+      "full_redraw_delta": 0
+    },
+    {
+      "button": "left",
+      "selected": 0,
+      "expected_selected": 0,
+      "changed_tiles": 2,
+      "reported_writes": 2,
+      "full_redraw_delta": 0
+    },
+    {
+      "button": "down",
+      "selected": 2,
+      "expected_selected": 2,
+      "changed_tiles": 2,
+      "reported_writes": 2,
+      "full_redraw_delta": 0
+    },
+    {
+      "button": "up",
+      "selected": 0,
+      "expected_selected": 0,
+      "changed_tiles": 2,
+      "reported_writes": 2,
+      "full_redraw_delta": 0
+    }
+  ],
+  "generation": {
+    "begin_changed_tiles": 42,
+    "token_one_changed_tiles": 3,
+    "token_one_reported_writes": 3,
+    "token_one_rows": [
+      3
+    ],
+    "complete_changed_tiles_from_token_one": 34
+  },
+  "action_confirmations": [
+    {
+      "action": 0,
+      "proof_action": 0,
+      "generated_length": 6,
+      "accepted": true
+    },
+    {
+      "action": 1,
+      "proof_action": 1,
+      "generated_length": 6,
+      "accepted": true
+    },
+    {
+      "action": 2,
+      "proof_action": 2,
+      "generated_length": 6,
+      "accepted": true
+    },
+    {
+      "action": 3,
+      "proof_action": 3,
+      "generated_length": 7,
+      "accepted": true
+    },
+    {
+      "action": 4,
+      "proof_action": 4,
+      "generated_length": 7,
+      "accepted": true
+    },
+    {
+      "action": 5,
+      "proof_action": 5,
+      "generated_length": 6,
+      "accepted": true
+    },
+    {
+      "action": 6,
+      "proof_action": 6,
+      "generated_length": 6,
+      "accepted": true
+    },
+    {
+      "action": 7,
+      "proof_action": 7,
+      "generated_length": 5,
+      "accepted": true
+    }
+  ],
+  "scenario": {
+    "inventory_changed": true,
+    "inventory_action_grid_stable": true,
+    "room_changed": true,
+    "room_action_grid_stable": true,
+    "ending_reached": true
+  },
+  "total_tile_writes": 2731,
+  "gates": {
+    "initial_gameplay_single_full_redraw": true,
+    "direct_four_way_navigation": true,
+    "cursor_exactly_two_tile_writes": true,
+    "cursor_no_full_redraw": true,
+    "generation_no_full_redraw": true,
+    "token_incremental": true,
+    "token_only_touches_narration": true,
+    "proof_transition_is_intentional_full_redraw": true,
+    "proof_return_is_intentional_full_redraw": true,
+    "all_actions_confirmed": true,
+    "longest_selected_sentence_covered": true,
+    "inventory_transition": true,
+    "inventory_keeps_action_grid_stable": true,
+    "room_transition": true,
+    "room_keeps_action_grid_stable": true,
+    "ending_transition": true
+  },
+  "pass": true
+}

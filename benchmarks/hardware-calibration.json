@@ -1,0 +1,15 @@
+{
+  "schema": "dmgformer-hardware-calibration-v1",
+  "platform": "DMG LR35902",
+  "toolchain": "GBDK-2020 4.5.0",
+  "emulator": "PyBoy 2.7.0",
+  "context_length": 2,
+  "parameters": 2948,
+  "active_frames": 281,
+  "cycles_per_frame": 70224,
+  "measured_cycles": 19732944,
+  "deterministic_estimate_cycles": 1405356,
+  "wall_clock_calibration_factor": 14.041242219053393,
+  "frame_uncertainty": 1,
+  "notes": "Uninstrumented benchmark ROM; WRAM markers bracket tf_forward only. Factor calibrates total wall time, not individual exclusive buckets."
+}

@@ -1,0 +1,22 @@
+ROM layout (bank-aware)
+
+Bank 2  used=16384  free=    0
+  embedding.token              ##################### 7200 B
+  embedding.position           ### 960 B
+  layer0.descriptor            # 46 B
+  layer0.exp_lut               # 64 B
+  layer0.wq                    ## 672 B
+  layer0.wk                    ## 672 B
+  layer0.wv                    ## 672 B
+  layer0.wo                    ## 672 B
+  layer0.w1                    ### 896 B
+  layer0.w2                    ### 864 B
+  head                         ########### 3632 B
+
+Bank 3  used=  568  free=15816
+  head                         ## 568 B
+
+Storage: 16952 bytes
+Payload: 16918 bytes
+Padding/fragmentation: 34 bytes (0.201%)
+Rows crossing banks: 1/302 (0.331%)

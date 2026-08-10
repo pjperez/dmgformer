@@ -2,50 +2,26 @@
 #ifndef MODEL_WEIGHTS_H
 #define MODEL_WEIGHTS_H
 #include <stdint.h>
+#include "model.h"
+#include "weight_reader.h"
 
-#define VOCAB    20
-#define DIM      16
-#define CTX      8
+#define VOCAB    232
+#define DIM      24
+#define CTX      20
 #define FFN_DIM  32
 #define N_HEADS  1
 #define N_LAYERS 1
-#define HEAD_DIM 16
+#define HEAD_DIM 24
+#define LUT_N    64
+#define MODEL_PARAMETER_COUNT 15840ul
+#define MODEL_STORAGE_BYTES   23344ul
+#define MODEL_ROM_CHUNKS      2
 
-/* Requantization right-shifts (power-of-two scales). */
-#define SHIFT_WQ  8
-#define SHIFT_WK  7
-#define SHIFT_WV  4
-#define SHIFT_WO  10
-#define SHIFT_W1  6
-#define SHIFT_W2  8
-#define SHIFT_HEAD  7
+extern const ModelMetadata model_metadata;
+const WeightReader *model_default_reader(void);
 
-/* Attention softmax. */
-#define LUT_N       64
-#define DSHIFT      19
-#define LOGIT_SHIFT 7
-
-extern const int16_t tok_emb[VOCAB][DIM];
-extern const int16_t pos_emb[CTX][DIM];
-extern const int8_t  wq_w[DIM * DIM];
-extern const int32_t wq_b[DIM];
-extern const int8_t  wk_w[DIM * DIM];
-extern const int32_t wk_b[DIM];
-extern const int8_t  wv_w[DIM * DIM];
-extern const int32_t wv_b[DIM];
-extern const int8_t  wo_w[DIM * DIM];
-extern const int32_t wo_b[DIM];
-extern const int8_t  w1_w[FFN_DIM * DIM];
-extern const int32_t w1_b[FFN_DIM];
-extern const int8_t  w2_w[DIM * FFN_DIM];
-extern const int32_t w2_b[DIM];
-extern const int8_t  head_w[VOCAB * DIM];
-extern const int32_t head_b[VOCAB];
-extern const uint8_t exp_lut[LUT_N];
-
-/* Golden vectors baked in for the native self-test. */
-#define N_GOLDEN     3
-#define GOLDEN_MAXLEN 8
+#define N_GOLDEN      3
+#define GOLDEN_MAXLEN 20
 extern const uint8_t golden_len[N_GOLDEN];
 extern const uint8_t golden_tok[N_GOLDEN][GOLDEN_MAXLEN];
 extern const uint8_t golden_next[N_GOLDEN];

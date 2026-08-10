@@ -1,0 +1,14 @@
+{
+  "bank0_code_bytes": 15750,
+  "bank0_headroom_bytes": 122,
+  "bank1_code_bytes": 8795,
+  "model_bank2_bytes": 16384,
+  "model_bank3_bytes": 568,
+  "bank4_ui_and_compute_bytes": 7721,
+  "fixed_dot24_present": true,
+  "fixed_attention_dot_present": true,
+  "quarter_square_present": true,
+  "workspace_api_present": true,
+  "unused_generic_ranker_removed": true,
+  "banked_call_trampoline_present": true
+}

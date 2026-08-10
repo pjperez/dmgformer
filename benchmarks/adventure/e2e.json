@@ -1,0 +1,55 @@
+{
+  "schema": "dmgformer-adventure-e2e-v1",
+  "emulator": "PyBoy 2.7.0",
+  "toolchain": "GBDK 4.5.0",
+  "clock_hz": 4194304,
+  "frames_per_second": 59.7275,
+  "visible_tokens": 6,
+  "total_frames": 1751,
+  "token_frames": [
+    281,
+    281,
+    284,
+    290,
+    292,
+    294
+  ],
+  "cycles_per_token": [
+    19732944,
+    19732944,
+    19943616,
+    20364960,
+    20505408,
+    20645856
+  ],
+  "token_seconds": [
+    4.7047005148382235,
+    4.7047005148382235,
+    4.754928634213721,
+    4.855384872964715,
+    4.888870285881713,
+    4.922355698798711
+  ],
+  "first_token_frames": 281,
+  "average_subsequent_frames": 288.2,
+  "p50_token_frames": 287.0,
+  "worst_token_frames": 294,
+  "average_token_seconds": 4.805156753589218,
+  "average_macs_per_token": 4656,
+  "average_streamed_bytes_per_token": 4910,
+  "bank_switches_per_token": 2,
+  "kv_cache_bytes": 1920,
+  "profile_peak_inference_ram_bytes": 2774,
+  "linked_static_wram_bytes": 2693,
+  "rom_size_bytes": 65536,
+  "text": "the cellar waits in silence .",
+  "token_ids": [
+    136,
+    69,
+    139,
+    91,
+    122,
+    3
+  ],
+  "frame_uncertainty": 1
+}

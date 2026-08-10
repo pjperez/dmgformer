@@ -1,0 +1,106 @@
+{
+  "strategy": "bank-aware",
+  "bank_size": 16384,
+  "storage_bytes": 23344,
+  "parameter_count": 15840,
+  "banks": 2,
+  "payload_bytes": 23150,
+  "padding_bytes": 194,
+  "fragmentation_percent": 0.831,
+  "row_reads": 384,
+  "crossing_rows": 1,
+  "crossing_percent": 0.26,
+  "placements": [
+    {
+      "name": "embedding.token",
+      "kind": "tensor",
+      "offset": 0,
+      "size": 11136,
+      "allocated": 11136
+    },
+    {
+      "name": "embedding.position",
+      "kind": "tensor",
+      "offset": 11136,
+      "size": 960,
+      "allocated": 960
+    },
+    {
+      "name": "layer0.descriptor",
+      "kind": "metadata",
+      "offset": 12288,
+      "size": 46,
+      "allocated": 46
+    },
+    {
+      "name": "layer0.exp_lut",
+      "kind": "lut",
+      "offset": 12334,
+      "size": 64,
+      "allocated": 64
+    },
+    {
+      "name": "layer0.wq",
+      "kind": "linear",
+      "offset": 12400,
+      "size": 672,
+      "allocated": 672,
+      "rows": 24,
+      "row_bytes": 28
+    },
+    {
+      "name": "layer0.wk",
+      "kind": "linear",
+      "offset": 13072,
+      "size": 672,
+      "allocated": 672,
+      "rows": 24,
+      "row_bytes": 28
+    },
+    {
+      "name": "layer0.wv",
+      "kind": "linear",
+      "offset": 13744,
+      "size": 672,
+      "allocated": 672,
+      "rows": 24,
+      "row_bytes": 28
+    },
+    {
+      "name": "layer0.wo",
+      "kind": "linear",
+      "offset": 14416,
+      "size": 672,
+      "allocated": 672,
+      "rows": 24,
+      "row_bytes": 28
+    },
+    {
+      "name": "layer0.w1",
+      "kind": "linear",
+      "offset": 15088,
+      "size": 896,
+      "allocated": 896,
+      "rows": 32,
+      "row_bytes": 28
+    },
+    {
+      "name": "layer0.w2",
+      "kind": "linear",
+      "offset": 15984,
+      "size": 864,
+      "allocated": 864,
+      "rows": 24,
+      "row_bytes": 36
+    },
+    {
+      "name": "head",
+      "kind": "linear",
+      "offset": 16848,
+      "size": 6496,
+      "allocated": 6496,
+      "rows": 232,
+      "row_bytes": 28
+    }
+  ]
+}

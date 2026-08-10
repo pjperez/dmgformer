@@ -14,8 +14,8 @@ By the end you will understand:
 - why every design decision was made.
 
 > **The one rule of this project (honesty):** the Game Boy actually computes the
-> answer. Nothing is faked, streamed, pre-baked, or looked up from canned text.
-> Every next token is produced live from int8 weights baked into the ROM. The
+> answer. Nothing is faked, pre-baked, or looked up from canned text. Every next
+> token is produced live while int8 weights stream directly from cartridge ROM. The
 > model is *deliberately tiny* (20 words, 8 sentences) — it is a proof of
 > concept, not a useful language model.
 
@@ -123,10 +123,11 @@ dmgformer/
 │  ├─ fixedpoint.{c,h}   rshift_round, clamp16, cdiv, macmul
 │  ├─ transformer.{c,h}  the C forward pass (mirrors quant_infer.py)
 │  ├─ main.c             CLI driver (generate / trace / selftest)
-│  ├─ model_weights.{c,h}  GENERATED
+│  ├─ model_weights.{c,h}  GENERATED metadata
+│  ├─ model_storage.c      GENERATED native byte stream
 │  └─ vocab.{c,h}          GENERATED
 ├─ gb/                   the Game Boy ROM
-│  ├─ src/               shared C (copied from native/) + main.c + ui.{c,h}
+│  ├─ src/               shared C + UI + generated MBC5 model banks
 │  └─ Makefile           GBDK build
 ├─ tests/                bit-exactness tests + golden_vectors.json
 └─ docs/                 design.md, math.md, limitations.md, this tutorial
@@ -134,11 +135,13 @@ dmgformer/
 
 Two categories of C files matter:
 
-- **Shared, hand-written C** (`transformer.*`, `fixedpoint.*`): `native/` is the
+- **Shared, hand-written C** (`transformer.*`, `fixedpoint.*`, `weight_reader.*`,
+  `model.h`, `profile.*`): `native/` is the
   source of truth; the top-level `gb` target copies these into `gb/src/` before
   building the ROM.
-- **Generated C** (`model_weights.*`, `vocab.*`): produced by `export_c.py`
-  directly into both `native/` and `gb/src/`.
+- **Generated C** (`model_weights.*`, `model_storage.c`, `model_bank_*.c`,
+  `vocab.*`): produced by `export_c.py`. Metadata is shared, while physical
+  storage is native-contiguous or MBC5-banked.
 
 ---
 
@@ -493,30 +496,27 @@ per-op shifts, the LUT, `DSHIFT`, `LOGIT_SHIFT`).
 
 **File:** `train/export_c.py`
 **Run:** `make export`  →  `python train/export_c.py`
-**Produces (into both `native/` and `gb/src/`):** `model_weights.{c,h}`,
-`vocab.{c,h}`; plus `tests/golden_vectors.json`.
+**Produces:** shared `model_weights.{c,h}` metadata and `vocab.{c,h}`, a native
+`model_storage.c`, Game Boy `model_storage.c` plus `model_bank_*.c`, and
+`tests/golden_vectors.json`.
 
-This step turns `model_quant.json` into compilable C. It emits:
+This step sends `model_quant.json` through `tools/model_compiler.py`, which packs
+bias/weight rows, streams layer descriptors, applies bank-aware placement, and
+then emits:
 
-- `model_weights.h` — the `#define`s that the C code reads: dimensions (`VOCAB`,
-  `DIM`, `CTX`, `FFN_DIM`, …), the per-op requantization shifts (`SHIFT_WQ=8`,
-  `SHIFT_WK=7`, `SHIFT_WV=4`, `SHIFT_WO=10`, `SHIFT_W1=6`, `SHIFT_W2=8`,
-  `SHIFT_HEAD=7`), and the attention constants (`LUT_N=64`, `DSHIFT`,
-  `LOGIT_SHIFT`).
-- `model_weights.c` — `static const` int arrays for every weight/bias, the
-  embeddings, and the exp LUT. No dynamic allocation anywhere.
+- `model_weights.h` — compile-time dimensions and declarations for immutable
+  `ModelMetadata` plus the platform-default `WeightReader`.
+- `model_weights.c` — tensor offsets/shapes/types, shifts, attention constants,
+  and golden vectors; it contains no raw parameter arrays.
+- `model_storage.c` / `model_bank_*.c` — one canonical little-endian byte stream,
+  exposed as simulated chunks on native and 16 KiB MBC5 chunks on Game Boy.
 - `vocab.c/h` — the token strings and the four built-in prompts.
 - `tests/golden_vectors.json` — a handful of prompts with their expected next
   tokens, used by the self-test.
 
-Two portability details worth teaching:
-
-- **SDCC needs inner braces for 2-D array initializers.** GCC tolerates a flat
-  list; SDCC (the Game Boy compiler) does not. `export_c.py`'s `emit_2d` writes
-  `{{...},{...}}` so the *same* generated file compiles on both toolchains.
-- The arrays are all `const`, so on the Game Boy they live in ROM, not RAM.
-
-After this step, the generated files in `native/` and `gb/src/` are identical.
+All model bytes are `const`. On Game Boy each generated bank source uses
+`#pragma bank N`; `rom_weight_reader.c` switches MBC5 banks automatically. No
+matrix is copied into WRAM. See [the out-of-core architecture](out-of-core-architecture.md).
 
 ---
 
@@ -578,7 +578,8 @@ the fish -> the fish swam in the pond .
 
 ## 10. Step 8 — Bit-exactness tests
 
-**Files:** `tests/test_quant.py`, `tests/test_native.py`
+**Files:** `tests/test_quant.py`, `tests/test_export.py`, `tests/test_native.py`,
+`tests/test_profile_report.py`
 **Run:** `make test`
 
 This is what turns "it seems to work" into "it is provably correct."
@@ -688,9 +689,9 @@ bit-identical — the tests still report 0 mismatches. On hardware it roughly
 to ~194 emulated frames. The `gb/Makefile` also passes SDCC
 `--opt-code-speed --max-allocs-per-node50000`.
 
-> A full 4-token generation is still ~1400 emulated frames — about 20–25 s at the
-> real 60 Hz frame rate, and near-instant with emulator fast-forward. It is slow,
-> but genuinely computing. That honesty is the whole point.
+> The current span-streaming runtime's UI-free 2-token forward benchmark is 281
+> frames (about 4.7 s), while the four-new-token boot flow takes about 2,520
+> frames including reveal delays. It is slow, but genuinely computing.
 
 ---
 
@@ -755,9 +756,9 @@ Game Boy match the native reference exactly.
 Use `mingw32-make`. The native Makefile hard-codes `CC = gcc` because GNU make
 predefines `CC=cc`, which MinGW doesn't provide.
 
-**SDCC errors on the weight arrays.**
-The generated files need inner braces for 2-D arrays. Re-run `make export`;
-`export_c.py` emits SDCC-compatible braces.
+**SDCC reports a ROM bank overflow.**
+Re-run `make export` so the byte stream is split into fresh `model_bank_*.c`
+chunks, and verify the MBC5 link flags remain in `gb/Makefile`.
 
 **`lcc` not found.**
 Set `GBDK_HOME` to your GBDK-2020 install, e.g.
@@ -773,10 +774,10 @@ Something diverged from `quant_infer.py`. The shared C must mirror it exactly;
 re-sync `gb/src/` (the `gb` target does this) and re-run `make test`.
 
 **Is the Game Boy really doing the work?**
-Yes. The weights are `const` arrays in ROM; `tf_forward` runs every matmul,
+Yes. The weights are `const` bytes in banked ROM; `tf_forward` runs every matmul,
 softmax, and argmax on the DMG CPU; and the emulator's WRAM readout of the
-generated tokens matches the desktop reference bit-for-bit. Nothing is streamed
-or pre-baked.
+generated tokens matches the desktop reference bit-for-bit. Parameters stream
+from ROM, but outputs are never streamed or pre-baked.
 
 ---
 
@@ -787,3 +788,10 @@ QAT, quantized to power-of-two int8 so all rescaling is a bit shift, expressed
 once as an integer reference, exported to C, verified bit-exact on the desktop,
 and run — for real, with a live visualization — on a 1989 Game Boy. The model is
 tiny by design; the *method* is the lesson.
+
+For the current adventure release, continue with
+`phase6-ui-architecture.md`, `phase6-runtime-architecture.md`,
+`quantized-tensor-contract.md`, and `model-package.md`. They replace the
+earlier tutorial's small demonstration dimensions and full-screen educational
+UI with the production D24 adventure, exact KV cache, dirty renderer, and
+formal exported fixed-point contract.

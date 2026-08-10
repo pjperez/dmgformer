@@ -1,0 +1,12 @@
+{
+  "token_accuracy": 0.7511848341232228,
+  "exact_match": 0.325,
+  "state_consistency": 0.325,
+  "contradiction_rate": 0.675,
+  "unique_responses": 28,
+  "evaluated_transitions": 120,
+  "dim": 16,
+  "ffn_dim": 24,
+  "parameters": 7166,
+  "context": 20
+}

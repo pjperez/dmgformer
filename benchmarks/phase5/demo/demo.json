@@ -1,0 +1,91 @@
+{
+  "schema": "dmgformer-phase5-demo-v1",
+  "rom": "gb\\dmgformer.gb",
+  "runs": [
+    {
+      "seed": 1,
+      "token_ids": [
+        136,
+        117,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the room waits in silence .",
+      "inference_frames": [
+        100,
+        97,
+        99,
+        101,
+        104,
+        107
+      ],
+      "attention_checksum": 13586
+    },
+    {
+      "seed": 2,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        117,
+        3
+      ],
+      "text": "cold shadows fill the room .",
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        105,
+        107
+      ],
+      "attention_checksum": 15423
+    },
+    {
+      "seed": 4,
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "inference_frames": [
+        100,
+        97,
+        99,
+        101,
+        104,
+        107
+      ],
+      "attention_checksum": 14354
+    },
+    {
+      "seed": 7,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        69,
+        3
+      ],
+      "text": "cold shadows fill the cellar .",
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        105,
+        107
+      ],
+      "attention_checksum": 12717
+    }
+  ],
+  "unique_responses": 4
+}

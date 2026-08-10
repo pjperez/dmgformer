@@ -1,13 +1,15 @@
 # DMGFormer design
 
-DMGFormer is built around one rule: the Game Boy ROM must perform the same real autoregressive transformer inference as the Python and native C references. The weights are baked into the ROM as C arrays; no output tokens are streamed, precomputed, or looked up from canned completions.
+DMGFormer is built around one rule: the Game Boy ROM must perform the same real autoregressive transformer inference as the Python and native C references. Model bytes live in cartridge ROM and are streamed through a storage abstraction; output tokens are never precomputed or looked up from canned completions. See [the out-of-core architecture](out-of-core-architecture.md) for the storage and profiling design.
 
 ## End-to-end pipeline
 
 ```mermaid
 flowchart LR
     A[train/train.py\nfloat warm-up + QAT] --> B[train/quantize.py\nint8 weights + calibrated shifts]
-    B --> C[train/export_c.py\nmodel_weights.c/h + vocab.c/h]
+    B --> V[tools/model_package.py\nranges + compatibility + contract]
+    V --> LC[tools/model_compiler.py\nrow packing + bank layout]
+    LC --> C[train/export_c.py\nmetadata + bank sources + vocab]
     C --> D[native/dmgformer.exe\ndesktop C reference]
     C --> E[gb/dmgformer.gb\nGBDK Game Boy ROM]
     B --> F[train/quant_infer.py\nsource-of-truth integer forward pass]
@@ -35,23 +37,30 @@ mingw32-make test    # Python quant test + native-vs-Python bit-exact test
 - a uint8 exp lookup table for attention softmax
 - fixed-size static buffers
 
-For the Game Boy build, the top-level `gb` target copies the shared handwritten C files from `native/` into `gb/src/` before invoking GBDK. The native and Game Boy builds therefore use the same transformer and fixed-point helper code, plus identical generated `model_weights.c/h` and `vocab.c/h` arrays.
+For the Game Boy build, the top-level `gb` target copies the shared handwritten C files from `native/` into `gb/src/` before invoking GBDK. The native and Game Boy builds therefore use the same transformer, reader interface, profiler hooks, and fixed-point helpers. Generated model metadata is identical; storage differs intentionally: native uses one byte array and DMG uses MBC5-banked chunks.
 
 This is why Python, native C, and the ROM can be checked against each other token-for-token and logit-for-logit.
 
 ## Model architecture
 
-The committed model dimensions are:
+The committed model dimensions (the playable Moon Below release) are:
 
 ```text
-VOCAB=20
-CTX=8
-DIM=16
+VOCAB=232
+CTX=20
+DIM=24
 FFN_DIM=32
 N_HEADS=1
 N_LAYERS=1
-HEAD_DIM=16
+HEAD_DIM=24
 ```
+
+The release model is trained, quantized, and exported by the adventure pipeline
+(`adventure/phase7/train_models.py` -> `tools/model_package.py` ->
+`adventure/export_adventure.py`); see `phase7b-acceptance.md` and
+`phase7b1-acceptance.md`.  The `train/` pipeline below is the retained
+arithmetic tutorial (the tiny 20-token corpus and D16 graph described in
+`limitations.md`); its dims differ and are not what the ROM ships.
 
 The forward pass is:
 
@@ -75,34 +84,26 @@ No `<bos>` token is inserted during generation. Prompts are encoded directly as 
 
 ## Static buffers and no heap
 
-The transformer uses file-scope static buffers such as:
+The transformer owns all mutable buffers in one file-scope static workspace:
 
 ```c
-static int16_t hid[CTX][DIM];
-static int16_t qbuf[CTX][DIM];
-static int16_t kbuf[CTX][DIM];
-static int16_t vbuf[CTX][DIM];
-static int16_t abuf[CTX][DIM];
-static uint8_t probs[CTX][CTX];
-static int16_t ffn[FFN_DIM];
-static int16_t tmp[DIM];
-static int16_t logits[VOCAB];
+static InferenceWorkspace inference_workspace;
 ```
 
-This avoids dynamic allocation and keeps memory use predictable for the DMG. The model is microscopic, but it is still a real transformer block with learned embeddings, attention, an FFN, residuals, and an LM head.
+The named workspace contains exact K/V caches, hidden/query/projection scratch,
+attention probabilities/output, FFN storage, and output logits. It avoids
+dynamic allocation and stack pressure while making ownership and lifetime
+auditable. See `phase6-runtime-architecture.md`.
 
 ## Game Boy ROM UI
 
-The ROM is a 32 KB `.gb` program built with GBDK-2020. It contains four screens, cycled with START:
-
-1. **MAIN**: prompt and generated output; A re-runs generation, B cycles through the four built-in prompts.
-2. **NEXT TOKEN**: top-4 candidate tokens and display scores for the token immediately after the prompt.
-3. **ATTENTION**: causal attention matrix for the generated sequence, shown as 0-9 intensities with token-letter row/column labels.
-4. **MODEL STATS**: vocabulary size, context length, dimension, heads, layers, FFN dimension, int8 weights, int32 accumulators, and the note that inference is real and local on DMG.
-
-The ROM keeps `gen`, `genlen`, and `prompt_idx` in WRAM so a headless emulator can verify the generated tokens by reading memory.
-
-Generation is rendered live from inside the loop (`ui_live` in `gb/src/ui.c`): before each step it shows the sentence so far and a "computing" indicator, then after `tf_forward` returns it reveals the attention matrix that step produced (read from the transformer's `probs` buffer, with no extra forward pass) and the token that was chosen. This turns the otherwise-hidden compute into a watchable, token-by-token animation.
+The MBC5 ROM presents a stable room/narration/status view and all eight actions
+in a direct two-column grid. D-pad cursor movement writes only the old and new
+cursor tiles. Generation emits controller-level UI events and appends only the
+new word into a 20×17 shadow map. Proof/candidate details occupy a separate
+intentional full-screen scene entered with START. The production-ROM test reads
+generated tokens, UI states, write counters, and the actual BGM tile map from
+WRAM/VRAM. See `phase6-ui-architecture.md`.
 
 ## Game Boy speed optimization
 
@@ -116,7 +117,7 @@ m >>= 1;
 xx += xx;
 ```
 
-This computes exactly the same integer product as `w * x`, so it preserves bit-exactness with the Python reference and the native C behavior. On Game Boy hardware it avoids SDCC's generic 32x32 software multiply path and is much faster. In emulator measurements, one forward pass over a 2-token context dropped from roughly 600 frames to roughly 194 frames. A full 4-token generation is still slow: about 1400 emulated frames, or roughly 20-25 seconds at the real 60 Hz frame rate, but near-instant under emulator fast-forward.
+This computes exactly the same integer product as `w * x`, so it preserves bit-exactness with the Python reference and the native C behavior. Historically it reduced a direct-array 2-token forward pass from roughly 600 frames to roughly 194. The Phase 3 generalized out-of-core runtime measured 281 frames for its first adventure token. Phase 4 adds fixed-shape assembly, compute-specific signed-magnitude layout, and trained six-bit internal projections; the same release scenario now begins at 105 frames. See `phase4-performance.md`.
 
 The Game Boy Makefile also passes SDCC speed-oriented flags:
 

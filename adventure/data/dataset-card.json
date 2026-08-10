@@ -1,0 +1,11 @@
+{
+  "examples": 1536,
+  "states": 96,
+  "vocab": 150,
+  "split_unit": "complete pre-action state combination",
+  "rooms": 8,
+  "objects": 6,
+  "actions": 8,
+  "creatures": 1,
+  "endings": 2
+}

@@ -35,3 +35,17 @@ int32_t macmul(int8_t w, int16_t x) {
     }
     return (w < 0) ? -acc : acc;
 }
+
+int32_t macmul_fast(int8_t w, int16_t x) {
+    uint8_t m = (w < 0) ? (uint8_t)(-w) : (uint8_t)w;
+    int32_t acc = 0;
+    int32_t xx = x;
+    if (m & 1u) acc += xx; xx += xx;
+    if (m & 2u) acc += xx; xx += xx;
+    if (m & 4u) acc += xx; xx += xx;
+    if (m & 8u) acc += xx; xx += xx;
+    if (m & 16u) acc += xx; xx += xx;
+    if (m & 32u) acc += xx; xx += xx;
+    if (m & 64u) acc += xx;
+    return (w < 0) ? -acc : acc;
+}

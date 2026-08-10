@@ -13,6 +13,9 @@
 #include <stdlib.h>
 #include "transformer.h"
 #include "vocab.h"
+#ifdef DMGFORMER_PROFILE
+#include "profile.h"
+#endif
 
 static int find_token(const char *w) {
     int i;
@@ -24,6 +27,40 @@ static int find_token(const char *w) {
 
 static uint8_t seq[256];
 static int seqn;
+
+#ifdef DMGFORMER_PROFILE
+static void print_profile(void) {
+    const ProfileData *p = &dmg_profile_data;
+    uint32_t per_token = p->generated_tokens ?
+        p->cycles[PROFILE_TOTAL] / p->generated_tokens : p->cycles[PROFILE_TOTAL];
+    printf("DMGFORMER_PROFILE_V1\n");
+    printf("parameters=%lu\n", (unsigned long)p->parameter_count);
+    printf("context_length=%u\n", (unsigned)p->max_context);
+    printf("generated_tokens=%lu\n", (unsigned long)p->generated_tokens);
+    printf("inference_calls=%lu\n", (unsigned long)p->inference_calls);
+    printf("total_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_TOTAL]);
+    printf("cycles_per_token=%lu\n", (unsigned long)per_token);
+    printf("matrix_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_MATRIX]);
+    printf("weight_read_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_ROM_READ]);
+    printf("bank_switch_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_BANK_SWITCH]);
+    printf("mac_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_MAC]);
+    printf("attention_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_ATTENTION]);
+    printf("mlp_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_MLP]);
+    printf("layernorm_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_LAYERNORM]);
+    printf("activation_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_ACTIVATION]);
+    printf("reader_dispatch_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_READER_DISPATCH]);
+    printf("cache_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_CACHE]);
+    printf("other_cycles=%lu\n", (unsigned long)p->cycles[PROFILE_OTHER]);
+    printf("weight_bytes=%lu\n", (unsigned long)p->weight_bytes);
+    printf("bank_switches=%lu\n", (unsigned long)p->bank_switches);
+    printf("stream_requests=%lu\n", (unsigned long)p->stream_requests);
+    printf("crossing_requests=%lu\n", (unsigned long)p->crossing_requests);
+    printf("cache_read_bytes=%lu\n", (unsigned long)p->cache_read_bytes);
+    printf("cache_write_bytes=%lu\n", (unsigned long)p->cache_write_bytes);
+    printf("mac_operations=%lu\n", (unsigned long)p->mac_operations);
+    printf("peak_ram_bytes=%u\n", (unsigned)p->peak_ram_bytes);
+}
+#endif
 
 static int encode_prompt(const char *text) {
     char buf[256];
@@ -86,10 +123,24 @@ static void do_trace(void) {
     printf("next token: %s\n", vocab[next]);
 }
 
+/* A deliberately separate backend shim used by the self-test to prove that
+ * inference depends only on WeightReader, not on the default storage object. */
+static uint16_t passthrough_open_span(void *context, uint32_t offset,
+                                      uint16_t requested, WeightSpan *span) {
+    const WeightReader *source = (const WeightReader *)context;
+    return source->open_span(source->context, offset, requested, span);
+}
+
 static int do_selftest(void) {
     int g, fails = 0;
+    const WeightReader *source = model_default_reader();
+    WeightReader passthrough;
+    passthrough.open_span = passthrough_open_span;
+    passthrough.context = (void *)source;
+    passthrough.size = source->size;
     for (g = 0; g < N_GOLDEN; g++) {
-        uint8_t next = tf_forward(golden_tok[g], golden_len[g]);
+        uint8_t next = tf_forward_with_model(&model_metadata, &passthrough,
+                                             golden_tok[g], golden_len[g]);
         int ok = (next == golden_next[g]);
         printf("golden %d: next=%s expected=%s  %s\n",
                g, vocab[next], vocab[golden_next[g]], ok ? "OK" : "FAIL");
@@ -101,7 +152,7 @@ static int do_selftest(void) {
 }
 
 int main(int argc, char **argv) {
-    int steps = 6, trace = 0, selftest = 0;
+    int steps = 6, trace = 0, selftest = 0, profiling = 0;
     const char *prompt = "the cat";
     int period_id, eos_id, i, s;
 
@@ -112,6 +163,8 @@ int main(int argc, char **argv) {
             trace = 1;
         } else if (strcmp(argv[i], "--selftest") == 0) {
             selftest = 1;
+        } else if (strcmp(argv[i], "--profile") == 0) {
+            profiling = 1;
         } else {
             prompt = argv[i];
         }
@@ -122,6 +175,15 @@ int main(int argc, char **argv) {
     if (encode_prompt(prompt) < 0) return 1;
 
     printf("prompt: %s\n", prompt);
+
+    if (profiling) {
+#ifdef DMGFORMER_PROFILE
+        profile_reset();
+#else
+        fprintf(stderr, "profiling is disabled; rebuild with PROFILE=1\n");
+        return 2;
+#endif
+    }
 
     if (trace) {
         do_trace();
@@ -136,12 +198,22 @@ int main(int argc, char **argv) {
         uint8_t n = make_ctx(ctx);
         uint8_t next = tf_forward(ctx, n);
         seq[seqn++] = next;
+#ifdef DMGFORMER_PROFILE
+        if (profiling) dmg_profile_data.generated_tokens++;
+#endif
         if ((int)next == period_id || (int)next == eos_id) break;
     }
 
     printf("generated:");
     for (i = 0; i < seqn; i++) printf(" %s", vocab[seq[i]]);
     printf("\n");
+
+#ifdef DMGFORMER_PROFILE
+    if (profiling) {
+        print_profile();
+        return 0;
+    }
+#endif
 
     /* top tokens for the prediction right after the prompt */
     {

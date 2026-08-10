@@ -1,0 +1,2503 @@
+{
+  "schema": "dmgformer-phase7-production-rom-playtests-v1",
+  "method": "structured emulator sessions using controller input only after boot",
+  "blind_human_playtest": false,
+  "memory_state_injection": false,
+  "rom_sha256": "0C9A6314E730161E65953ED5AE17A0A59F701AAA021F151765B5149A5375ABB8",
+  "sessions": [
+    {
+      "route": "dawn_true",
+      "actions": 16,
+      "ending": "FLED_AT_DAWN",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.720647942739944,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "ENTERED",
+          "text": "one step moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the archive .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "READ_CHART",
+          "outcome": "CHART_LEARNED",
+          "text": "true light wakes from the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "one step moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "one step moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 909,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "one step moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "SPEAK_VESPER",
+          "outcome": "VESPER_ALLIED",
+          "text": "a feather falls from the owl .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "one step moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ALIGN_ORRERY",
+          "outcome": "ORRERY_ALIGNED",
+          "text": "the chart turns the gears under true light .",
+          "token_count": 9,
+          "malformed": false,
+          "elapsed_frames": 1033,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_DAWN",
+          "outcome": "ENDING_FLED",
+          "text": "you leave as the chain remains below .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 911,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "dawn_forced",
+      "actions": 10,
+      "ending": "FLED_AT_DAWN",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.600100456238751,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "ENTERED",
+          "text": "one step moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "VESPER_WARY",
+          "text": "the owl remains beyond your pale lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 901,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "one step moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "FORCE_ORRERY",
+          "outcome": "ORRERY_FORCED",
+          "text": "black light opens the iron gears .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_DAWN",
+          "outcome": "ENDING_FLED",
+          "text": "you leave as the chain remains below .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 911,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "machine_bind",
+      "actions": 27,
+      "ending": "SEALED_MERCY",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.360059653643011,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_OIL",
+          "outcome": "ITEM_TAKEN",
+          "text": "the oil remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_CRANK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the crank remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "HIDE",
+          "outcome": "HIDDEN",
+          "text": "the warden moves beyond your shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ARCHIVE",
+          "outcome": "DARK_ENTRY",
+          "text": "iron follows your dark step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "you light one thin flame .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 673,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "READ_CHART",
+          "outcome": "CHART_LEARNED",
+          "text": "true light wakes from the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_KEY",
+          "outcome": "KEY_TAKEN",
+          "text": "the moon key stains your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 791,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "one step moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_WORKSHOP",
+          "outcome": "ENTERED",
+          "text": "one step moves into the glass .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_PRISM",
+          "outcome": "ITEM_TAKEN",
+          "text": "the prism remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_FORK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the fork remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GEARS",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the gears .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "PRIME_GEARS",
+          "outcome": "MACHINE_PRIMED",
+          "text": "the empty gears take the oil .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_GEARS",
+          "outcome": "MACHINE_COMMITTED",
+          "text": "the crank turns and remains in iron .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 917,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_PRISM",
+          "outcome": "OPTIC_INSTALLED",
+          "text": "silver glass turns in the lens .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ALIGN_ORRERY",
+          "outcome": "ORRERY_ALIGNED",
+          "text": "the chart turns the gears under true light .",
+          "token_count": 9,
+          "malformed": false,
+          "elapsed_frames": 1033,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SHAFT",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GATE",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the gate .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOUCH_BIND",
+          "outcome": "ENDING_BIND",
+          "text": "the gate closes near the old chain .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "lower_bind",
+      "actions": 48,
+      "ending": "SEALED_MERCY",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.363819011343184,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_OIL",
+          "outcome": "ITEM_TAKEN",
+          "text": "the oil remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "REFILL_LAMP",
+          "outcome": "LAMP_REFILLED",
+          "text": "oil moves into the brass lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LISTEN",
+          "outcome": "ECHO_LEARNED",
+          "text": "the pump answers with low high low .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 907,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_CELLAR",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "HIDE",
+          "outcome": "HIDDEN",
+          "text": "you wait as the chain moves beyond .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 909,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ARCHIVE",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_KEY",
+          "outcome": "KEY_TAKEN",
+          "text": "the moon key stains your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "READ_CHART",
+          "outcome": "CHART_LEARNED",
+          "text": "the chart wakes the bind rune .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_WORKSHOP",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the glass .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_FORK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the fork remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_PRISM",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the prism .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 689,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "one step moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "SPEAK_VESPER",
+          "outcome": "VESPER_ALLIED",
+          "text": "a feather falls from the owl .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_PRISM",
+          "outcome": "OPTIC_INSTALLED",
+          "text": "you turn the prism under the moon .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ALIGN_ORRERY",
+          "outcome": "ORRERY_ALIGNED",
+          "text": "the chart turns the gears under true light .",
+          "token_count": 9,
+          "malformed": false,
+          "elapsed_frames": 1033,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "pale flame wakes in the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 791,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "one step moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "one step moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "the pale flame falls into silence .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_CELLAR",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SLUICE",
+          "outcome": "FLOODED_CROSSING",
+          "text": "wet water stains your light and breath .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 906,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "pale flame wakes in the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "USE_FORK",
+          "outcome": "ECHO_OPENED",
+          "text": "the fork opens the silver door .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_RELIQUARY",
+          "outcome": "ENTERED",
+          "text": "one step moves into the shrine .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_MIRROR",
+          "outcome": "ITEM_TAKEN",
+          "text": "the mirror remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 795,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEARN_BREAK",
+          "outcome": "BREAK_LEARNED",
+          "text": "old bones open under the break rune .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "OPEN_VEIN",
+          "outcome": "VEIN_OPENED",
+          "text": "break opens a room through silver bones .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 913,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SHAFT",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 689,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GATE",
+          "outcome": "ENTERED",
+          "text": "one step moves into the gate .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOUCH_BIND",
+          "outcome": "ENDING_BIND",
+          "text": "bind closes with the warden below .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "alignment_turn",
+      "actions": 27,
+      "ending": "OPEN_SKY",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.284407424460165,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_OIL",
+          "outcome": "ITEM_TAKEN",
+          "text": "the oil remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_CRANK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the crank remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "HIDE",
+          "outcome": "HIDDEN",
+          "text": "the warden moves beyond your shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ARCHIVE",
+          "outcome": "DARK_ENTRY",
+          "text": "iron follows your dark step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "you light one thin flame .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 673,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "READ_CHART",
+          "outcome": "CHART_LEARNED",
+          "text": "true light wakes from the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_KEY",
+          "outcome": "KEY_TAKEN",
+          "text": "the moon key stains your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 791,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "one step moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_WORKSHOP",
+          "outcome": "ENTERED",
+          "text": "one step moves into the glass .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_PRISM",
+          "outcome": "ITEM_TAKEN",
+          "text": "the prism remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_FORK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the fork remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GEARS",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the gears .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "PRIME_GEARS",
+          "outcome": "MACHINE_PRIMED",
+          "text": "the empty gears take the oil .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_GEARS",
+          "outcome": "MACHINE_COMMITTED",
+          "text": "the crank turns and remains in iron .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 917,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_PRISM",
+          "outcome": "OPTIC_INSTALLED",
+          "text": "silver glass turns in the lens .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ALIGN_ORRERY",
+          "outcome": "ORRERY_ALIGNED",
+          "text": "the chart turns the gears under true light .",
+          "token_count": 9,
+          "malformed": false,
+          "elapsed_frames": 1033,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SHAFT",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GATE",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the gate .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOUCH_TURN",
+          "outcome": "ENDING_TURN",
+          "text": "the chain falls from the warden .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "vesper_turn",
+      "actions": 32,
+      "ending": "OPEN_SKY",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.174417144531414,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_OIL",
+          "outcome": "ITEM_TAKEN",
+          "text": "the oil remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "REFILL_LAMP",
+          "outcome": "LAMP_REFILLED",
+          "text": "oil moves into the brass lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LISTEN",
+          "outcome": "ECHO_LEARNED",
+          "text": "the pump answers with low high low .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 907,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_CELLAR",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "HIDE",
+          "outcome": "HIDDEN",
+          "text": "you wait as the chain moves beyond .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 909,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ARCHIVE",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_KEY",
+          "outcome": "KEY_TAKEN",
+          "text": "the moon key stains your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "READ_CHART",
+          "outcome": "CHART_LEARNED",
+          "text": "the chart wakes the bind rune .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_WORKSHOP",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the glass .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_FORK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the fork remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_PRISM",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the prism .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 689,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "one step moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "SPEAK_VESPER",
+          "outcome": "VESPER_ALLIED",
+          "text": "a feather falls from the owl .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "FORCE_ORRERY",
+          "outcome": "FEATHER_WARD",
+          "text": "the feather breaks under a cold chain .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 911,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SHAFT",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GATE",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the gate .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOUCH_TURN",
+          "outcome": "ENDING_TURN",
+          "text": "the chain falls from the warden .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "starless_morning",
+      "actions": 56,
+      "ending": "STARLESS_MORNING",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.345730908829985,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_OIL",
+          "outcome": "ITEM_TAKEN",
+          "text": "the oil remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "REFILL_LAMP",
+          "outcome": "LAMP_REFILLED",
+          "text": "oil moves into the brass lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LISTEN",
+          "outcome": "ECHO_LEARNED",
+          "text": "the pump answers with low high low .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 907,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_CELLAR",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "HIDE",
+          "outcome": "HIDDEN",
+          "text": "you wait as the chain moves beyond .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 909,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "shadow breaks under your step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ARCHIVE",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_KEY",
+          "outcome": "KEY_TAKEN",
+          "text": "the moon key stains your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "READ_CHART",
+          "outcome": "CHART_LEARNED",
+          "text": "the chart wakes the bind rune .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_WORKSHOP",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the glass .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_FORK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the fork remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_PRISM",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the prism .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 689,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "one step moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "SPEAK_VESPER",
+          "outcome": "VESPER_ALLIED",
+          "text": "a feather falls from the owl .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_PRISM",
+          "outcome": "OPTIC_INSTALLED",
+          "text": "you turn the prism under the moon .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ALIGN_ORRERY",
+          "outcome": "ORRERY_ALIGNED",
+          "text": "the chart turns the gears under true light .",
+          "token_count": 9,
+          "malformed": false,
+          "elapsed_frames": 1033,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "pale flame wakes in the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 791,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "one step moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "one step moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "the pale flame falls into silence .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_CELLAR",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SLUICE",
+          "outcome": "FLOODED_CROSSING",
+          "text": "wet water stains your light and breath .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 906,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "pale flame wakes in the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "USE_FORK",
+          "outcome": "ECHO_OPENED",
+          "text": "the fork opens the silver door .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_RELIQUARY",
+          "outcome": "ENTERED",
+          "text": "one step moves into the shrine .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_MIRROR",
+          "outcome": "ITEM_TAKEN",
+          "text": "the mirror remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 795,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEARN_BREAK",
+          "outcome": "BREAK_LEARNED",
+          "text": "old bones open under the break rune .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "OPEN_VEIN",
+          "outcome": "VEIN_OPENED",
+          "text": "break opens a room through silver bones .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 913,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SHAFT",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 689,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "one step moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "one step moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_COURT",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the court .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "MOONWASH",
+          "outcome": "MOONWASHED",
+          "text": "one dark shadow falls under the rain .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ROOST",
+          "outcome": "ENTERED",
+          "text": "one step moves into the roost .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "one step moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_MIRROR",
+          "outcome": "OPTIC_INSTALLED",
+          "text": "you turn the mirror under the moon .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 908,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SHAFT",
+          "outcome": "DARK_ENTRY",
+          "text": "iron follows your dark step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GATE",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the gate .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 785,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOUCH_SEVER",
+          "outcome": "ENDING_SEVER",
+          "text": "the warden rises without shadow .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 672,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "new_warden_three_sources",
+      "actions": 28,
+      "ending": "NEW_WARDEN",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.067682390858483,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_OIL",
+          "outcome": "ITEM_TAKEN",
+          "text": "the oil remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_CRANK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the crank remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_EXTINGUISHED",
+          "text": "dark shadow returns near the brass lamp .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 910,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "HIDE",
+          "outcome": "HIDDEN",
+          "text": "the warden moves beyond your shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 792,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_ARCHIVE",
+          "outcome": "DARK_ENTRY",
+          "text": "iron follows your dark step .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 688,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "you light one thin flame .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 673,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "READ_CHART",
+          "outcome": "CHART_LEARNED",
+          "text": "true light wakes from the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_KEY",
+          "outcome": "KEY_TAKEN",
+          "text": "the moon key stains your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 791,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the chart .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LEAVE_ARCHIVE",
+          "outcome": "ENTERED",
+          "text": "one step moves into the hall .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 786,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_WORKSHOP",
+          "outcome": "ENTERED",
+          "text": "one step moves into the glass .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_PRISM",
+          "outcome": "ITEM_TAKEN",
+          "text": "the prism remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_FORK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the fork remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GEARS",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the gears .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "PRIME_GEARS",
+          "outcome": "MACHINE_PRIMED",
+          "text": "the empty gears take the oil .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_GEARS",
+          "outcome": "MACHINE_COMMITTED",
+          "text": "the crank turns and remains in iron .",
+          "token_count": 8,
+          "malformed": false,
+          "elapsed_frames": 917,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_DOME",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the dome .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "INSTALL_PRISM",
+          "outcome": "OPTIC_INSTALLED",
+          "text": "silver glass turns in the lens .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 790,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "FORCE_ORRERY",
+          "outcome": "ORRERY_FORCED",
+          "text": "black light opens the iron gears .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_SHAFT",
+          "outcome": "DARK_ENTRY",
+          "text": "dark sound follows your steps .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 689,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_GATE",
+          "outcome": "ENTERED",
+          "text": "your shadow moves into the gate .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 787,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOUCH_UNKNOWN",
+          "outcome": "UNKNOWN_RUNE",
+          "text": "black light refuses the old rune .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOUCH_CLAIM",
+          "outcome": "ENDING_CLAIM",
+          "text": "you are the moon warden .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 672,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "taken_after_player_movement",
+      "actions": 7,
+      "ending": "TAKEN_BELOW",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 12.98277295096181,
+      "narration": [
+        {
+          "action": "TAKE_LAMP",
+          "outcome": "ITEM_TAKEN",
+          "text": "your hand closes near the lamp .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TOGGLE_LAMP",
+          "outcome": "LAMP_LIT",
+          "text": "the brass lamp wakes in shadow .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_PUMP",
+          "outcome": "ENTERED",
+          "text": "pale light moves into the pump .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 788,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_OIL",
+          "outcome": "ITEM_TAKEN",
+          "text": "the oil remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "TAKE_CRANK",
+          "outcome": "ITEM_TAKEN",
+          "text": "the crank remains in your hand .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 796,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_STAIR",
+          "outcome": "ENTERED",
+          "text": "cold breath moves into the stair .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 789,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "ENTER_HALL",
+          "outcome": "CAPTURED",
+          "text": "the warden answers your sound .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 671,
+          "full_redraw_delta": 0
+        }
+      ]
+    },
+    {
+      "route": "taken_after_warden_movement",
+      "actions": 12,
+      "ending": "TAKEN_BELOW",
+      "ending_screen": true,
+      "full_redraws_during_actions": 0,
+      "malformed_outputs": 0,
+      "average_action_seconds": 13.19883359145006,
+      "narration": [
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "cold shadow remains in the cellar .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 797,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "cold shadow remains in the cellar .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "cold shadow remains in the cellar .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "no step moves beyond the water .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "old shadow remains in the cellar .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "LOOKED",
+          "text": "old shadow remains in the cellar .",
+          "token_count": 7,
+          "malformed": false,
+          "elapsed_frames": 799,
+          "full_redraw_delta": 0
+        },
+        {
+          "action": "LOOK",
+          "outcome": "CAPTURED",
+          "text": "the warden answers your sound .",
+          "token_count": 6,
+          "malformed": false,
+          "elapsed_frames": 673,
+          "full_redraw_delta": 0
+        }
+      ]
+    }
+  ],
+  "ending_coverage": {
+    "FLED_AT_DAWN": 2,
+    "NEW_WARDEN": 1,
+    "OPEN_SKY": 2,
+    "SEALED_MERCY": 2,
+    "STARLESS_MORNING": 1,
+    "TAKEN_BELOW": 2
+  },
+  "gates": {
+    "all_curated_routes_complete": true,
+    "all_six_endings_observed": true,
+    "all_endings_presented": true,
+    "zero_state_or_menu_mismatches": true,
+    "zero_malformed_outputs": true,
+    "zero_action_full_redraws": true
+  },
+  "pass": true
+}

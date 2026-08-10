@@ -39,12 +39,13 @@ Activations are int16 with calibrated per-tensor fractional bits:
 residual stream: 9
 q:               9
 k:               9
-v:               12
+v:               11
 ffn hidden:      10
-logits:          9
+logits:          8
 ```
 
-`train/quantize.py` calibrates these from corpus prefixes. Most activations target `T_ACT=30000`, while Q and K target `T_QK=4000` so the `q.k` attention score accumulation across `DIM=16` terms remains safely in int32 range.
+The selected D24 adventure exporter records these values and validates observed
+plus synthetic Q/K bounds before compiling the ROM.
 
 ## Matmul and requantization
 
@@ -64,16 +65,16 @@ def rshift_round(x, s):
     return (x + (1 << (s - 1))) >> s
 ```
 
-The generated C header currently contains these requantization shifts:
+The generated `ModelMetadata` currently contains these requantization shifts:
 
 ```text
-SHIFT_WQ   = 8
-SHIFT_WK   = 7
-SHIFT_WV   = 4
-SHIFT_WO   = 10
-SHIFT_W1   = 6
-SHIFT_W2   = 8
-SHIFT_HEAD = 7
+SHIFT_WQ   = 5
+SHIFT_WK   = 6
+SHIFT_WV   = 3
+SHIFT_WO   = 7
+SHIFT_W1   = 4
+SHIFT_W2   = 6
+SHIFT_HEAD = 8
 ```
 
 ## Attention scores
@@ -84,7 +85,9 @@ For each causal attention row `i`, scores are int32 dot products:
 score[i,j] = sum_d(q[i,d] * k[j,d])    for j <= i
 ```
 
-There is no floating-point `1/sqrt(d)` scaling in the integer inference path. The learned quantized weights, calibrated Q/K ranges, and softmax lookup-table scaling define the integer behavior.
+There is no floating-point `1/sqrt(d)` operation at runtime. Its trained and
+calibrated effect is represented by the exported quantized scale rather than an
+undocumented runtime constant.
 
 ## Exp-LUT softmax
 
@@ -106,11 +109,16 @@ prob[j] = exp_lut[idx]
 psum    = sum_j(prob[j])
 ```
 
-The current attention constants are:
+The selected model package explicitly exports:
 
 ```text
 DSHIFT = 19
-LOGIT_SHIFT = 7
+MULTIPLIER = 1
+INDEX_CLAMP = [0, 63]
+PROBABILITY_SCALE = 255
+PROBABILITY_SUM_BITS = 16
+DIVISION = truncate_toward_zero
+LOGIT_SHIFT = 6
 ```
 
 The value mix uses integer probabilities and divides by `psum`:
@@ -146,3 +154,6 @@ Bit identity depends on a few non-obvious details:
 5. **Shared C implementation.** The same transformer and fixed-point C are used by the native reference and copied into the Game Boy source tree for the ROM build.
 
 `tests/test_native.py` builds the native binary, runs its self-test, then compares the full int16 logits vector from native C against the Python quantized model for every corpus prefix. The verified result is 52 corpus prefixes with 0 mismatches.
+
+The normative tensor-by-tensor specification, all clamp/overflow behavior, and
+the LR35902 golden vectors are in `quantized-tensor-contract.md`.

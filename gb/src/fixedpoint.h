@@ -20,4 +20,8 @@ int32_t cdiv(int32_t a, int32_t b);
  * result is exactly w*x, so desktop (plain '*') and GB stay bit-identical. */
 int32_t macmul(int8_t w, int16_t x);
 
+/* Fixed seven-bit variant for LR35902 speed experiments. It removes the
+ * data-dependent loop while preserving the portable reference above. */
+int32_t macmul_fast(int8_t w, int16_t x);
+
 #endif /* FIXEDPOINT_H */

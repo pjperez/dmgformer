@@ -1,0 +1,194 @@
+{
+  "schema": "dmgformer-phase51-demo-v1",
+  "rom": "gb\\dmgformer.gb",
+  "input": "eight repeated A-button LOOK actions in one boot session",
+  "memory_seed_injection": false,
+  "runs": [
+    {
+      "repetition": 1,
+      "seed": 40,
+      "prng_state_after": 5681,
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        106
+      ],
+      "attention_checksum": 14354
+    },
+    {
+      "repetition": 2,
+      "seed": 5681,
+      "prng_state_after": 9415,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        69,
+        3
+      ],
+      "text": "cold shadows fill the cellar .",
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "attention_checksum": 12717
+    },
+    {
+      "repetition": 3,
+      "seed": 9415,
+      "prng_state_after": 48428,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        117,
+        3
+      ],
+      "text": "cold shadows fill the room .",
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "attention_checksum": 15423
+    },
+    {
+      "repetition": 4,
+      "seed": 48428,
+      "prng_state_after": 45246,
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        106
+      ],
+      "attention_checksum": 14354
+    },
+    {
+      "repetition": 5,
+      "seed": 45246,
+      "prng_state_after": 10856,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        117,
+        3
+      ],
+      "text": "cold shadows fill the room .",
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "attention_checksum": 15423
+    },
+    {
+      "repetition": 6,
+      "seed": 10856,
+      "prng_state_after": 18562,
+      "token_ids": [
+        136,
+        117,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the room waits in silence .",
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        107
+      ],
+      "attention_checksum": 13586
+    },
+    {
+      "repetition": 7,
+      "seed": 18562,
+      "prng_state_after": 60576,
+      "token_ids": [
+        136,
+        69,
+        139,
+        91,
+        122,
+        3
+      ],
+      "text": "the cellar waits in silence .",
+      "inference_frames": [
+        100,
+        97,
+        99,
+        102,
+        104,
+        106
+      ],
+      "attention_checksum": 14354
+    },
+    {
+      "repetition": 8,
+      "seed": 60576,
+      "prng_state_after": 56800,
+      "token_ids": [
+        72,
+        120,
+        81,
+        136,
+        69,
+        3
+      ],
+      "text": "cold shadows fill the cellar .",
+      "inference_frames": [
+        100,
+        96,
+        99,
+        101,
+        104,
+        107
+      ],
+      "attention_checksum": 12717
+    }
+  ],
+  "unique_responses": 4,
+  "pass": true
+}
