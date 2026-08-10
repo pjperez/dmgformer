@@ -63,7 +63,9 @@ jobs:
             "https://github.com/gbdk-2020/gbdk-2020/releases/download/${GBDK_VERSION}/gbdk-linux64.tar.gz"
           sudo mkdir -p /opt/gbdk
           sudo tar -xzf /tmp/gbdk.tar.gz -C /opt/gbdk
-          /opt/gbdk/gbdk/bin/lcc --version
+          # GBDK's lcc is a driver, not a standard compiler: it has no
+          # --version flag.  Verify the toolchain exists instead.
+          test -x /opt/gbdk/gbdk/bin/lcc && echo "GBDK-2020 ${GBDK_VERSION} installed"
       - name: Build the ROM from sources
         run: make gb GBDK_HOME=/opt/gbdk/gbdk
       - name: Build the fixed-point verification ROM
